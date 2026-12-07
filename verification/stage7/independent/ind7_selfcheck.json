@@ -1,0 +1,308 @@
+{
+ "what": "this checker's own statistical functions against the study's registered ones",
+ "rows": [
+  {
+   "what": "lognormal_shape Geslin mu",
+   "mine": -3.907825821759782,
+   "study": -3.907825821759782,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "lognormal_shape Geslin sigma",
+   "mine": 0.8924826121449437,
+   "study": 0.8924826121449437,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "lognormal_shape Geslin sd_e",
+   "mine": 0.04454298465298393,
+   "study": 0.04454298465298393,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "lognormal_shape KIT mu",
+   "mine": -2.963636238116627,
+   "study": -2.963636238116627,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "lognormal_shape KIT sigma",
+   "mine": 0.8375683482201406,
+   "study": 0.8375683482201406,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "lognormal_shape KIT sd_e",
+   "mine": 0.10412996462328801,
+   "study": 0.10412996462328801,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "power n = 2, delta = 0.02, sd = 0.0445",
+   "mine": 0.059728776277576,
+   "study": 0.05972877627757603,
+   "rel_diff": -4.64693525389523e-16
+  },
+  {
+   "what": "power n = 2, delta = 0.1, sd = 0.1041",
+   "mine": 0.08992175208218606,
+   "study": 0.08992175208218611,
+   "rel_diff": -6.173272867339384e-16
+  },
+  {
+   "what": "power n = 2, delta = 0.5, sd = 0.0445",
+   "mine": 0.7874991465330147,
+   "study": 0.7874991465330172,
+   "rel_diff": -3.2425596495942356e-15
+  },
+  {
+   "what": "power n = 3, delta = 0.02, sd = 0.0445",
+   "mine": 0.07765415149052783,
+   "study": 0.07765415149052787,
+   "rel_diff": -5.36138282684368e-16
+  },
+  {
+   "what": "power n = 3, delta = 0.1, sd = 0.1041",
+   "mine": 0.16993393391925288,
+   "study": 0.16993393391925293,
+   "rel_diff": -3.266631328480568e-16
+  },
+  {
+   "what": "power n = 3, delta = 0.5, sd = 0.0445",
+   "mine": 0.9999999908989053,
+   "study": 0.9999999908989052,
+   "rel_diff": 1.1102230347294015e-16
+  },
+  {
+   "what": "power n = 5, delta = 0.02, sd = 0.0445",
+   "mine": 0.12297735640775337,
+   "study": 0.12297735640775348,
+   "rel_diff": -9.027865430315586e-16
+  },
+  {
+   "what": "power n = 5, delta = 0.1, sd = 0.1041",
+   "mine": 0.3765998547144423,
+   "study": 0.3765998547144429,
+   "rel_diff": -1.621409716174323e-15
+  },
+  {
+   "what": "power n = 5, delta = 0.5, sd = 0.0445",
+   "mine": 1.0,
+   "study": 1.0,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "power n = 12, delta = 0.02, sd = 0.0445",
+   "mine": 0.2957971182107726,
+   "study": 0.2957971182107726,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "power n = 12, delta = 0.1, sd = 0.1041",
+   "mine": 0.8569163859132586,
+   "study": 0.8569163859132586,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "power n = 12, delta = 0.5, sd = 0.0445",
+   "mine": 1.0,
+   "study": 1.0,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "power n = 40, delta = 0.02, sd = 0.0445",
+   "mine": 0.7915812397690632,
+   "study": 0.791581239769063,
+   "rel_diff": 2.805076646205144e-16
+  },
+  {
+   "what": "power n = 40, delta = 0.1, sd = 0.1041",
+   "mine": 0.9999626235056511,
+   "study": 0.9999626235056509,
+   "rel_diff": 2.2205290448416094e-16
+  },
+  {
+   "what": "power n = 40, delta = 0.5, sd = 0.0445",
+   "mine": 1.0,
+   "study": 1.0,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "power n = 500, delta = 0.02, sd = 0.0445",
+   "mine": 0.9999999999999994,
+   "study": 0.9999999999999997,
+   "rel_diff": -2.220446049250314e-16
+  },
+  {
+   "what": "power n = 500, delta = 0.1, sd = 0.1041",
+   "mine": 1.0,
+   "study": 1.0,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "power n = 500, delta = 0.5, sd = 0.0445",
+   "mine": 1.0,
+   "study": 1.0,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "n_required delta = 0.02, sd = 0.0445",
+   "mine": 41,
+   "study": 41,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "n_required delta = 0.0026, sd = 0.0445",
+   "mine": 2302,
+   "study": 2302,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "n_required delta = 0.00024924664616124415, sd = 0.0562",
+   "mine": 399046,
+   "study": 399046,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "n_required delta = 0.1, sd = 0.1041",
+   "mine": 11,
+   "study": 11,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "detectable within-pack |s| (Geslin floor, Stage 5's calculation)",
+   "mine": 0.006715287616534083,
+   "study": 0.006715287616534086,
+   "rel_diff": -5.166490476761255e-16
+  },
+  {
+   "what": "detectable within-pack |s| (KIT floor, Stage 5's calculation)",
+   "mine": 0.015698603660993213,
+   "study": 0.01569860366099321,
+   "rel_diff": 2.210035380773548e-16
+  },
+  {
+   "what": "A0 between-pack |s| at 12.5 K, t(3) (Geslin)",
+   "mine": 0.010723722918341339,
+   "study": 0.010723722918341339,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "A0 between-pack |s| at 12.5 K, normal (Geslin)",
+   "mine": 0.007059234495453272,
+   "study": 0.007059234495453272,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "A0 between-pack |s| at 25.0 K, t(3) (Geslin)",
+   "mine": 0.005361861459170669,
+   "study": 0.005361861459170669,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "A0 between-pack |s| at 25.0 K, normal (Geslin)",
+   "mine": 0.003529617247726636,
+   "study": 0.003529617247726636,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "A0 within-pack |s| stage5_calc_df2 (Geslin)",
+   "mine": 0.006715287616534083,
+   "study": 0.006715287616534086,
+   "rel_diff": -5.166490476761255e-16
+  },
+  {
+   "what": "A0 within-pack |s| t_df3 (Geslin)",
+   "mine": 0.005055211463416503,
+   "study": 0.005055211463416503,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "A0 within-pack |s| normal (Geslin)",
+   "mine": 0.0033277550544806704,
+   "study": 0.0033277550544806704,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "A0 noncentrality needed, t_df2",
+   "mine": 5.653489266197129,
+   "study": 5.653489266197122,
+   "rel_diff": 1.2568215880562803e-15
+  },
+  {
+   "what": "A0 noncentrality needed, t_df3",
+   "mine": 4.2558986865156,
+   "study": 4.2558986865156,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "A0 noncentrality needed, normal",
+   "mine": 2.801581787013579,
+   "study": 2.801581787013579,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "A0 between-pack |s| at 12.5 K, t(3) (KIT)",
+   "mine": 0.02506928749423219,
+   "study": 0.02506928749423219,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "A0 between-pack |s| at 12.5 K, normal (KIT)",
+   "mine": 0.01650266240589248,
+   "study": 0.01650266240589248,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "A0 between-pack |s| at 25.0 K, t(3) (KIT)",
+   "mine": 0.012534643747116095,
+   "study": 0.012534643747116095,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "A0 between-pack |s| at 25.0 K, normal (KIT)",
+   "mine": 0.00825133120294624,
+   "study": 0.00825133120294624,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "A0 within-pack |s| stage5_calc_df2 (KIT)",
+   "mine": 0.015698603660993213,
+   "study": 0.01569860366099321,
+   "rel_diff": 2.210035380773548e-16
+  },
+  {
+   "what": "A0 within-pack |s| t_df3 (KIT)",
+   "mine": 0.011817775457791129,
+   "study": 0.011817775457791129,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "A0 within-pack |s| normal (KIT)",
+   "mine": 0.0077794296632259195,
+   "study": 0.0077794296632259195,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "A0 noncentrality needed, t_df2",
+   "mine": 5.653489266197129,
+   "study": 5.653489266197122,
+   "rel_diff": 1.2568215880562803e-15
+  },
+  {
+   "what": "A0 noncentrality needed, t_df3",
+   "mine": 4.2558986865156,
+   "study": 4.2558986865156,
+   "rel_diff": 0.0
+  },
+  {
+   "what": "A0 noncentrality needed, normal",
+   "mine": 2.801581787013579,
+   "study": 2.801581787013579,
+   "rel_diff": 0.0
+  }
+ ],
+ "largest_abs_rel_diff": 3.2425596495942356e-15,
+ "largest_at": "power n = 2, delta = 0.5, sd = 0.0445",
+ "pass_1e-9": true
+}
