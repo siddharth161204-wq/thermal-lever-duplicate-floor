@@ -1,0 +1,6 @@
+Part B code test (python3 -I src/stage7/s7_partB.py --test), run before any outcome was opened, 07 Dec 2026 10:18 UTC:
+V6 resolved cell: PASS (diff -5.684e-14 K)
+V6 radial at h = 5: PASS (max diff 5.361e-06 K)
+V6 radial at h = 10: PASS (max diff 5.340e-06 K)
+V6 radial at h = 25: PASS (max diff 5.280e-06 K)
+code test of Part B: PASS

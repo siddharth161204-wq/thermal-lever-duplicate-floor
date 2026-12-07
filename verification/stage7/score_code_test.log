@@ -1,0 +1,30 @@
+Scoring code test (python3 -I tests/stage7_score_synthetic.py), run before any outcome was opened, 07 Dec 2026 10:18 UTC:
+PASS the plant does not use the fallback
+PASS P1 holds on the plant (s1 1.2725, s2 6.7968)
+PASS P2 holds on the plant (each warm cell shorter)
+PASS P3 holds on the plant (beta 0.8110)
+PASS P4 holds on the plant (warm shares above 0.5, warm cells first, warm L_Ah shorter)
+PASS P5 holds on the plant (pair differences below 8.7176 %)
+PASS P6 holds at 0.5 K
+PASS P7 fails when the medians' share exceeds 5 %
+PASS P1 turns when s1 = +2.0 lies above the warm band
+PASS P1 turns when s2 = +1.9 is below +1.9097
+PASS P2 turns when one warm cell lives longer
+PASS P3 at beta 0.7499 is failed
+PASS P3 at beta 0.75 is held
+PASS P3 at beta 1.33 is held
+PASS P3 at beta 1.3301 is failed
+PASS P4 turns when one warm share is below 0.5
+PASS P4 turns when one warm cell does not reach c first
+PASS P5 turns at a pair difference of 8.72 %
+PASS P6 at 0.4238 K is failed
+PASS P6 at 0.424 K is held
+PASS P6 at 0.659 K is held
+PASS P6 at 0.6595 K is failed
+PASS P7 holds with shares 4 %, a negative median rise, no finite n and a 0.0999 % change
+PASS P7 turns at 1,000 pairs
+PASS P7 turns at a median rise of 1.0 pp
+PASS P7 turns at a rate change of -0.1 %
+PASS the scorecard table has seven rows
+
+ALL PASS

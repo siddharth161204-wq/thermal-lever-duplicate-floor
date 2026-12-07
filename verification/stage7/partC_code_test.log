@@ -1,0 +1,27 @@
+Part C code test (python3 -I src/stage7/s7_partC.py --test), on synthetic levers and test seeds, run before any outcome was opened, 07 Dec 2026 10:18 UTC:
+PASS the band holds 40 levers
+PASS KIT 10-100 1.67/1.00C 10 to 25 C reads -11.5906 % per K
+PASS KIT 0-100 0.33/0.33C 25 to 40 C reads 1.3029 % per K
+PASS Sandia LFP 15 to 25 C reads 3.3718 % per K
+PASS Sandia NMC 25 to 35 C reads -2.4432 % per K
+PASS Stage 6 pooled s_w reads -2.5475 % per K
+PASS Stage 6 Attia s_b reads 6.5289 % per K
+PASS the band medians are levers 5 and 12 of the band
+PASS the gap of (1, 1.1, 0.9, 1) is 0.2
+PASS analytic share at +1.3029 % per K is 0.525 % (got 0.5245 %)
+PASS v_T of the registered offsets is 0.03081125 K^2
+PASS measure (ii) at 1.0 % per K agrees with its second-order and direct forms
+PASS measure (i) at 1.0 % per K is |s| x 0.244
+PASS measure (ii) at -3.58 % per K agrees with its second-order and direct forms
+PASS measure (i) at -3.58 % per K is |s| x 0.244
+PASS measure (ii) at 11.59 % per K agrees with its second-order and direct forms
+PASS measure (i) at 11.59 % per K is |s| x 0.244
+PASS simulated shares within 2 % of analytic on synthetic levers (5 with share > 1 %)
+PASS simulated power at the calculated n (14 pairs) for the synthetic warm lever: 0.8305
+PASS simulated power at the calculated n (14 pairs) for the synthetic cold lever: 0.8195
+PASS each noise model's mean square is sd(e)^2 / 2 within 2 %
+PASS each lever has its own draws (seed 300 + j)
+PASS a lever's result does not depend on the pool or on the other levers
+synthetic run 1 s
+V7 cost: 0.63 microseconds per pair on one process
+ALL PASS
