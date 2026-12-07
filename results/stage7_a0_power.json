@@ -1,0 +1,89 @@
+{
+ "designs": {
+  "between_dT_K": [
+   12.5,
+   25.0
+  ],
+  "within_dT_K": [
+   25.0,
+   25.0,
+   12.5
+  ],
+  "nc_needed": {
+   "t_df2": 5.653489266197122,
+   "t_df3": 4.2558986865156,
+   "normal": 2.801581787013579
+  }
+ },
+ "floors": {
+  "Geslin": {
+   "noise": "Geslin",
+   "sd_e": 0.04454298465298393,
+   "sigma_cell": 0.03149664650241325,
+   "between": {
+    "dT_12.5": {
+     "t_df3": 0.010723722918341339,
+     "normal": 0.007059234495453272
+    },
+    "dT_25": {
+     "t_df3": 0.005361861459170669,
+     "normal": 0.003529617247726636
+    }
+   },
+   "within": {
+    "sum_dT2": 1406.25,
+    "stage5_calc_df2": 0.006715287616534086,
+    "t_df3": 0.005055211463416503,
+    "normal": 0.0033277550544806704,
+    "stage5_sim_df2_lognormal": 0.005772413654548239,
+    "sim": {
+     "datasets": 10000,
+     "seed": 20261207,
+     "shape": "lognormal"
+    }
+   },
+   "floor": {
+    "mean": 0.029909975804944276,
+    "p95": 0.08717631863980334,
+    "median": 0.017457049305555493,
+    "pairs": 45,
+    "file": "inputs/floor.json"
+   }
+  },
+  "KIT": {
+   "noise": "KIT",
+   "sd_e": 0.10412996462328801,
+   "sigma_cell": 0.07363100410984225,
+   "between": {
+    "dT_12.5": {
+     "t_df3": 0.02506928749423219,
+     "normal": 0.01650266240589248
+    },
+    "dT_25": {
+     "t_df3": 0.012534643747116095,
+     "normal": 0.00825133120294624
+    }
+   },
+   "within": {
+    "sum_dT2": 1406.25,
+    "stage5_calc_df2": 0.01569860366099321,
+    "t_df3": 0.011817775457791129,
+    "normal": 0.0077794296632259195,
+    "stage5_sim_df2_lognormal": 0.013854619279875025,
+    "sim": {
+     "datasets": 10000,
+     "seed": 20261207,
+     "shape": "lognormal"
+    }
+   },
+   "floor": {
+    "mean": 0.07332337183440621,
+    "p95": 0.2047513623131581,
+    "median": 0.04090182488777854,
+    "pairs": 47,
+    "file": "results/stage2_lever.json (floor)"
+   }
+  }
+ },
+ "beta_note": "the smallest beta told from zero is the detectable |s_w| divided by |s_b|; it is evaluated at the predicted s_b in predictions_stage7.md and at the measured s_b after the lifetimes are read"
+}

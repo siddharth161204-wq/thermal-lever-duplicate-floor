@@ -1,0 +1,6846 @@
+{
+ "reader": "src/stage7/a0_read.py with src/stage7/a0_matlist.py",
+ "rule": "no numeric payload is read; per-cycle structs are summarised by count and field names only",
+ "files": [
+  {
+   "file": "Ah_Break.mat",
+   "bytes": 2598,
+   "sha256": "ff3c20e258179a71e16e7e2b6dadfcec8779d40d7a7afd9de3dfff839b04bf4d",
+   "header": "MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Thu Dec 17 16:30:57 2020",
+   "arrays": [
+    {
+     "path": "Ah_Break",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Pack_1_06_20",
+      "Pack_2_08_19",
+      "Pack_3_09_03",
+      "Pack_4_04_17",
+      "Pack_5_05_11",
+      "Pack_6_07_02"
+     ]
+    },
+    {
+     "path": "Ah_Break.Pack_1_06_20",
+     "class": "double",
+     "dims": [
+      17,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Break.Pack_2_08_19",
+     "class": "double",
+     "dims": [
+      17,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Break.Pack_3_09_03",
+     "class": "double",
+     "dims": [
+      17,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Break.Pack_4_04_17",
+     "class": "double",
+     "dims": [
+      17,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Break.Pack_5_05_11",
+     "class": "double",
+     "dims": [
+      17,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Break.Pack_6_07_02",
+     "class": "double",
+     "dims": [
+      17,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "file": "Ah_Diff_Mean.mat",
+   "bytes": 102817,
+   "sha256": "41e87fb1d3a575b3c4a27679d25987d44b28433fe4ae454b56302a2e69087bf6",
+   "header": "MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Fri Dec 18 21:19:18 2020",
+   "arrays": [
+    {
+     "path": "Ah_Diff_Mean",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Pack_1_06_20",
+      "Pack_2_08_19",
+      "Pack_3_09_03",
+      "Pack_4_04_17",
+      "Pack_5_05_11",
+      "Pack_6_07_02"
+     ]
+    },
+    {
+     "path": "Ah_Diff_Mean.Pack_1_06_20",
+     "class": "double",
+     "dims": [
+      1976,
+      2
+     ]
+    },
+    {
+     "path": "Ah_Diff_Mean.Pack_2_08_19",
+     "class": "double",
+     "dims": [
+      1957,
+      2
+     ]
+    },
+    {
+     "path": "Ah_Diff_Mean.Pack_3_09_03",
+     "class": "double",
+     "dims": [
+      1929,
+      2
+     ]
+    },
+    {
+     "path": "Ah_Diff_Mean.Pack_4_04_17",
+     "class": "double",
+     "dims": [
+      1910,
+      2
+     ]
+    },
+    {
+     "path": "Ah_Diff_Mean.Pack_5_05_11",
+     "class": "double",
+     "dims": [
+      1951,
+      2
+     ]
+    },
+    {
+     "path": "Ah_Diff_Mean.Pack_6_07_02",
+     "class": "double",
+     "dims": [
+      1939,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "file": "Ah_Median.mat",
+   "bytes": 187204,
+   "sha256": "a7df95a64fa75f25e02d26725c42ae524398886ab71cf7580615f9119bade2d0",
+   "header": "MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Fri Dec 18 21:19:42 2020",
+   "arrays": [
+    {
+     "path": "Ah_Median",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Pack_1_06_20",
+      "Pack_2_08_19",
+      "Pack_3_09_03",
+      "Pack_4_04_17",
+      "Pack_5_05_11",
+      "Pack_6_07_02"
+     ]
+    },
+    {
+     "path": "Ah_Median.Pack_1_06_20",
+     "class": "double",
+     "dims": [
+      1999,
+      3
+     ]
+    },
+    {
+     "path": "Ah_Median.Pack_2_08_19",
+     "class": "double",
+     "dims": [
+      1992,
+      3
+     ]
+    },
+    {
+     "path": "Ah_Median.Pack_3_09_03",
+     "class": "double",
+     "dims": [
+      2000,
+      3
+     ]
+    },
+    {
+     "path": "Ah_Median.Pack_4_04_17",
+     "class": "double",
+     "dims": [
+      1996,
+      3
+     ]
+    },
+    {
+     "path": "Ah_Median.Pack_5_05_11",
+     "class": "double",
+     "dims": [
+      2000,
+      3
+     ]
+    },
+    {
+     "path": "Ah_Median.Pack_6_07_02",
+     "class": "double",
+     "dims": [
+      1999,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "file": "Ah_Throughput.mat",
+   "bytes": 1500997,
+   "sha256": "0063deeb224c52ebfd298c08939087ff07bf56e9a354d0c18a43e8ad6222ed09",
+   "header": "MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Thu Dec 17 16:24:03 2020",
+   "arrays": [
+    {
+     "path": "Ah_Throughput",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Pack_1_06_20",
+      "Pack_2_08_19",
+      "Pack_3_09_03",
+      "Pack_4_04_17",
+      "Pack_5_05_11",
+      "Pack_6_07_02"
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_1_06_20",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "throughput_dch",
+      "throughput_chr",
+      "throughput_tot",
+      "throughput_dch_cumsum",
+      "throughput_chr_cumsum",
+      "throughput_tot_cumsum"
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_1_06_20.throughput_dch",
+     "class": "double",
+     "dims": [
+      1999,
+      3
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_1_06_20.throughput_chr",
+     "class": "double",
+     "dims": [
+      1999,
+      3
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_1_06_20.throughput_tot",
+     "class": "double",
+     "dims": [
+      1999,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_1_06_20.throughput_dch_cumsum",
+     "class": "double",
+     "dims": [
+      1999,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_1_06_20.throughput_chr_cumsum",
+     "class": "double",
+     "dims": [
+      1999,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_1_06_20.throughput_tot_cumsum",
+     "class": "double",
+     "dims": [
+      2000,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_2_08_19",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "throughput_dch",
+      "throughput_chr",
+      "throughput_tot",
+      "throughput_dch_cumsum",
+      "throughput_chr_cumsum",
+      "throughput_tot_cumsum"
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_2_08_19.throughput_dch",
+     "class": "double",
+     "dims": [
+      1992,
+      3
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_2_08_19.throughput_chr",
+     "class": "double",
+     "dims": [
+      1992,
+      3
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_2_08_19.throughput_tot",
+     "class": "double",
+     "dims": [
+      1992,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_2_08_19.throughput_dch_cumsum",
+     "class": "double",
+     "dims": [
+      1992,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_2_08_19.throughput_chr_cumsum",
+     "class": "double",
+     "dims": [
+      1992,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_2_08_19.throughput_tot_cumsum",
+     "class": "double",
+     "dims": [
+      2000,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_3_09_03",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "throughput_dch",
+      "throughput_chr",
+      "throughput_tot",
+      "throughput_dch_cumsum",
+      "throughput_chr_cumsum",
+      "throughput_tot_cumsum"
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_3_09_03.throughput_dch",
+     "class": "double",
+     "dims": [
+      2000,
+      3
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_3_09_03.throughput_chr",
+     "class": "double",
+     "dims": [
+      2000,
+      3
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_3_09_03.throughput_tot",
+     "class": "double",
+     "dims": [
+      2000,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_3_09_03.throughput_dch_cumsum",
+     "class": "double",
+     "dims": [
+      2000,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_3_09_03.throughput_chr_cumsum",
+     "class": "double",
+     "dims": [
+      2000,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_3_09_03.throughput_tot_cumsum",
+     "class": "double",
+     "dims": [
+      2000,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_4_04_17",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "throughput_dch",
+      "throughput_chr",
+      "throughput_tot",
+      "throughput_dch_cumsum",
+      "throughput_chr_cumsum",
+      "throughput_tot_cumsum"
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_4_04_17.throughput_dch",
+     "class": "double",
+     "dims": [
+      1996,
+      3
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_4_04_17.throughput_chr",
+     "class": "double",
+     "dims": [
+      1996,
+      3
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_4_04_17.throughput_tot",
+     "class": "double",
+     "dims": [
+      1996,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_4_04_17.throughput_dch_cumsum",
+     "class": "double",
+     "dims": [
+      1996,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_4_04_17.throughput_chr_cumsum",
+     "class": "double",
+     "dims": [
+      1996,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_4_04_17.throughput_tot_cumsum",
+     "class": "double",
+     "dims": [
+      2000,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_5_05_11",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "throughput_dch",
+      "throughput_chr",
+      "throughput_tot",
+      "throughput_dch_cumsum",
+      "throughput_chr_cumsum",
+      "throughput_tot_cumsum"
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_5_05_11.throughput_dch",
+     "class": "double",
+     "dims": [
+      2000,
+      3
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_5_05_11.throughput_chr",
+     "class": "double",
+     "dims": [
+      2000,
+      3
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_5_05_11.throughput_tot",
+     "class": "double",
+     "dims": [
+      2000,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_5_05_11.throughput_dch_cumsum",
+     "class": "double",
+     "dims": [
+      2000,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_5_05_11.throughput_chr_cumsum",
+     "class": "double",
+     "dims": [
+      2000,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_5_05_11.throughput_tot_cumsum",
+     "class": "double",
+     "dims": [
+      2000,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_6_07_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "throughput_dch",
+      "throughput_chr",
+      "throughput_tot",
+      "throughput_dch_cumsum",
+      "throughput_chr_cumsum",
+      "throughput_tot_cumsum"
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_6_07_02.throughput_dch",
+     "class": "double",
+     "dims": [
+      1999,
+      3
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_6_07_02.throughput_chr",
+     "class": "double",
+     "dims": [
+      1999,
+      3
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_6_07_02.throughput_tot",
+     "class": "double",
+     "dims": [
+      1999,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_6_07_02.throughput_dch_cumsum",
+     "class": "double",
+     "dims": [
+      1999,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_6_07_02.throughput_chr_cumsum",
+     "class": "double",
+     "dims": [
+      1999,
+      4
+     ]
+    },
+    {
+     "path": "Ah_Throughput.Pack_6_07_02.throughput_tot_cumsum",
+     "class": "double",
+     "dims": [
+      2000,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "file": "Cell_Capacity_Loss_Data.mat",
+   "bytes": 5092,
+   "sha256": "6189fe6bc78b43e5f284960ca24037b2a8af7845cc5809c576b9d8fdaa65dc21",
+   "header": "MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Thu Dec 17 15:13:25 2020",
+   "arrays": [
+    {
+     "path": "output_data_cell",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Pack_1_06_20",
+      "Pack_2_08_19",
+      "Pack_3_09_03",
+      "Pack_4_04_17",
+      "Pack_5_05_11",
+      "Pack_6_07_02"
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_1_06_20",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "closs2C",
+      "closs1C",
+      "closs01C"
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_1_06_20.closs2C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_1_06_20.closs1C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_1_06_20.closs01C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_2_08_19",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "closs2C",
+      "closs1C",
+      "closs01C"
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_2_08_19.closs2C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_2_08_19.closs1C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_2_08_19.closs01C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_3_09_03",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "closs2C",
+      "closs1C",
+      "closs01C"
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_3_09_03.closs2C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_3_09_03.closs1C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_3_09_03.closs01C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_4_04_17",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "closs2C",
+      "closs1C",
+      "closs01C"
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_4_04_17.closs2C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_4_04_17.closs1C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_4_04_17.closs01C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_5_05_11",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "closs2C",
+      "closs1C",
+      "closs01C"
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_5_05_11.closs2C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_5_05_11.closs1C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_5_05_11.closs01C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_6_07_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "closs2C",
+      "closs1C",
+      "closs01C"
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_6_07_02.closs2C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_6_07_02.closs1C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_cell.Pack_6_07_02.closs01C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "file": "Cycle_Capacity.mat",
+   "bytes": 181740,
+   "sha256": "fa23cc85b8b4f0bb3306eb5b1b43c0c4882e823ac7857a507f76557402ecd36a",
+   "header": "MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Thu Dec 17 17:00:08 2020",
+   "arrays": [
+    {
+     "path": "Cycle_Capacity",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Pack_1_06_20",
+      "Pack_2_08_19",
+      "Pack_3_09_03",
+      "Pack_4_04_17",
+      "Pack_5_05_11",
+      "Pack_6_07_02"
+     ]
+    },
+    {
+     "path": "Cycle_Capacity.Pack_1_06_20",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "cyc_cap"
+     ]
+    },
+    {
+     "path": "Cycle_Capacity.Pack_1_06_20.cyc_cap",
+     "class": "double",
+     "dims": [
+      1983,
+      3
+     ]
+    },
+    {
+     "path": "Cycle_Capacity.Pack_2_08_19",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "cyc_cap"
+     ]
+    },
+    {
+     "path": "Cycle_Capacity.Pack_2_08_19.cyc_cap",
+     "class": "double",
+     "dims": [
+      1976,
+      3
+     ]
+    },
+    {
+     "path": "Cycle_Capacity.Pack_3_09_03",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "cyc_cap"
+     ]
+    },
+    {
+     "path": "Cycle_Capacity.Pack_3_09_03.cyc_cap",
+     "class": "double",
+     "dims": [
+      1984,
+      3
+     ]
+    },
+    {
+     "path": "Cycle_Capacity.Pack_4_04_17",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "cyc_cap"
+     ]
+    },
+    {
+     "path": "Cycle_Capacity.Pack_4_04_17.cyc_cap",
+     "class": "double",
+     "dims": [
+      1980,
+      3
+     ]
+    },
+    {
+     "path": "Cycle_Capacity.Pack_5_05_11",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "cyc_cap"
+     ]
+    },
+    {
+     "path": "Cycle_Capacity.Pack_5_05_11.cyc_cap",
+     "class": "double",
+     "dims": [
+      1984,
+      3
+     ]
+    },
+    {
+     "path": "Cycle_Capacity.Pack_6_07_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "cyc_cap"
+     ]
+    },
+    {
+     "path": "Cycle_Capacity.Pack_6_07_02.cyc_cap",
+     "class": "double",
+     "dims": [
+      1983,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "file": "HPPC_Cell.mat",
+   "bytes": 491817,
+   "sha256": "2a0b366e32765d3b3144b0c8b41a23d5c4ad49ab5bbb6258fdab626306b4fe16",
+   "header": "MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Sat Dec 19 19:18:07 2020",
+   "arrays": [
+    {
+     "path": "HPPC_Out",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Pack_1_06_20",
+      "Pack_2_08_19",
+      "Pack_3_09_03",
+      "Pack_4_04_17",
+      "Pack_5_05_11",
+      "Pack_6_07_02"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "soc_breakpoints",
+      "r_c_02",
+      "r_c_1",
+      "r_c_3",
+      "r_d_02",
+      "r_d_1",
+      "r_d_3"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.soc_breakpoints",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_c_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_c_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_c_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_c_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_c_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_c_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_c_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_c_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_c_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_c_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_c_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_c_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_c_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_c_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_c_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_c_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_c_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_c_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_c_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_c_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_c_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_d_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_d_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_d_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_d_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_d_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_d_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_d_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_d_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_d_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_d_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_d_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_d_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_d_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_d_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_d_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_d_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_d_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_d_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_d_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_d_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B1.r_d_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "soc_breakpoints",
+      "r_c_02",
+      "r_c_1",
+      "r_c_3",
+      "r_d_02",
+      "r_d_1",
+      "r_d_3"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.soc_breakpoints",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_c_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_c_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_c_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_c_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_c_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_c_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_c_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_c_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_c_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_c_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_c_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_c_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_c_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_c_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_c_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_c_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_c_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_c_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_c_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_c_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_c_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_d_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_d_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_d_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_d_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_d_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_d_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_d_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_d_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_d_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_d_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_d_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_d_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_d_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_d_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_d_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_d_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_d_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_d_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_d_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_d_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_1_06_20.B2.r_d_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "soc_breakpoints",
+      "r_c_02",
+      "r_c_1",
+      "r_c_3",
+      "r_d_02",
+      "r_d_1",
+      "r_d_3"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.soc_breakpoints",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_c_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_c_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_c_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_c_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_c_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_c_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_c_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_c_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_c_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_c_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_c_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_c_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_c_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_c_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_c_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_c_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_c_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_c_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_c_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_c_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_c_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_d_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_d_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_d_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_d_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_d_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_d_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_d_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_d_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_d_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_d_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_d_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_d_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_d_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_d_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_d_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_d_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_d_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_d_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_d_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_d_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B1.r_d_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "soc_breakpoints",
+      "r_c_02",
+      "r_c_1",
+      "r_c_3",
+      "r_d_02",
+      "r_d_1",
+      "r_d_3"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.soc_breakpoints",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_c_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_c_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_c_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_c_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_c_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_c_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_c_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_c_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_c_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_c_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_c_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_c_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_c_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_c_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_c_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_c_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_c_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_c_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_c_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_c_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_c_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_d_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_d_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_d_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_d_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_d_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_d_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_d_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_d_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_d_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_d_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_d_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_d_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_d_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_d_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_d_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_d_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_d_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_d_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_d_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_d_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_2_08_19.B2.r_d_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "soc_breakpoints",
+      "r_c_02",
+      "r_c_1",
+      "r_c_3",
+      "r_d_02",
+      "r_d_1",
+      "r_d_3"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.soc_breakpoints",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_c_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_c_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_c_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_c_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_c_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_c_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_c_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_c_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_c_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_c_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_c_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_c_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_c_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_c_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_c_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_c_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_c_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_c_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_c_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_c_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_c_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_d_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_d_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_d_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_d_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_d_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_d_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_d_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_d_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_d_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_d_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_d_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_d_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_d_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_d_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_d_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_d_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_d_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_d_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_d_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_d_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B1.r_d_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "soc_breakpoints",
+      "r_c_02",
+      "r_c_1",
+      "r_c_3",
+      "r_d_02",
+      "r_d_1",
+      "r_d_3"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.soc_breakpoints",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_c_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_c_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_c_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_c_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_c_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_c_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_c_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_c_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_c_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_c_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_c_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_c_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_c_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_c_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_c_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_c_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_c_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_c_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_c_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_c_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_c_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_d_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_d_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_d_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_d_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_d_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_d_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_d_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_d_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_d_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_d_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_d_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_d_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_d_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_d_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_d_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_d_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_d_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_d_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_d_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_d_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_3_09_03.B2.r_d_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "soc_breakpoints",
+      "r_c_02",
+      "r_c_1",
+      "r_c_3",
+      "r_d_02",
+      "r_d_1",
+      "r_d_3"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.soc_breakpoints",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_c_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_c_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_c_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_c_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_c_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_c_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_c_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_c_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_c_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_c_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_c_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_c_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_c_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_c_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_c_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_c_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_c_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_c_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_c_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_c_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_c_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_d_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_d_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_d_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_d_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_d_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_d_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_d_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_d_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_d_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_d_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_d_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_d_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_d_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_d_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_d_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_d_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_d_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_d_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_d_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_d_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B1.r_d_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "soc_breakpoints",
+      "r_c_02",
+      "r_c_1",
+      "r_c_3",
+      "r_d_02",
+      "r_d_1",
+      "r_d_3"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.soc_breakpoints",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_c_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_c_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_c_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_c_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_c_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_c_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_c_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_c_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_c_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_c_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_c_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_c_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_c_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_c_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_c_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_c_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_c_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_c_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_c_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_c_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_c_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_d_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_d_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_d_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_d_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_d_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_d_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_d_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_d_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_d_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_d_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_d_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_d_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_d_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_d_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_d_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_d_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_d_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_d_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_d_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_d_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_4_04_17.B2.r_d_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "soc_breakpoints",
+      "r_c_02",
+      "r_c_1",
+      "r_c_3",
+      "r_d_02",
+      "r_d_1",
+      "r_d_3"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.soc_breakpoints",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_c_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_c_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_c_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_c_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_c_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_c_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_c_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_c_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_c_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_c_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_c_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_c_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_c_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_c_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_c_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_c_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_c_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_c_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_c_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_c_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_c_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_d_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_d_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_d_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_d_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_d_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_d_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_d_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_d_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_d_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_d_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_d_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_d_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_d_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_d_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_d_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_d_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_d_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_d_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_d_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_d_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B1.r_d_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "soc_breakpoints",
+      "r_c_02",
+      "r_c_1",
+      "r_c_3",
+      "r_d_02",
+      "r_d_1",
+      "r_d_3"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.soc_breakpoints",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_c_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_c_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_c_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_c_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_c_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_c_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_c_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_c_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_c_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_c_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_c_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_c_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_c_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_c_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_c_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_c_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_c_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_c_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_c_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_c_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_c_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_d_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_d_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_d_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_d_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_d_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_d_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_d_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_d_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_d_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_d_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_d_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_d_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_d_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_d_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_d_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_d_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_d_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_d_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_d_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_d_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_5_05_11.B2.r_d_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "soc_breakpoints",
+      "r_c_02",
+      "r_c_1",
+      "r_c_3",
+      "r_d_02",
+      "r_d_1",
+      "r_d_3"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.soc_breakpoints",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_c_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_c_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_c_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_c_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_c_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_c_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_c_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_c_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_c_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_c_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_c_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_c_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_c_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_c_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_c_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_c_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_c_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_c_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_c_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_c_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_c_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_d_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_d_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_d_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_d_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_d_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_d_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_d_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_d_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_d_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_d_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_d_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_d_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_d_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_d_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_d_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_d_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_d_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_d_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_d_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_d_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B1.r_d_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "soc_breakpoints",
+      "r_c_02",
+      "r_c_1",
+      "r_c_3",
+      "r_d_02",
+      "r_d_1",
+      "r_d_3"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.soc_breakpoints",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_c_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_c_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_c_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_c_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_c_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_c_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_c_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_c_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_c_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_c_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_c_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_c_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_c_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_c_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_c_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_c_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_c_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_c_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_c_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_c_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_c_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_d_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_d_02.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_d_02.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_d_02.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_d_02.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_d_02.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_d_02.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_d_1",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_d_1.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_d_1.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_d_1.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_d_1.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_d_1.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_d_1.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_d_3",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Rdc_0_05",
+      "Rdc_0_1",
+      "Rdc_2",
+      "Rdc_5",
+      "Rdc_10",
+      "Rdc_18"
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_d_3.Rdc_0_05",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_d_3.Rdc_0_1",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_d_3.Rdc_2",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_d_3.Rdc_5",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_d_3.Rdc_10",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    },
+    {
+     "path": "HPPC_Out.Pack_6_07_02.B2.r_d_3.Rdc_18",
+     "class": "double",
+     "dims": [
+      17,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "file": "Heatmap_Data.mat",
+   "bytes": 810411054,
+   "sha256": "f560390fcdce1afdf751d277dba8f8af8b277220b3d6cac7ae858464f78d15a1",
+   "header": "MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Thu Dec 17 21:50:48 2020",
+   "arrays": [
+    {
+     "path": "cyc_data_disc",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Pack_1_06_20",
+      "Pack_2_08_19",
+      "Pack_3_09_03",
+      "Pack_4_04_17",
+      "Pack_5_05_11",
+      "Pack_6_07_02"
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_1_06_20",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "n_cycles",
+      "I_1_R_full",
+      "Ah_1_R_full",
+      "I_2_R_full",
+      "Ah_2_R_full"
+     ],
+     "fields_Cyc_count": 1999
+    },
+    {
+     "path": "cyc_data_disc.Pack_1_06_20.n_cycles",
+     "class": "double",
+     "dims": [
+      1,
+      1
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_1_06_20.I_1_R_full",
+     "class": "double",
+     "dims": [
+      1999,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_1_06_20.Ah_1_R_full",
+     "class": "double",
+     "dims": [
+      1999,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_1_06_20.I_2_R_full",
+     "class": "double",
+     "dims": [
+      1999,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_1_06_20.Ah_2_R_full",
+     "class": "double",
+     "dims": [
+      1999,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_2_08_19",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "n_cycles",
+      "I_1_R_full",
+      "Ah_1_R_full",
+      "I_2_R_full",
+      "Ah_2_R_full"
+     ],
+     "fields_Cyc_count": 1992
+    },
+    {
+     "path": "cyc_data_disc.Pack_2_08_19.n_cycles",
+     "class": "double",
+     "dims": [
+      1,
+      1
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_2_08_19.I_1_R_full",
+     "class": "double",
+     "dims": [
+      1992,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_2_08_19.Ah_1_R_full",
+     "class": "double",
+     "dims": [
+      1992,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_2_08_19.I_2_R_full",
+     "class": "double",
+     "dims": [
+      1992,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_2_08_19.Ah_2_R_full",
+     "class": "double",
+     "dims": [
+      1992,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_3_09_03",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "n_cycles",
+      "I_1_R_full",
+      "Ah_1_R_full",
+      "I_2_R_full",
+      "Ah_2_R_full"
+     ],
+     "fields_Cyc_count": 2000
+    },
+    {
+     "path": "cyc_data_disc.Pack_3_09_03.n_cycles",
+     "class": "double",
+     "dims": [
+      1,
+      1
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_3_09_03.I_1_R_full",
+     "class": "double",
+     "dims": [
+      2000,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_3_09_03.Ah_1_R_full",
+     "class": "double",
+     "dims": [
+      2000,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_3_09_03.I_2_R_full",
+     "class": "double",
+     "dims": [
+      2000,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_3_09_03.Ah_2_R_full",
+     "class": "double",
+     "dims": [
+      2000,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_4_04_17",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "n_cycles",
+      "I_1_R_full",
+      "Ah_1_R_full",
+      "I_2_R_full",
+      "Ah_2_R_full"
+     ],
+     "fields_Cyc_count": 1996
+    },
+    {
+     "path": "cyc_data_disc.Pack_4_04_17.n_cycles",
+     "class": "double",
+     "dims": [
+      1,
+      1
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_4_04_17.I_1_R_full",
+     "class": "double",
+     "dims": [
+      1996,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_4_04_17.Ah_1_R_full",
+     "class": "double",
+     "dims": [
+      1996,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_4_04_17.I_2_R_full",
+     "class": "double",
+     "dims": [
+      1996,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_4_04_17.Ah_2_R_full",
+     "class": "double",
+     "dims": [
+      1996,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_5_05_11",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "n_cycles",
+      "I_1_R_full",
+      "Ah_1_R_full",
+      "I_2_R_full",
+      "Ah_2_R_full"
+     ],
+     "fields_Cyc_count": 2000
+    },
+    {
+     "path": "cyc_data_disc.Pack_5_05_11.n_cycles",
+     "class": "double",
+     "dims": [
+      1,
+      1
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_5_05_11.I_1_R_full",
+     "class": "double",
+     "dims": [
+      2000,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_5_05_11.Ah_1_R_full",
+     "class": "double",
+     "dims": [
+      2000,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_5_05_11.I_2_R_full",
+     "class": "double",
+     "dims": [
+      2000,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_5_05_11.Ah_2_R_full",
+     "class": "double",
+     "dims": [
+      2000,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_6_07_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "n_cycles",
+      "I_1_R_full",
+      "Ah_1_R_full",
+      "I_2_R_full",
+      "Ah_2_R_full"
+     ],
+     "fields_Cyc_count": 1999
+    },
+    {
+     "path": "cyc_data_disc.Pack_6_07_02.n_cycles",
+     "class": "double",
+     "dims": [
+      1,
+      1
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_6_07_02.I_1_R_full",
+     "class": "double",
+     "dims": [
+      1999,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_6_07_02.Ah_1_R_full",
+     "class": "double",
+     "dims": [
+      1999,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_6_07_02.I_2_R_full",
+     "class": "double",
+     "dims": [
+      1999,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_6_07_02.Ah_2_R_full",
+     "class": "double",
+     "dims": [
+      1999,
+      999
+     ]
+    },
+    {
+     "path": "cyc_data_disc.Pack_1_06_20.Cyc_*",
+     "class": "struct (per cycle)",
+     "count": 1999,
+     "fields": {
+      "Ah_1": [
+       "double"
+      ],
+      "Ah_2": [
+       "double"
+      ],
+      "Ah_T": [
+       "double"
+      ],
+      "Ah_T_Norm": [
+       "double"
+      ],
+      "I_1": [
+       "double"
+      ],
+      "I_2": [
+       "double"
+      ],
+      "I_B": [
+       "double"
+      ],
+      "V": [
+       "double"
+      ],
+      "cycle": [
+       "double"
+      ],
+      "t": [
+       "double"
+      ]
+     }
+    },
+    {
+     "path": "cyc_data_disc.Pack_2_08_19.Cyc_*",
+     "class": "struct (per cycle)",
+     "count": 1992,
+     "fields": {
+      "Ah_1": [
+       "double"
+      ],
+      "Ah_2": [
+       "double"
+      ],
+      "Ah_T": [
+       "double"
+      ],
+      "Ah_T_Norm": [
+       "double"
+      ],
+      "I_1": [
+       "double"
+      ],
+      "I_2": [
+       "double"
+      ],
+      "I_B": [
+       "double"
+      ],
+      "V": [
+       "double"
+      ],
+      "cycle": [
+       "double"
+      ],
+      "t": [
+       "double"
+      ]
+     }
+    },
+    {
+     "path": "cyc_data_disc.Pack_3_09_03.Cyc_*",
+     "class": "struct (per cycle)",
+     "count": 2000,
+     "fields": {
+      "Ah_1": [
+       "double"
+      ],
+      "Ah_2": [
+       "double"
+      ],
+      "Ah_T": [
+       "double"
+      ],
+      "Ah_T_Norm": [
+       "double"
+      ],
+      "I_1": [
+       "double"
+      ],
+      "I_2": [
+       "double"
+      ],
+      "I_B": [
+       "double"
+      ],
+      "V": [
+       "double"
+      ],
+      "cycle": [
+       "double"
+      ],
+      "t": [
+       "double"
+      ]
+     }
+    },
+    {
+     "path": "cyc_data_disc.Pack_4_04_17.Cyc_*",
+     "class": "struct (per cycle)",
+     "count": 1996,
+     "fields": {
+      "Ah_1": [
+       "double"
+      ],
+      "Ah_2": [
+       "double"
+      ],
+      "Ah_T": [
+       "double"
+      ],
+      "Ah_T_Norm": [
+       "double"
+      ],
+      "I_1": [
+       "double"
+      ],
+      "I_2": [
+       "double"
+      ],
+      "I_B": [
+       "double"
+      ],
+      "V": [
+       "double"
+      ],
+      "cycle": [
+       "double"
+      ],
+      "t": [
+       "double"
+      ]
+     }
+    },
+    {
+     "path": "cyc_data_disc.Pack_5_05_11.Cyc_*",
+     "class": "struct (per cycle)",
+     "count": 2000,
+     "fields": {
+      "Ah_1": [
+       "double"
+      ],
+      "Ah_2": [
+       "double"
+      ],
+      "Ah_T": [
+       "double"
+      ],
+      "Ah_T_Norm": [
+       "double"
+      ],
+      "I_1": [
+       "double"
+      ],
+      "I_2": [
+       "double"
+      ],
+      "I_B": [
+       "double"
+      ],
+      "V": [
+       "double"
+      ],
+      "cycle": [
+       "double"
+      ],
+      "t": [
+       "double"
+      ]
+     }
+    },
+    {
+     "path": "cyc_data_disc.Pack_6_07_02.Cyc_*",
+     "class": "struct (per cycle)",
+     "count": 1999,
+     "fields": {
+      "Ah_1": [
+       "double"
+      ],
+      "Ah_2": [
+       "double"
+      ],
+      "Ah_T": [
+       "double"
+      ],
+      "Ah_T_Norm": [
+       "double"
+      ],
+      "I_1": [
+       "double"
+      ],
+      "I_2": [
+       "double"
+      ],
+      "I_B": [
+       "double"
+      ],
+      "V": [
+       "double"
+      ],
+      "cycle": [
+       "double"
+      ],
+      "t": [
+       "double"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "file": "Pack_Capacity_Loss_Data.mat",
+   "bytes": 2935,
+   "sha256": "28352a3f00ba954520687bf60f7ae3ab40513fc5828e4e0ff18bfd168e1c13f0",
+   "header": "MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Thu Dec 17 15:13:25 2020",
+   "arrays": [
+    {
+     "path": "output_data_pack",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "Pack_1_06_20",
+      "Pack_2_08_19",
+      "Pack_3_09_03",
+      "Pack_4_04_17",
+      "Pack_5_05_11",
+      "Pack_6_07_02"
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_1_06_20",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "closs2C",
+      "closs1C",
+      "closs01C"
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_1_06_20.closs2C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_1_06_20.closs1C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_1_06_20.closs01C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_2_08_19",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "closs2C",
+      "closs1C",
+      "closs01C"
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_2_08_19.closs2C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_2_08_19.closs1C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_2_08_19.closs01C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_3_09_03",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "closs2C",
+      "closs1C",
+      "closs01C"
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_3_09_03.closs2C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_3_09_03.closs1C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_3_09_03.closs01C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_4_04_17",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "closs2C",
+      "closs1C",
+      "closs01C"
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_4_04_17.closs2C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_4_04_17.closs1C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_4_04_17.closs01C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_5_05_11",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "closs2C",
+      "closs1C",
+      "closs01C"
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_5_05_11.closs2C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_5_05_11.closs1C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_5_05_11.closs01C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_6_07_02",
+     "class": "struct",
+     "dims": [
+      1,
+      1
+     ],
+     "fields": [
+      "closs2C",
+      "closs1C",
+      "closs01C"
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_6_07_02.closs2C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_6_07_02.closs1C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    },
+    {
+     "path": "output_data_pack.Pack_6_07_02.closs01C",
+     "class": "double",
+     "dims": [
+      17,
+      3
+     ]
+    }
+   ]
+  }
+ ]
+}

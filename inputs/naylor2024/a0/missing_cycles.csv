@@ -1,0 +1,7 @@
+pack,missing_cycle_numbers,number_missing,missing_fraction_pct,source
+P20.0/0.0,341-343,2,0.1,"Supplementary Table S2, p. 21, as printed"
+P45.0/0.0,341-343,2,0.1,"Supplementary Table S2, p. 21, as printed"
+P32.5/+25.0,"206-219, 296-306",23,1.2,"Supplementary Table S2, p. 21, as printed"
+P32.5/0.0,"204-216, 294-304, 551-565",38,1.9,"Supplementary Table S2, p. 21, as printed"
+P32.5/-25.0,"148-160, 241-244",15,0.8,"Supplementary Table S2, p. 21, as printed"
+P32.5/-12.5,"148-160, 237-240, 558-560",17,0.9,"Supplementary Table S2, p. 21, as printed"

@@ -1,0 +1,17 @@
+{
+ "patterns": [
+  "(temp|therm|degc|celsius|peltier|plate|tc08|tc_08|thermocouple) (any case)",
+  "^(T|Tc|Ts|Tcell|Tsurf|TC|T_[A-Za-z0-9_]+|T[0-9]+)$ (exact, case as written)"
+ ],
+ "paths_searched": 765,
+ "matches": [],
+ "fields_named_t": [
+  "cyc_data_disc.Pack_1_06_20.Cyc_*.t",
+  "cyc_data_disc.Pack_2_08_19.Cyc_*.t",
+  "cyc_data_disc.Pack_3_09_03.Cyc_*.t",
+  "cyc_data_disc.Pack_4_04_17.Cyc_*.t",
+  "cyc_data_disc.Pack_5_05_11.Cyc_*.t",
+  "cyc_data_disc.Pack_6_07_02.Cyc_*.t"
+ ],
+ "reading": "No variable is named as a temperature. The per-cycle field t sits beside V, I_B, I_1, I_2 and the Ah fields and is by its name a time vector; it is not opened, since its values carry each cycle's duration."
+}
