@@ -1,0 +1,18 @@
+V1's first stop on the real files (DECISIONS.md D111), 7 Dec 2026, after dc55b34 was pushed and before any capacity value was read.
+
+Command: python3 -I src/stage7/s7_analysis.py /mnt/user-data/uploads/Downloads/naylor_stage7/Cycling_Characterisation/Data
+Output, verbatim:
+V1: Pack_1_06_20 throughput_tot_cumsum column 2 decreases (min step -4.3655745685100555e-11)
+
+Every step of throughput_tot_cumsum then listed (throughput only; no capacity read):
+  Pack_1_06_20 column 2: step into row 2000 = np.float64(-4.3655745685100555e-11) Ah at np.float64(13221.8281847398) Ah (24 units in the last place)
+  Pack_1_06_20 column 4: step into row 2000 = np.float64(-4.001776687800884e-11) Ah at np.float64(25977.9219083033) Ah (11 units in the last place)
+  Pack_1_06_20 columns 2 and 3: smallest steps [-4.3655745685100555e-11, 5.4569682106375694e-12], zero steps 0, mean step [6.6109140923698995, 6.378046861781749] Ah per cycle
+  Pack_2_08_19 column 2: step into row 1993 = np.float64(-2.000888343900442e-11) Ah at np.float64(15248.644758368) Ah (11 units in the last place)
+  Pack_2_08_19 columns 2 and 3: smallest steps [-2.000888343900442e-11, 0.0], zero steps 14, mean step [7.624322379184, 7.81114994339635] Ah per cycle
+  Pack_3_09_03 columns 2 and 3: smallest steps [5.308449481308344, 7.368470971327042], zero steps 0, mean step [6.387007848352506, 8.03569101665574] Ah per cycle
+  Pack_4_04_17 columns 2 and 3: smallest steps [0.0, 0.0], zero steps 6, mean step [7.8499661305345, 7.5615278523223495] Ah per cycle
+  Pack_5_05_11 columns 2 and 3: smallest steps [7.516181666485863, 5.038420531360316], zero steps 0, mean step [8.222231717643384, 6.022993844378069] Ah per cycle
+  Pack_6_07_02 column 2: step into row 2000 = np.float64(-4.18367562815547e-11) Ah at np.float64(15455.4949921191) Ah (23 units in the last place)
+  Pack_6_07_02 column 4: step into row 2000 = np.float64(-1.8189894035458565e-11) Ah at np.float64(29150.0364980194) Ah (5 units in the last place)
+  Pack_6_07_02 columns 2 and 3: smallest steps [-4.18367562815547e-11, 2.546585164964199e-11], zero steps 0, mean step [7.72774749605955, 6.84727075295015] Ah per cycle

@@ -99,6 +99,9 @@ def sha256(p):
     return h.hexdigest()
 
 
+AH_TOL = 1e-9          # Ah: V1's tolerance on Ah_Break (D108) and, after D111, on a throughput step
+
+
 class Stop(SystemExit):
     pass
 
@@ -156,12 +159,15 @@ def read(data_dir, expected=None):
             raise Stop(f"V1: {folder} throughput arrays malformed or non-finite")
         for j in (1, 2):
             dif = np.diff(tot[:, j])
-            if np.any(dif < 0):
+            rec[f"tot_cumsum_col{j + 1}_min_step_Ah"] = float(dif.min())
+            rec[f"tot_cumsum_col{j + 1}_negative_steps"] = int((dif < 0).sum())
+            # D111: a step below -AH_TOL stops (V1's own Ah_Break tolerance); steps of rounding size are recorded
+            if np.any(dif < -AH_TOL):
                 raise Stop(f"V1: {folder} throughput_tot_cumsum column {j + 1} decreases (min step {dif.min()})")
         built = np.vstack([np.zeros((1, 4)), tot[[CYC_PER_CHECK * k - 1 for k in range(1, N_CHECKS)], :]])
         dev = float(np.abs(built - bk).max())
         rec["ah_break_max_abs_dev_Ah"] = dev
-        if dev > 1e-9:
+        if dev > AH_TOL:
             raise Stop(f"V1: {folder} Ah_Break differs from the authors' construction by {dev} Ah")
         rec["tot_cumsum_last_row"] = tot[-1, :].tolist()
         rec["dch_cumsum_last_row"] = dch[-1, :].tolist()

@@ -1,0 +1,63 @@
+synthetic files in /tmp/s7v4_rt89lw5b
+PASS the synthetic files carry the real paths and dimensions (60 arrays, from structure.json)
+PASS common level c = 0.04 (got 0.04)
+PASS the fallback is not used
+PASS every cell's L recovered to 1e-9 relative
+PASS every cell's L_Ah (check interpolation) recovered to 1e-9 relative
+PASS every cell's throughput at L (whole-cycle interpolation) recovered
+PASS s1 = 1.272517557 recovered (got 1.272517557)
+PASS s2 = 6.796794859 recovered (got 6.796794859)
+PASS s_b = 4.034656208 recovered (got 4.034656208)
+PASS s_w = 3.272169411 recovered (got 3.272169411)
+PASS beta = 0.8110156708 recovered (got 0.8110156708)
+PASS tau = -0.8069312416 recovered (got -0.8069312416)
+PASS pi = -0.05 recovered (got -0.05)
+PASS s_pf = 3.227724966 recovered (got 3.227724966)
+PASS the uniform pairs' sigma recovered
+PASS the planted position term pi recovered
+PASS tau equals -beta s_b 25 of the plant
+PASS P32.5/+25.0: d recovered
+PASS P32.5/+25.0: s_p recovered
+PASS P32.5/+25.0: dL_cycles recovered
+PASS P32.5/+25.0: dL_Ah recovered
+PASS P32.5/+25.0: the three throughput shares recovered
+PASS P32.5/+25.0: warm cell first, ageing with throughput
+PASS P32.5/-25.0: d recovered
+PASS P32.5/-25.0: s_p recovered
+PASS P32.5/-25.0: dL_cycles recovered
+PASS P32.5/-25.0: dL_Ah recovered
+PASS P32.5/-25.0: the three throughput shares recovered
+PASS P32.5/-25.0: warm cell first, ageing with throughput
+PASS P32.5/-12.5: d recovered
+PASS P32.5/-12.5: s_p recovered
+PASS P32.5/-12.5: dL_cycles recovered
+PASS P32.5/-12.5: dL_Ah recovered
+PASS P32.5/-12.5: the three throughput shares recovered
+PASS P32.5/-12.5: warm cell first, ageing with throughput
+PASS pair_diff|P20.0/0.0 recovered
+PASS pi_u|P20.0/0.0 recovered
+PASS pair_diff|P45.0/0.0 recovered
+PASS pi_u|P45.0/0.0 recovered
+PASS pair_diff|P32.5/0.0 recovered
+PASS pi_u|P32.5/0.0 recovered
+PASS rate form: with linear fade through zero the levers equal the registered ones
+PASS loss form: with linear fade through zero the levers equal the registered ones
+PASS without the first interval: c' = 0.04 recovered
+PASS without the first interval: every L' recovered
+PASS without the first interval: levers, s_w and beta recovered
+PASS the registered intervals contain their point values
+PASS Stage 2's form: se = sigma / dT
+PASS V1 passes on the synthetic files
+PASS the power is evaluated at sd(e)_u
+PASS noisy plants: the interval of s_b covers the planted value in 12 of 12
+PASS noisy plants: the interval of s_w covers the planted value in 12 of 12
+PASS noisy plants: the interval of beta covers the planted value in 12 of 12
+PASS noisy plants: the interval of s_pf covers the planted value in 12 of 12
+PASS noisy plants: the intervals of d_p cover the planted values in 35 of 36
+PASS V1 stops on mixed_sign: V1: Pack_2_08_19 closs01C column 2 has no single sign
+PASS V1 stops on nan: V1: Pack_3_09_03 closs01C holds a non-finite value
+PASS V1 stops on ah_break: V1: Pack_4_04_17 Ah_Break differs from the authors' construction by 1.0000003385357559e-06 Ah
+PASS V1 stops on decreasing: V1: Pack_5_05_11 throughput_tot_cumsum column 2 decreases (min step -38.599999999998545)
+PASS V1 stops on a manifest mismatch: V1: Ah_Break.mat differs from the manifest (size 3880, sha256 27686ae06d399641684de0ed5e129bc7ba0ef4397e6f4194b56c6d6a7d13ab6a)
+
+ALL PASS (bootstrap draws 100000)

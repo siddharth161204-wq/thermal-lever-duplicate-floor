@@ -142,7 +142,7 @@ def v1(data):
             i = CM.cell_index(p["id"], pos)
             if not np.all(np.isfinite(col)):
                 raise V1Stop(f"V1: throughput_tot_cumsum of {p['name']} {pos} holds a non-finite value")
-            if not np.all(np.diff(col) >= 0):
+            if not np.all(np.diff(col) >= -1e-9):          # D111 (amended after the first V1 stop)
                 raise V1Stop(f"V1: throughput_tot_cumsum of {p['name']} {pos} decreases")
             A[i, 0] = 0.0
             A[i, 1:] = col

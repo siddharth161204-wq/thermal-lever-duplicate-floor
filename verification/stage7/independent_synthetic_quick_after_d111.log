@@ -1,0 +1,29 @@
+planted: c = 0.04, lifetimes 550.3 to 1800.0 cycles, s1 1.500, s2 6.200, s_b 3.850, s_w 3.000 % per K, beta 0.779221
+running ind7.py on the planted files ...
+{
+ "out": "/tmp/ind7_synth_ke2j9ous/main.json",
+ "seconds": 2.4,
+ "verdicts": {
+  "P1": true,
+  "P2": true,
+  "P3": true,
+  "P4": true,
+  "P5": true
+ },
+ "fallback": false,
+ "keys": 2456
+}
+   V1 stop (mixed): V1: closs01C of P45.0/0.0 B1 (B1108) has mixed signs (a zero counts as a sign of its own)
+   V1 stop (zero): V1: closs01C of P32.5/0.0 B1 (B1104) has mixed signs (a zero counts as a sign of its own)
+   V1 stop (nonfinite): V1: closs01C of P32.5/-12.5 B2 (B1102) holds a non-finite value
+   V1 stop (nonfinite_tot): V1: throughput_tot_cumsum of P32.5/-25.0 B1 holds a non-finite value
+   V1 stop (decreasing): V1: throughput_tot_cumsum of P32.5/+25.0 B2 decreases
+   V1 stop (ahbreak): V1: Ah_Break of P32.5/0.0 differs from the authors' construction (largest difference 1.0000003385357559e-06 Ah)
+   V1 stop (manifest): V1: a file's size or SHA-256 differs from inputs/naylor2024/MANIFEST.md
+
+456 checks passed, 0 failed
+SYNTHETIC TEST PASSED in 12 s
+
+real	0m13.019s
+user	0m18.926s
+sys	0m1.028s
