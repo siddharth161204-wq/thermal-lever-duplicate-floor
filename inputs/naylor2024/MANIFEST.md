@@ -11,6 +11,7 @@ The files were downloaded through the author's browser to the author's laptop on
 | README.txt | https://zenodo.org/api/records/10207731/files/README.txt/content | 1,910 | eae01f915f6349a8b9a1eb80f955f2dd | 61530465a3555d334474206ed240e864694fab3ecc9b69d9c1f4cde7460a0d96 |
 | Cycling_Characterisation.zip | https://zenodo.org/api/records/10207731/files/Cycling_Characterisation.zip/content | 817,615,953 | a3d66e6a1406bc52e00e090e5dd096f2 | 2d7335faab7c2b9baeeb89e7969b9411445105c5083680560b252689e5245466 |
 | OCV_Fitting.zip | https://zenodo.org/api/records/10207731/files/OCV_Fitting.zip/content | 20,137,716 | fdfa4e401bef6bc800167dd7a3b82531 | 32929204f0e0f5b287d7557298be220f8aa7f03fa6c921d0219305a2c574aa78 |
+| Raw_Data.zip | https://zenodo.org/api/records/10207731/files/Raw_Data.zip/content | 16,210,364,840 | 6418e91f6edcbc993dafdd6346fe5c7d | 1c2160047d04ffe9179372d4cf1e47b1ace7e6f560c330255be38a0fbb7a00ab |
 
 The members of Cycling_Characterisation.zip that this stage reads, as extracted (the structure of all nine .mat files is in `a0/structure.json`):
 
@@ -34,12 +35,13 @@ OCV_Fitting.zip holds the authors' OCV-fitting code (`Codes/OCVFitting.m` was re
 
 The archives' `Figures` folders were not opened.
 
+Raw_Data.zip was asked for because the processed files hold each cell's current but no temperature (D101), and the author approved its download on 7 December 2026, for the logged plate temperatures, which enter beside the set points and never in a scored result (D102). It finished downloading at 11:23 UTC, after every outcome had been opened, and was read as DECISIONS.md D114 records, post hoc: its 2,447 member names, without sizes (`raw_archive_names.txt`); the code files `Codes/Functions/ReadPico.m`, `ReadBaSyTec.m` and `BaSyTec2TimeTable.m`, `Codes/Pack_Import_and_Synchronise.m` and `Codes/Cycling_Sorting.m`, with the other `Codes/*.m` searched for temperature; the header lines of `Data/Pack/Pico/01_1S2P_Deg_000_125_Cyc.csv` and of its older copy in `Pico/Old/000_Cyc/` (18 channels, all in mV; no value read); and, from each of the 96 pack-cycling exports `Data/Pack/<pack>/Cycling_Data/NN_*_Cycling_*.txt`, the header lines and, of each row, only the time and the channels named as temperatures, T1 and T_2 (`src/stage7/raw_temperature.py`, `verification/stage7/raw_temperature/`). Nothing else in it was opened: not the cells' or packs' characterisation exports, not the TC-08 files' values and not `Output_Data/`. The archive holds no log of the plates' thermocouples.
+
 ## Not taken
 
 | File | Bytes | MD5 (the record's) | Why |
 |---|---|---|---|
 | EIS.zip | 257,439,139 | 61dcfb344922bde7615a1c8cb293fed8 | Impedance spectra at start and end of life; no quantity of this stage uses them. |
-| Raw_Data.zip | 16,210,364,840 | 6418e91f6edcbc993dafdd6346fe5c7d | The processed files hold each cell's current but no temperature (D101), so the brief's rule applied: the author was asked for the raw archive on 7 December 2026 and approved its download, for the logged plate temperatures, which enter beside the set points and never in a scored result (D102). The download was still running when Part A0 was pushed; its SHA-256 is added here when it completes, and only its temperature channels are read. |
 
 ## Papers read, not redistributed
 

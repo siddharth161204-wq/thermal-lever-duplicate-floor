@@ -1,0 +1,40 @@
+{
+ "resolved": {
+  "case": "35 C ambient, 1C, h = 10 W/(m2 K)",
+  "q_W": 0.4678198927386327,
+  "stage4_q_W": 0.4678198927386327,
+  "dT_cell_K": 0.36795993096200164,
+  "stage4_dT_cell_K": 0.3679599309620585,
+  "diff_K": -5.684341886080802e-14,
+  "tolerance_K": 1e-09,
+  "pass": true
+ },
+ "radial": [
+  {
+   "h": 5.0,
+   "max_abs_diff_K": 9.71437646768436e-07,
+   "tolerance_K": 0.001,
+   "pass": true
+  },
+  {
+   "h": 10.0,
+   "max_abs_diff_K": 9.675423946475803e-07,
+   "tolerance_K": 0.001,
+   "pass": true
+  },
+  {
+   "h": 25.0,
+   "max_abs_diff_K": 9.568886527588916e-07,
+   "tolerance_K": 0.001,
+   "pass": true
+  }
+ ],
+ "radial_checkout": {
+  "path": "external/m50-radial-vs-resolved-field",
+  "head": "ca94d26ccae5b65e83101b6bdd374d9599c00937",
+  "tag": "v1.4.0",
+  "tracked_files_changed": "",
+  "unchanged_at_tag": true
+ },
+ "pass": true
+}

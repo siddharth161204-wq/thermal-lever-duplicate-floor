@@ -156,10 +156,13 @@ def bootstrap(lnL, sigma, ctx, A, seed_k, n, chi=True, with_ah=True):
     return out
 
 
+T3 = 3.182                 # D103 (3) and (5): t(3) = 3.182 as registered (D112; the exact 3.18245 was used before)
+
+
 def stage2_form(point, sigma, dT):
-    """D103 (3): s +- 1.96 se and +- t(3) se, se = sigma sqrt(1/2 + 1/2) / dT (two cells a pack), in % per K."""
+    """D103 (3): s +- 1.96 se and +- 3.182 se, se = sigma sqrt(1/2 + 1/2) / dT (two cells a pack), in % per K."""
     se = 100.0 * sigma * math.sqrt(0.5 + 0.5) / dT
-    t3 = C.t975(3)
+    t3 = T3
     return {"se": se, "z": [point - 1.96 * se, point + 1.96 * se], "t3": [point - t3 * se, point + t3 * se], "t3_value": t3}
 
 
@@ -233,7 +236,7 @@ def run(data_dir, n_boot=C.N_BOOT, expected=None, power_sim=True):
         return {"total": A[a, -1] / (A[a, -1] + A[b, -1]), "discharge": Adch[a] / (Adch[a] + Adch[b]),
                 "to_first_crossing": Aa / (Aa + Ab), "first_crossing_cycles": Lm}
     uni_sh = {T: shares(ctx.uni[T]["B1"], ctx.uni[T]["B2"]) for T in ctx.uni}
-    t3 = C.t975(3)
+    t3 = T3
     for kind in ("total", "discharge", "to_first_crossing"):
         sd_sh = math.sqrt(sum((uni_sh[T][kind] - 0.5) ** 2 for T in uni_sh) / 3.0)
         sh[kind]["sd_sh"] = sd_sh

@@ -1,0 +1,474 @@
+{
+ "decision": "D106",
+ "conditions": {
+  "T_amb_C": 25.0,
+  "R_25C_ohm": 0.02664699559562891,
+  "capacity_Ah": 5.0,
+  "q_registered_W": 0.6661748898907227,
+  "h_registered": 10.0,
+  "h_list": [
+   5.0,
+   10.0,
+   25.0
+  ],
+  "emissivity": 0.8,
+  "spreads_C": [
+   0.471,
+   0.227
+  ],
+  "cooling": "convection and grey radiation from the whole outer surface, as Stages 1 and 4"
+ },
+ "mesh_nodes_half_model": 39990,
+ "V6": {
+  "resolved": {
+   "case": "35 C ambient, 1C, h = 10 W/(m2 K)",
+   "q_W": 0.4678198927386327,
+   "stage4_q_W": 0.4678198927386327,
+   "dT_cell_K": 0.36795993096200164,
+   "stage4_dT_cell_K": 0.3679599309620585,
+   "diff_K": -5.684341886080802e-14,
+   "tolerance_K": 1e-09,
+   "pass": true
+  },
+  "radial": [
+   {
+    "h": 5.0,
+    "max_abs_diff_K": 9.71437646768436e-07,
+    "tolerance_K": 0.001,
+    "pass": true
+   },
+   {
+    "h": 10.0,
+    "max_abs_diff_K": 9.675423946475803e-07,
+    "tolerance_K": 0.001,
+    "pass": true
+   },
+   {
+    "h": 25.0,
+    "max_abs_diff_K": 9.568886527588916e-07,
+    "tolerance_K": 0.001,
+    "pass": true
+   }
+  ],
+  "radial_checkout": {
+   "path": "external/m50-radial-vs-resolved-field",
+   "head": "ca94d26ccae5b65e83101b6bdd374d9599c00937",
+   "tag": "v1.4.0",
+   "tracked_files_changed": "",
+   "unchanged_at_tag": true
+  },
+  "pass": true
+ },
+ "resolved": [
+  {
+   "q_W": 0.6661748898907227,
+   "h": 5.0,
+   "base_h": null,
+   "refine": 1.0,
+   "nodes": 39990,
+   "newton_iterations": 5,
+   "T_max_C": 37.800379618671286,
+   "T_min_C": 37.275970306144586,
+   "T_vol_mean_C": 37.53185011288582,
+   "T_surface_mean_C": 37.318703951819714,
+   "dT_cell_K": 0.5244093125267,
+   "dT_hot_minus_mean_K": 0.26852950578546597,
+   "hot": {
+    "r_mm": 0.0,
+    "z_mm": 35.05,
+    "theta_deg": 0.0
+   },
+   "cold": {
+    "r_mm": 10.55,
+    "z_mm": 65.32846185999999,
+    "theta_deg": 0.0
+   },
+   "energy_residual_rel": -6.627924642519217e-13,
+   "cg_all_converged": true,
+   "wall_s": 21.445554733276367,
+   "heat": "registered: 1C discharge of 5.0 Ah",
+   "heat_key": "registered",
+   "T_lumped_C": 37.31871764872034,
+   "over_0.471": 1.1133955679972398,
+   "over_0.227": 2.310173182937004
+  },
+  {
+   "q_W": 0.6661748898907227,
+   "h": 10.0,
+   "base_h": null,
+   "refine": 1.0,
+   "nodes": 39990,
+   "newton_iterations": 4,
+   "T_max_C": 33.78108523800199,
+   "T_min_C": 33.25707857647183,
+   "T_vol_mean_C": 33.51266167958971,
+   "T_surface_mean_C": 33.29972417541029,
+   "dT_cell_K": 0.5240066615301657,
+   "dT_hot_minus_mean_K": 0.26842355841228027,
+   "hot": {
+    "r_mm": 0.0,
+    "z_mm": 35.05,
+    "theta_deg": 0.0
+   },
+   "cold": {
+    "r_mm": 10.55,
+    "z_mm": 65.32846185999999,
+    "theta_deg": 0.0
+   },
+   "energy_residual_rel": -5.053021754115733e-13,
+   "cg_all_converged": true,
+   "wall_s": 17.864057302474976,
+   "heat": "registered: 1C discharge of 5.0 Ah",
+   "heat_key": "registered",
+   "T_lumped_C": 33.29973326432287,
+   "over_0.471": 1.1125406826542796,
+   "over_0.227": 2.30839939000073
+  },
+  {
+   "q_W": 0.6661748898907227,
+   "h": 25.0,
+   "base_h": null,
+   "refine": 1.0,
+   "nodes": 39990,
+   "newton_iterations": 4,
+   "T_max_C": 29.646429086627734,
+   "T_min_C": 29.123654592178184,
+   "T_vol_mean_C": 29.37832874078248,
+   "T_surface_mean_C": 29.166027497053108,
+   "dT_cell_K": 0.5227744944495498,
+   "dT_hot_minus_mean_K": 0.2681003458452551,
+   "hot": {
+    "r_mm": 0.0,
+    "z_mm": 35.05,
+    "theta_deg": 0.0
+   },
+   "cold": {
+    "r_mm": 10.55,
+    "z_mm": 65.32846185999999,
+    "theta_deg": 0.0
+   },
+   "energy_residual_rel": -2.6931672673651134e-13,
+   "cg_all_converged": true,
+   "wall_s": 17.7919340133667,
+   "heat": "registered: 1C discharge of 5.0 Ah",
+   "heat_key": "registered",
+   "T_lumped_C": 29.166031901094982,
+   "over_0.471": 1.1099246166657109,
+   "over_0.227": 2.302971341187444
+  },
+  {
+   "q_W": 0.626803953898181,
+   "h": 5.0,
+   "base_h": null,
+   "refine": 1.0,
+   "nodes": 39990,
+   "newton_iterations": 5,
+   "T_max_C": 37.06459167863068,
+   "T_min_C": 36.571172000748845,
+   "T_vol_mean_C": 36.81193148532071,
+   "T_surface_mean_C": 36.61138072442003,
+   "dT_cell_K": 0.49341967788183183,
+   "dT_hot_minus_mean_K": 0.25266019330996414,
+   "hot": {
+    "r_mm": 0.0,
+    "z_mm": 35.05,
+    "theta_deg": 0.0
+   },
+   "cold": {
+    "r_mm": 10.55,
+    "z_mm": 65.32846185999999,
+    "theta_deg": 0.0
+   },
+   "energy_residual_rel": -8.099900870177926e-13,
+   "cg_all_converged": true,
+   "wall_s": 21.700019121170044,
+   "heat": "beside: 1C discharge of the model paper's 4.85 Ah (q x 0.9409)",
+   "heat_key": "paper_capacity",
+   "T_lumped_C": 36.61139283822422,
+   "over_0.471": 1.0476001653542077,
+   "over_0.227": 2.1736549686424307
+  },
+  {
+   "q_W": 0.626803953898181,
+   "h": 10.0,
+   "base_h": null,
+   "refine": 1.0,
+   "nodes": 39990,
+   "newton_iterations": 4,
+   "T_max_C": 33.26844550506206,
+   "T_min_C": 32.77540566666039,
+   "T_vol_mean_C": 33.0158852580542,
+   "T_surface_mean_C": 32.8155313355507,
+   "dT_cell_K": 0.4930398384016712,
+   "dT_hot_minus_mean_K": 0.25256024700786384,
+   "hot": {
+    "r_mm": 0.0,
+    "z_mm": 35.05,
+    "theta_deg": 0.0
+   },
+   "cold": {
+    "r_mm": 10.55,
+    "z_mm": 65.32846185999999,
+    "theta_deg": 0.0
+   },
+   "energy_residual_rel": -5.338530772516131e-13,
+   "cg_all_converged": true,
+   "wall_s": 14.291911840438843,
+   "heat": "beside: 1C discharge of the model paper's 4.85 Ah (q x 0.9409)",
+   "heat_key": "paper_capacity",
+   "T_lumped_C": 32.815539369552084,
+   "over_0.471": 1.0467937121054591,
+   "over_0.227": 2.1719816669677146
+  },
+  {
+   "q_W": 0.626803953898181,
+   "h": 25.0,
+   "base_h": null,
+   "refine": 1.0,
+   "nodes": 39990,
+   "newton_iterations": 4,
+   "T_max_C": 29.372618600650185,
+   "T_min_C": 28.880739109584795,
+   "T_vol_mean_C": 29.120362729001954,
+   "T_surface_mean_C": 28.920607985407003,
+   "dT_cell_K": 0.4918794910653901,
+   "dT_hot_minus_mean_K": 0.2522558716482308,
+   "hot": {
+    "r_mm": 0.0,
+    "z_mm": 35.05,
+    "theta_deg": 0.0
+   },
+   "cold": {
+    "r_mm": 10.55,
+    "z_mm": 65.32846185999999,
+    "theta_deg": 0.0
+   },
+   "energy_residual_rel": -2.4514023188992456e-13,
+   "cg_all_converged": true,
+   "wall_s": 13.920050382614136,
+   "heat": "beside: 1C discharge of the model paper's 4.85 Ah (q x 0.9409)",
+   "heat_key": "paper_capacity",
+   "T_lumped_C": 28.920611879472858,
+   "over_0.471": 1.0443301296505099,
+   "over_0.227": 2.1668700046933482
+  },
+  {
+   "q_W": 0.07401943221008031,
+   "h": 5.0,
+   "base_h": null,
+   "refine": 1.0,
+   "nodes": 39990,
+   "newton_iterations": 4,
+   "T_max_C": 26.460120960592008,
+   "T_min_C": 26.40184805043924,
+   "T_vol_mean_C": 26.430282972102304,
+   "T_surface_mean_C": 26.406597355205292,
+   "dT_cell_K": 0.058272910152766144,
+   "dT_hot_minus_mean_K": 0.029837988489703093,
+   "hot": {
+    "r_mm": 0.0,
+    "z_mm": 35.05,
+    "theta_deg": 0.0
+   },
+   "cold": {
+    "r_mm": 10.55,
+    "z_mm": 65.32846185999999,
+    "theta_deg": 0.0
+   },
+   "energy_residual_rel": -7.248303055437944e-13,
+   "cg_all_converged": true,
+   "wall_s": 17.927947759628296,
+   "heat": "beside: the model paper's C/3 charge ((5/3 A)^2 R)",
+   "heat_key": "c3_charge",
+   "T_lumped_C": 26.40659752147451,
+   "over_0.471": 0.12372167760672217,
+   "over_0.227": 0.25670885529852927
+  },
+  {
+   "q_W": 0.07401943221008031,
+   "h": 10.0,
+   "base_h": null,
+   "refine": 1.0,
+   "nodes": 39990,
+   "newton_iterations": 4,
+   "T_max_C": 25.986991600539056,
+   "T_min_C": 25.928765177498633,
+   "T_vol_mean_C": 25.957165846032353,
+   "T_surface_mean_C": 25.933504323717955,
+   "dT_cell_K": 0.05822642304042347,
+   "dT_hot_minus_mean_K": 0.029825754506703106,
+   "hot": {
+    "r_mm": 0.0,
+    "z_mm": 35.05,
+    "theta_deg": 0.0
+   },
+   "cold": {
+    "r_mm": 10.55,
+    "z_mm": 65.32846185999999,
+    "theta_deg": 0.0
+   },
+   "energy_residual_rel": -4.959069214080021e-13,
+   "cg_all_converged": true,
+   "wall_s": 17.81586265563965,
+   "heat": "beside: the model paper's C/3 charge ((5/3 A)^2 R)",
+   "heat_key": "c3_charge",
+   "T_lumped_C": 25.933504433243172,
+   "over_0.471": 0.12362297885440228,
+   "over_0.227": 0.2565040662573721
+  },
+  {
+   "q_W": 0.07401943221008031,
+   "h": 25.0,
+   "base_h": null,
+   "refine": 1.0,
+   "nodes": 39990,
+   "newton_iterations": 4,
+   "T_max_C": 25.51767637301151,
+   "T_min_C": 25.45958861169919,
+   "T_vol_mean_C": 25.487886994622897,
+   "T_surface_mean_C": 25.46429708141551,
+   "dT_cell_K": 0.05808776131232207,
+   "dT_hot_minus_mean_K": 0.02978937838861384,
+   "hot": {
+    "r_mm": 0.0,
+    "z_mm": 35.05,
+    "theta_deg": 0.0
+   },
+   "cold": {
+    "r_mm": 10.55,
+    "z_mm": 65.32846185999999,
+    "theta_deg": 0.0
+   },
+   "energy_residual_rel": -2.4748473960626193e-13,
+   "cg_all_converged": true,
+   "wall_s": 12.308059692382812,
+   "heat": "beside: the model paper's C/3 charge ((5/3 A)^2 R)",
+   "heat_key": "c3_charge",
+   "T_lumped_C": 25.46429713477454,
+   "over_0.471": 0.12332858028093859,
+   "over_0.227": 0.25589322164018535
+  }
+ ],
+ "radial": {
+  "checkout": "/home/user/thermal-lever-duplicate-floor/external/m50-radial-vs-resolved-field",
+  "q_W": 0.6661748898907227,
+  "T_amb_C": 25.0,
+  "props": {
+   "T_C": 25.0,
+   "rho": 2938.6852248394002,
+   "cp": 842.3972520912723,
+   "k_across": 1.225063080816923,
+   "k_along": 25.091576331499663,
+   "source": "O'Regan et al. 2022 (Electrochim. Acta 425, 140700) through PyBaMM 26.9.0.0 parameter set ORegan2022, effective roll values at 25 C (the set's reference temperature), computed as in the two-cell study (doi:10.5281/zenodo.23253738, inputs/oregan2022_properties.py)"
+  },
+  "cell": {
+   "R": 0.01055,
+   "H": 0.0701,
+   "n_units": 45
+  },
+  "rows": [
+   {
+    "h": 5.0,
+    "R_m": 0.01055,
+    "H_m": 0.0701,
+    "k_across": 1.225063080816923,
+    "k_z": 25.091576331499663,
+    "beta": 142.32200699977005,
+    "h_e": 4.98838634534194,
+    "q_vol_W_m3": 27177.871998742325,
+    "nodes": 901,
+    "T_core_C": 50.43006715943093,
+    "T_surface_C": 49.8945320382412,
+    "core_minus_surface_K": 0.5355351211897315,
+    "delta_axis_K": 0.08860080537627188,
+    "delta_surface_K": 0.0867349493898439,
+    "hottest_C": 50.45960076122302,
+    "coldest_C": 49.83670873864797,
+    "hottest_minus_coldest_K": 0.6228920225750514,
+    "T_mean_C": 50.162371174634764,
+    "heat_balance_rel": 5.9228014551292555e-12,
+    "ends_share": 0.13176746018200727,
+    "V6_max_abs_diff_from_analytic_K": 9.71437646768436e-07,
+    "V6_pass": true,
+    "over_0.471": 1.3224883706476676,
+    "over_0.227": 2.74401772059494,
+    "core_minus_surface_over_0.471": 1.1370172424410434,
+    "core_minus_surface_over_0.227": 2.3591855559019006
+   },
+   {
+    "h": 10.0,
+    "R_m": 0.01055,
+    "H_m": 0.0701,
+    "k_across": 1.225063080816923,
+    "k_z": 25.091576331499663,
+    "beta": 283.9843946619636,
+    "h_e": 9.953653032901824,
+    "q_vol_W_m3": 27177.871998742325,
+    "nodes": 901,
+    "T_core_C": 37.96820351795273,
+    "T_surface_C": 37.4336823422725,
+    "core_minus_surface_K": 0.5345211756802328,
+    "delta_axis_K": 0.090155535265349,
+    "delta_surface_K": 0.08643951996396955,
+    "hottest_C": 37.99825536304118,
+    "coldest_C": 37.37605599562985,
+    "hottest_minus_coldest_K": 0.6221993674113335,
+    "T_mean_C": 37.70108597562659,
+    "heat_balance_rel": -3.895759779822208e-12,
+    "ends_share": 0.1327149606311648,
+    "V6_max_abs_diff_from_analytic_K": 9.675423946475803e-07,
+    "V6_pass": true,
+    "over_0.471": 1.3210177652045298,
+    "over_0.227": 2.740966376261381,
+    "core_minus_surface_over_0.471": 1.134864491890091,
+    "core_minus_surface_over_0.227": 2.3547188355957394
+   },
+   {
+    "h": 25.0,
+    "R_m": 0.01055,
+    "H_m": 0.0701,
+    "k_across": 1.225063080816923,
+    "k_z": 25.091576331499663,
+    "beta": 705.0593820575369,
+    "h_e": 24.71233134111667,
+    "q_vol_W_m3": 27177.871998742325,
+    "nodes": 901,
+    "T_core_C": 30.488965255882626,
+    "T_surface_C": 29.957435742818035,
+    "core_minus_surface_K": 0.5315295130645907,
+    "delta_axis_K": 0.09474019642901624,
+    "delta_surface_K": 0.0855659334982043,
+    "hottest_C": 30.520545321358963,
+    "coldest_C": 29.900391787152564,
+    "hottest_minus_coldest_K": 0.6201535342063984,
+    "T_mean_C": 30.223554166040472,
+    "heat_balance_rel": 2.980116240196131e-11,
+    "ends_share": 0.13551156148329943,
+    "V6_max_abs_diff_from_analytic_K": 9.568886527588916e-07,
+    "V6_pass": true,
+    "over_0.471": 1.3166741702895932,
+    "over_0.227": 2.7319538951823716,
+    "core_minus_surface_over_0.471": 1.1285127665914878,
+    "core_minus_surface_over_0.227": 2.3415397051303555
+   }
+  ]
+ },
+ "registered": {
+  "dT_cell_K": 0.5240066615301657,
+  "over_0.471": 1.1125406826542796,
+  "over_0.227": 2.30839939000073,
+  "hot": {
+   "r_mm": 0.0,
+   "z_mm": 35.05,
+   "theta_deg": 0.0
+  },
+  "cold": {
+   "r_mm": 10.55,
+   "z_mm": 65.32846185999999,
+   "theta_deg": 0.0
+  },
+  "T_max_C": 33.78108523800199,
+  "T_min_C": 33.25707857647183
+ },
+ "compared_quantities_differ": "the model paper's 0.471 and 0.227 C are the largest differences between four cells' lumped surface temperatures during a discharge, reached at low state of charge; the resolved value is a steady difference inside one cell at the discharge's mean heat"
+}

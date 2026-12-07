@@ -1,0 +1,32 @@
+{
+ "_note": "D114 (2): the header line, and only the header line, of two TC-08 files of the raw archive, read on the author's laptop on 7 December 2026 with `unzip -p ... | head -1`; no value of any channel was read. The first column has no name (the time).",
+ "members": [
+  "Raw_Data/Data/Pack/Pico/01_1S2P_Deg_000_125_Cyc.csv",
+  "Raw_Data/Data/Pack/Pico/Old/000_Cyc/1S2P_Deg_000_125_Cyc.csv"
+ ],
+ "header_line_both": ",3/2 S0 Ave. (mV),3/2 S1 Ave. (mV),3/2 S2 Ave. (mV),3/1 S0 Ave. (mV),3/1 S1 Ave. (mV),3/1 S2 Ave. (mV),1/2 S0 Ave. (mV),1/2 S1 Ave. (mV),1/2 S2 Ave. (mV),1/1 S0 Ave. (mV),1/1 S1 Ave. (mV),1/1 S2 Ave. (mV),2/2 S0 Ave. (mV),2/2 S1 Ave. (mV),2/2 S2 Ave. (mV),2/1 S0 Ave. (mV),2/1 S1 Ave. (mV),2/1 S2 Ave. (mV)",
+ "channels": [
+  "3/2 S0 Ave. (mV)",
+  "3/2 S1 Ave. (mV)",
+  "3/2 S2 Ave. (mV)",
+  "3/1 S0 Ave. (mV)",
+  "3/1 S1 Ave. (mV)",
+  "3/1 S2 Ave. (mV)",
+  "1/2 S0 Ave. (mV)",
+  "1/2 S1 Ave. (mV)",
+  "1/2 S2 Ave. (mV)",
+  "1/1 S0 Ave. (mV)",
+  "1/1 S1 Ave. (mV)",
+  "1/1 S2 Ave. (mV)",
+  "2/2 S0 Ave. (mV)",
+  "2/2 S1 Ave. (mV)",
+  "2/2 S2 Ave. (mV)",
+  "2/1 S0 Ave. (mV)",
+  "2/1 S1 Ave. (mV)",
+  "2/1 S2 Ave. (mV)"
+ ],
+ "channel_count": 18,
+ "channels_in_mV": 18,
+ "channels_named_as_temperature": 0,
+ "authors_code_names": "Codes/Pack_Import_and_Synchronise.m: dir_shunts = S0_1_1, S1_1_1, S2_1_1, ... S2_3_2 (three per pack, pack m taking entries 3m-2 to 3m)"
+}

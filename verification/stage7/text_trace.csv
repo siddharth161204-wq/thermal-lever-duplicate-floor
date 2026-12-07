@@ -1,0 +1,855 @@
+text,line,as_printed,kind,matches (keys of results/stage7_paper_numbers.json) or note
+README.md,199,Stage 7,stage,
+README.md,199,stage7,identifier,
+README.md,201,doi.org/10.5281/zenodo.10207731,doi,
+README.md,201,"Communications Engineering 3, 2, 2024",citation,
+README.md,201,"Journal of Energy Storage 129, 116942, 2025",citation,
+README.md,201,CC BY 4.0,licence,
+README.md,201,P32.5/+25.0,pack,
+README.md,201,P32.5/-25.0,pack,
+README.md,201,P32.5/-12.5,pack,
+README.md,201,Stages 1 to 6,stage,
+README.md,201,Stage 4,stage,
+README.md,201,Stage 7,stage,
+README.md,201,SLPB11543140H5,identifier,
+README.md,201,B2,identifier,
+README.md,201,B1,identifier,
+README.md,201,M50T,identifier,
+README.md,201,D99,identifier,
+README.md,201,D113,identifier,
+README.md,201,2C,ordinal_or_unit,
+README.md,201,0.1C,ordinal_or_unit,
+README.md,201,5,number,"sources.naylor.nominal_Ah; sources.rules.alpha_pct; sources.rules.p7_share_pct; partB.h_list[0]; partC.by_source.Stage 7, Part A.n; partC.by_source.Stage 3.n; checks.v2_attempt1.ends_beyond_3; levers.without_first.s_b.ci95[1]; levers.without_first.s_w.ci95[1]; levers.without_first.s_pf.ci95[1] ..."
+README.md,201,"2,000",number,sources.naylor.cycles_per_pack
+README.md,201,20,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,201,125,number,sources.naylor.check_interval_cycles
+README.md,201,20.0,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,201,32.5,number,sources.naylor.set_points_C[1]; sources.naylor.held_mean_C; cells.rows[6].T_C; cells.rows[7].T_C; raw_archive.T1.P32.5/0.0.set_point_B1_C
+README.md,201,45.0,number,sources.naylor.set_points_C[2]; cells.rows[2].T_C; cells.rows[3].T_C; cells.rows[5].T_C; cells.rows[8].T_C; held.packs.P32.5/+25.0.T_warm; held.packs.P32.5/-25.0.T_warm; raw_archive.T1.P45.0/0.0.set_point_B1_C; raw_archive.T1.P32.5/-25.0.set_point_B1_C
+README.md,201,32.5,number,sources.naylor.set_points_C[1]; sources.naylor.held_mean_C; cells.rows[6].T_C; cells.rows[7].T_C; raw_archive.T1.P32.5/0.0.set_point_B1_C
+README.md,201,25,number,sources.naylor.held_dT_K[0]; sources.naylor.held_dT_K[1]; sources.fasolato.ambient_C; partB.h_list[2]; partB.T_amb_C; partC.kit_temperatures_C[1]
+README.md,201,25,number,sources.naylor.held_dT_K[0]; sources.naylor.held_dT_K[1]; sources.fasolato.ambient_C; partB.h_list[2]; partB.T_amb_C; partC.kit_temperatures_C[1]
+README.md,201,12.5,number,sources.naylor.held_dT_K[2]
+README.md,201,38.8,number,sources.naylor.set_points_C[3]; cells.rows[10].T_C; held.packs.P32.5/-12.5.T_warm; raw_archive.T1.P32.5/-12.5.set_point_B1_C
+README.md,201,26.3,number,sources.naylor.set_points_C[4]; cells.rows[11].T_C; held.packs.P32.5/-12.5.T_cool
+README.md,201,500,number,sources.fasolato.cycles_simulated
+README.md,203,`bb51f42`,code,commit or SHA-256 in push_times.json
+README.md,203,`3c01cc180f585e55912794cba7c7e048b31e69c877f3f2b9da627d83ef2fb5b1`,code,
+README.md,203,`3a2bb7d`,code,commit or SHA-256 in push_times.json
+README.md,203,`f872de7`,code,commit or SHA-256 in push_times.json
+README.md,203,`dc55b34`,code,commit or SHA-256 in push_times.json
+README.md,203,`56b7e55`,code,commit or SHA-256 in push_times.json
+README.md,203,](predictions_stage7.md),link,
+README.md,203,7 December 2026,date,
+README.md,203,06:59:09 UTC,time,time in push_times.json
+README.md,203,06:59:11 UTC,time,time in push_times.json
+README.md,203,06:47:14 UTC,time,time in push_times.json
+README.md,203,09:53:09 UTC,time,time in push_times.json
+README.md,203,10:18:56 UTC,time,time in push_times.json
+README.md,203,10:21:57 UTC,time,time in push_times.json
+README.md,203,SHA-256,hash_name,
+README.md,203,predictions_stage7,identifier,
+README.md,203,D110,identifier,
+README.md,203,A0,identifier,
+README.md,203,D99,identifier,
+README.md,203,D110,identifier,
+README.md,203,V1,identifier,
+README.md,203,D111,identifier,
+README.md,203,28,number,sources.d110_first_cycles_counted
+README.md,205,`inputs/naylor2024/MANIFEST.md`,code,
+README.md,205,`inputs/naylor2024/SOURCES.md`,code,
+README.md,205,`inputs/fasolato2025/SOURCES.md`,code,
+README.md,205,A0,identifier,
+README.md,205,MD5,identifier,
+README.md,205,T1,identifier,
+README.md,205,T_2,identifier,
+README.md,205,D114,identifier,
+README.md,205,V1,identifier,
+README.md,205,D111,identifier,
+README.md,205,2C,ordinal_or_unit,
+README.md,205,17,number,sources.naylor.checks
+README.md,205,0,number,sources.naylor.first_check_cycle; sources.rules.beta_reference_values[0]; data.ah_break_max_dev_Ah; partB.hot_r_mm; checks.v3_max_rel; checks.v4_failed; checks.v2_attempt1.verdicts_failed; checks.v2_attempt2.deterministic_failed; checks.v2_attempt2.verdicts_failed; checks.v6_resolved_K ...
+README.md,205,2000,number,sources.naylor.cycles_per_pack
+README.md,205,0.10,number,sources.naylor.plate_hold_C; sources.rules.p7_rate_pct; noise.sd_e_u; noise.pairs.P32.5/0.0.pi_u; noise.sd_e_kit
+README.md,205,0.82,number,sources.naylor.plate_centre_to_edge_C_at_20C; levers.registered.beta.ci95[0]
+README.md,205,20,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,205,1.26,number,sources.naylor.plate_centre_to_edge_C_at_45C; levers.without_first.tau.ci95[0]
+README.md,205,45,number,sources.naylor.set_points_C[2]; cells.rows[2].T_C; cells.rows[3].T_C; cells.rows[5].T_C; cells.rows[8].T_C; held.packs.P32.5/+25.0.T_warm; held.packs.P32.5/-25.0.T_warm; raw_archive.T1.P45.0/0.0.set_point_B1_C; raw_archive.T1.P32.5/-25.0.set_point_B1_C
+README.md,205,"16,210,364,840",number,raw_archive.bytes
+README.md,205,08,number,partC.this_stage.s_pf.share_pct; levers.rate_form.s_b.ci95[1]; partC.this_stage.s_w.share_pct; levers.stage2_form.s2.t3[1]; levers.registered.s2.ci95[1]; sources.fasolato.E_lost_pct[0]; levers.registered.s_p|P32.5/-12.5.ci95[1]; partC.this_stage.s_b.share_pct; levers.registered_kit_scale.s2[1]
+README.md,205,18,number,raw_archive.tc08_channels; raw_archive.tc08_channels_in_mV
+README.md,205,4.4e-11,number,data.largest_fall_Ah
+README.md,205,1e-9,number,sources.rules.v1_tolerance_Ah; sources.rules.v2_relative
+README.md,206,`results/stage7_cells.csv`,code,
+README.md,206,(5),subitem,
+README.md,206,B1111,identifier,
+README.md,206,D102,identifier,
+README.md,206,B1105,identifier,
+README.md,206,B1111,identifier,
+README.md,206,4.69,number,levers.registered.s2.ci95[0]; cells.rows[9].loss_final_pct; lifetimes.smallest_final_loss_pct; lifetimes.loss_final_min_pct
+README.md,206,20,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,206,4,number,"sources.fasolato.cells; lifetimes.c_pct; levers.without_first_c_prime_pct; levers.lambda_form.s2.value; levers.without_first.s1.ci95[1]; levers.registered.s1.value; partC.by_source.Stage 7, Part A.min; partC.this_stage.s1.s_pct_per_K; posthoc.v2_failing_end_checker_z; levers.without_first.s_p|P32.5/-12.5.value ..."
+README.md,206,390,number,cells.rows[8].L_cycles; lifetimes.L_min; held.packs.P32.5/-25.0.L_warm
+README.md,206,45,number,sources.naylor.set_points_C[2]; cells.rows[2].T_C; cells.rows[3].T_C; cells.rows[5].T_C; cells.rows[8].T_C; held.packs.P32.5/+25.0.T_warm; held.packs.P32.5/-25.0.T_warm; raw_archive.T1.P45.0/0.0.set_point_B1_C; raw_archive.T1.P32.5/-25.0.set_point_B1_C
+README.md,206,"1,668",number,cells.rows[9].L_cycles; lifetimes.L_max; held.packs.P32.5/-25.0.L_cool
+README.md,206,20,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,208,4,number,"sources.fasolato.cells; lifetimes.c_pct; levers.without_first_c_prime_pct; levers.lambda_form.s2.value; levers.without_first.s1.ci95[1]; levers.registered.s1.value; partC.by_source.Stage 7, Part A.min; partC.this_stage.s1.s_pct_per_K; posthoc.v2_failing_end_checker_z; levers.without_first.s_p|P32.5/-12.5.value ..."
+README.md,208,4,number,"sources.fasolato.cells; lifetimes.c_pct; levers.without_first_c_prime_pct; levers.lambda_form.s2.value; levers.without_first.s1.ci95[1]; levers.registered.s1.value; partC.by_source.Stage 7, Part A.min; partC.this_stage.s1.s_pct_per_K; posthoc.v2_failing_end_checker_z; levers.without_first.s_p|P32.5/-12.5.value ..."
+README.md,208,"2,000",number,sources.naylor.cycles_per_pack
+README.md,210,P20.0/0.0,pack,
+README.md,210,B1106,identifier,
+README.md,210,B1,identifier,
+README.md,210,20.0,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,210,"1,449",number,cells.rows[0].L_cycles
+README.md,210,"10,088",number,cells.rows[0].L_Ah
+README.md,210,5.43,number,cells.rows[0].loss_final_pct
+README.md,210,"13,222",number,cells.rows[0].throughput_Ah
+README.md,211,B1120,identifier,
+README.md,211,B2,identifier,
+README.md,211,20.0,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,211,"1,618",number,cells.rows[1].L_cycles
+README.md,211,"10,660",number,cells.rows[1].L_Ah
+README.md,211,5.07,number,partC.cold_median.median_with_pct; cells.rows[1].loss_final_pct
+README.md,211,"12,756",number,cells.rows[1].throughput_Ah
+README.md,212,P32.5/0.0,pack,
+README.md,212,B1104,identifier,
+README.md,212,B1,identifier,
+README.md,212,32.5,number,sources.naylor.set_points_C[1]; sources.naylor.held_mean_C; cells.rows[6].T_C; cells.rows[7].T_C; raw_archive.T1.P32.5/0.0.set_point_B1_C
+README.md,212,895,number,cells.rows[6].L_cycles
+README.md,212,"7,399",number,cells.rows[6].L_Ah
+README.md,212,7.03,number,cells.rows[6].loss_final_pct
+README.md,212,"15,700",number,cells.rows[6].throughput_Ah
+README.md,213,B1117,identifier,
+README.md,213,B2,identifier,
+README.md,213,32.5,number,sources.naylor.set_points_C[1]; sources.naylor.held_mean_C; cells.rows[6].T_C; cells.rows[7].T_C; raw_archive.T1.P32.5/0.0.set_point_B1_C
+README.md,213,993,number,cells.rows[7].L_cycles
+README.md,213,"7,850",number,cells.rows[7].L_Ah
+README.md,213,6.62,number,cells.rows[7].loss_final_pct
+README.md,213,"15,123",number,cells.rows[7].throughput_Ah
+README.md,214,P45.0/0.0,pack,
+README.md,214,B1108,identifier,
+README.md,214,B1,identifier,
+README.md,214,45.0,number,sources.naylor.set_points_C[2]; cells.rows[2].T_C; cells.rows[3].T_C; cells.rows[5].T_C; cells.rows[8].T_C; held.packs.P32.5/+25.0.T_warm; held.packs.P32.5/-25.0.T_warm; raw_archive.T1.P45.0/0.0.set_point_B1_C; raw_archive.T1.P32.5/-25.0.set_point_B1_C
+README.md,214,407,number,cells.rows[2].L_cycles
+README.md,214,"3,338",number,cells.rows[2].L_Ah
+README.md,214,11.55,number,cells.rows[2].loss_final_pct; lifetimes.loss_final_max_pct
+README.md,214,"15,249",number,cells.rows[2].throughput_Ah
+README.md,215,B1119,identifier,
+README.md,215,B2,identifier,
+README.md,215,45.0,number,sources.naylor.set_points_C[2]; cells.rows[2].T_C; cells.rows[3].T_C; cells.rows[5].T_C; cells.rows[8].T_C; held.packs.P32.5/+25.0.T_warm; held.packs.P32.5/-25.0.T_warm; raw_archive.T1.P45.0/0.0.set_point_B1_C; raw_archive.T1.P32.5/-25.0.set_point_B1_C
+README.md,215,438,number,cells.rows[3].L_cycles
+README.md,215,"3,674",number,cells.rows[3].L_Ah
+README.md,215,10.94,number,cells.rows[3].loss_final_pct
+README.md,215,"15,622",number,cells.rows[3].throughput_Ah
+README.md,216,P32.5/+25.0,pack,
+README.md,216,B1109,identifier,
+README.md,216,B1,identifier,
+README.md,216,20.0,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,216,"1,483",number,cells.rows[4].L_cycles; held.packs.P32.5/+25.0.L_cool
+README.md,216,"9,895",number,cells.rows[4].L_Ah; held.packs.P32.5/+25.0.L_Ah_cool
+README.md,216,5.24,number,levers.without_first.s_p|P32.5/+25.0.ci95[1]; cells.rows[4].loss_final_pct
+README.md,216,"12,774",number,cells.rows[4].throughput_Ah
+README.md,217,B1103,identifier,
+README.md,217,B2,identifier,
+README.md,217,45.0,number,sources.naylor.set_points_C[2]; cells.rows[2].T_C; cells.rows[3].T_C; cells.rows[5].T_C; cells.rows[8].T_C; held.packs.P32.5/+25.0.T_warm; held.packs.P32.5/-25.0.T_warm; raw_archive.T1.P45.0/0.0.set_point_B1_C; raw_archive.T1.P32.5/-25.0.set_point_B1_C
+README.md,217,453,number,cells.rows[5].L_cycles; held.packs.P32.5/+25.0.L_warm
+README.md,217,"3,882",number,cells.rows[5].L_Ah; held.packs.P32.5/+25.0.L_Ah_warm
+README.md,217,10.78,number,cells.rows[5].loss_final_pct
+README.md,217,"16,071",number,cells.rows[5].throughput_Ah
+README.md,218,P32.5/-25.0,pack,
+README.md,218,B1105,identifier,
+README.md,218,B1,identifier,
+README.md,218,45.0,number,sources.naylor.set_points_C[2]; cells.rows[2].T_C; cells.rows[3].T_C; cells.rows[5].T_C; cells.rows[8].T_C; held.packs.P32.5/+25.0.T_warm; held.packs.P32.5/-25.0.T_warm; raw_archive.T1.P45.0/0.0.set_point_B1_C; raw_archive.T1.P32.5/-25.0.set_point_B1_C
+README.md,218,390,number,cells.rows[8].L_cycles; lifetimes.L_min; held.packs.P32.5/-25.0.L_warm
+README.md,218,"3,435",number,cells.rows[8].L_Ah; held.packs.P32.5/-25.0.L_Ah_warm
+README.md,218,11.46,number,cells.rows[8].loss_final_pct
+README.md,218,"16,444",number,cells.rows[8].throughput_Ah
+README.md,219,B1111,identifier,
+README.md,219,B2,identifier,
+README.md,219,20.0,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,219,"1,668",number,cells.rows[9].L_cycles; lifetimes.L_max; held.packs.P32.5/-25.0.L_cool
+README.md,219,"10,324",number,cells.rows[9].L_Ah; held.packs.P32.5/-25.0.L_Ah_cool
+README.md,219,4.69,number,levers.registered.s2.ci95[0]; cells.rows[9].loss_final_pct; lifetimes.smallest_final_loss_pct; lifetimes.loss_final_min_pct
+README.md,219,"12,046",number,cells.rows[9].throughput_Ah
+README.md,220,P32.5/-12.5,pack,
+README.md,220,B1107,identifier,
+README.md,220,B1,identifier,
+README.md,220,38.8,number,sources.naylor.set_points_C[3]; cells.rows[10].T_C; held.packs.P32.5/-12.5.T_warm; raw_archive.T1.P32.5/-12.5.set_point_B1_C
+README.md,220,649,number,cells.rows[10].L_cycles; held.packs.P32.5/-12.5.L_warm
+README.md,220,"5,285",number,cells.rows[10].L_Ah; held.packs.P32.5/-12.5.L_Ah_warm
+README.md,220,8.65,number,cells.rows[10].loss_final_pct
+README.md,220,"15,455",number,cells.rows[10].throughput_Ah
+README.md,221,B1102,identifier,
+README.md,221,B2,identifier,
+README.md,221,26.3,number,sources.naylor.set_points_C[4]; cells.rows[11].T_C; held.packs.P32.5/-12.5.T_cool
+README.md,221,"1,342",number,cells.rows[11].L_cycles; held.packs.P32.5/-12.5.L_cool
+README.md,221,"9,585",number,cells.rows[11].L_Ah; held.packs.P32.5/-12.5.L_Ah_cool
+README.md,221,5.52,number,cells.rows[11].loss_final_pct
+README.md,221,"13,695",number,cells.rows[11].throughput_Ah
+README.md,223,10-90 % 0.33/0.33C,protocol,
+README.md,223,Stage 2,stage,
+README.md,223,Stage 4,stage,
+README.md,223,t(3),t3,
+README.md,223,P1,identifier,
+README.md,223,s1,identifier,
+README.md,223,B1106,identifier,
+README.md,223,B1120,identifier,
+README.md,223,B1104,identifier,
+README.md,223,B1117,identifier,
+README.md,223,s2,identifier,
+README.md,223,B1104,identifier,
+README.md,223,B1117,identifier,
+README.md,223,B1108,identifier,
+README.md,223,B1119,identifier,
+README.md,223,s1,identifier,
+README.md,223,s2,identifier,
+README.md,223,s1,identifier,
+README.md,223,s1,identifier,
+README.md,223,P1,identifier,
+README.md,223,20,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,223,32.5,number,sources.naylor.set_points_C[1]; sources.naylor.held_mean_C; cells.rows[6].T_C; cells.rows[7].T_C; raw_archive.T1.P32.5/0.0.set_point_B1_C
+README.md,223,+3.88,number,"levers.registered.s1.value; partC.by_source.Stage 7, Part A.min; partC.this_stage.s1.s_pct_per_K"
+README.md,223,95,number,sources.rules.interval_pct
+README.md,223,+2.12,number,levers.registered.s1.ci95[0]
+README.md,223,+5.62,number,levers.registered.s1.ci95[1]; partC.by_source.Stage 3.min
+README.md,223,32.5,number,sources.naylor.set_points_C[1]; sources.naylor.held_mean_C; cells.rows[6].T_C; cells.rows[7].T_C; raw_archive.T1.P32.5/0.0.set_point_B1_C
+README.md,223,45,number,sources.naylor.set_points_C[2]; cells.rows[2].T_C; cells.rows[3].T_C; cells.rows[5].T_C; cells.rows[8].T_C; held.packs.P32.5/+25.0.T_warm; held.packs.P32.5/-25.0.T_warm; raw_archive.T1.P45.0/0.0.set_point_B1_C; raw_archive.T1.P32.5/-25.0.set_point_B1_C
+README.md,223,+6.42,number,"levers.registered.s2.value; partC.by_source.Stage 7, Part A.max; partC.this_stage.s2.s_pct_per_K"
+README.md,223,+4.69,number,levers.registered.s2.ci95[0]; cells.rows[9].loss_final_pct; lifetimes.smallest_final_loss_pct; lifetimes.loss_final_min_pct
+README.md,223,+8.17,number,levers.registered.s2.ci95[1]; levers.stage2_form.s2.t3[1]
+README.md,223,20,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,223,45,number,sources.naylor.set_points_C[2]; cells.rows[2].T_C; cells.rows[3].T_C; cells.rows[5].T_C; cells.rows[8].T_C; held.packs.P32.5/+25.0.T_warm; held.packs.P32.5/-25.0.T_warm; raw_archive.T1.P45.0/0.0.set_point_B1_C; raw_archive.T1.P32.5/-25.0.set_point_B1_C
+README.md,223,+5.15,number,levers.registered.s_b.value; partC.this_stage.s_b.s_pct_per_K
+README.md,223,+4.27,number,levers.registered.s_b.ci95[0]
+README.md,223,+6.02,number,levers.registered.s_b.ci95[1]
+README.md,223,32.5,number,sources.naylor.set_points_C[1]; sources.naylor.held_mean_C; cells.rows[6].T_C; cells.rows[7].T_C; raw_archive.T1.P32.5/0.0.set_point_B1_C
+README.md,223,+2.81,number,levers.stage2_form.s1.z[0]
+README.md,223,+4.96,number,levers.stage2_form.s1.z[1]
+README.md,223,1.96,number,sources.rules.z
+README.md,223,+2.14,number,levers.stage2_form.s1.t3[0]
+README.md,223,+5.63,number,levers.stage2_form.s1.t3[1]
+README.md,223,3.182,number,sources.rules.t3_registered; levers.stage2_form.s1.t3_value; levers.stage2_form.s2.t3_value; levers.stage2_form.s_b.t3_value; sources.rules.t3_exact
+README.md,223,+3.39,number,levers.registered_geslin_scale.s1[0]
+README.md,223,+4.38,number,levers.registered_geslin_scale.s1[1]; levers.rate_form.s2.value
+README.md,223,+1.91,number,partC.by_source.Stage 2.max; partC.warm_band.max; partC.warm_band.rule_max
+README.md,223,-3.45,number,partC.warm_band.min; partC.warm_band.rule_min
+README.md,223,+1.91,number,partC.by_source.Stage 2.max; partC.warm_band.max; partC.warm_band.rule_max
+README.md,224,P2,identifier,
+README.md,224,P3,identifier,
+README.md,224,B1103,identifier,
+README.md,224,B1109,identifier,
+README.md,224,B1105,identifier,
+README.md,224,B1111,identifier,
+README.md,224,B1107,identifier,
+README.md,224,B1102,identifier,
+README.md,224,B1,identifier,
+README.md,224,B2,identifier,
+README.md,224,4,number,"sources.fasolato.cells; lifetimes.c_pct; levers.without_first_c_prime_pct; levers.lambda_form.s2.value; levers.without_first.s1.ci95[1]; levers.registered.s1.value; partC.by_source.Stage 7, Part A.min; partC.this_stage.s1.s_pct_per_K; posthoc.v2_failing_end_checker_z; levers.without_first.s_p|P32.5/-12.5.value ..."
+README.md,224,45,number,sources.naylor.set_points_C[2]; cells.rows[2].T_C; cells.rows[3].T_C; cells.rows[5].T_C; cells.rows[8].T_C; held.packs.P32.5/+25.0.T_warm; held.packs.P32.5/-25.0.T_warm; raw_archive.T1.P45.0/0.0.set_point_B1_C; raw_archive.T1.P32.5/-25.0.set_point_B1_C
+README.md,224,453,number,cells.rows[5].L_cycles; held.packs.P32.5/+25.0.L_warm
+README.md,224,20,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,224,"1,483",number,cells.rows[4].L_cycles; held.packs.P32.5/+25.0.L_cool
+README.md,224,0.306,number,held.packs.P32.5/+25.0.L_ratio; posthoc.held.P32.5/+25.0.L_ratio
+README.md,224,+4.74,number,levers.registered.s_p|P32.5/+25.0.value; held.s_p_min
+README.md,224,+3.49,number,levers.registered.s_p|P32.5/+25.0.ci95[0]
+README.md,224,+5.98,number,levers.registered.s_p|P32.5/+25.0.ci95[1]
+README.md,224,45,number,sources.naylor.set_points_C[2]; cells.rows[2].T_C; cells.rows[3].T_C; cells.rows[5].T_C; cells.rows[8].T_C; held.packs.P32.5/+25.0.T_warm; held.packs.P32.5/-25.0.T_warm; raw_archive.T1.P45.0/0.0.set_point_B1_C; raw_archive.T1.P32.5/-25.0.set_point_B1_C
+README.md,224,390,number,cells.rows[8].L_cycles; lifetimes.L_min; held.packs.P32.5/-25.0.L_warm
+README.md,224,20,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,224,"1,668",number,cells.rows[9].L_cycles; lifetimes.L_max; held.packs.P32.5/-25.0.L_cool
+README.md,224,0.234,number,held.packs.P32.5/-25.0.L_ratio; posthoc.held.P32.5/-25.0.L_ratio
+README.md,224,+5.81,number,levers.registered.s_p|P32.5/-12.5.value; levers.registered.s_p|P32.5/-25.0.value; held.s_p_max
+README.md,224,+4.58,number,levers.registered.s_p|P32.5/-25.0.ci95[0]
+README.md,224,+7.06,number,levers.registered.s_p|P32.5/-25.0.ci95[1]
+README.md,224,38.8,number,sources.naylor.set_points_C[3]; cells.rows[10].T_C; held.packs.P32.5/-12.5.T_warm; raw_archive.T1.P32.5/-12.5.set_point_B1_C
+README.md,224,649,number,cells.rows[10].L_cycles; held.packs.P32.5/-12.5.L_warm
+README.md,224,26.3,number,sources.naylor.set_points_C[4]; cells.rows[11].T_C; held.packs.P32.5/-12.5.T_cool
+README.md,224,"1,342",number,cells.rows[11].L_cycles; held.packs.P32.5/-12.5.L_cool
+README.md,224,0.484,number,held.packs.P32.5/-12.5.L_ratio; posthoc.held.P32.5/-12.5.L_ratio
+README.md,224,+5.81,number,levers.registered.s_p|P32.5/-12.5.value; levers.registered.s_p|P32.5/-25.0.value; held.s_p_max
+README.md,224,+3.29,number,levers.registered.s_p|P32.5/-12.5.ci95[0]
+README.md,224,+8.30,number,levers.registered.s_p|P32.5/-12.5.ci95[1]
+README.md,224,"1,030",number,held.packs.P32.5/+25.0.dL_cycles
+README.md,224,713,number,held.packs.P32.5/+25.0.dL_cycles_ci95[1]
+README.md,224,"1,392",number,held.packs.P32.5/+25.0.dL_cycles_ci95[0]
+README.md,224,"1,278",number,held.packs.P32.5/-25.0.dL_cycles
+README.md,224,931,number,held.packs.P32.5/-25.0.dL_cycles_ci95[1]
+README.md,224,"1,695",number,held.packs.P32.5/-25.0.dL_cycles_ci95[0]
+README.md,224,693,number,held.packs.P32.5/-12.5.dL_cycles
+README.md,224,377,number,held.packs.P32.5/-12.5.dL_cycles_ci95[1]
+README.md,224,"1,041",number,held.packs.P32.5/-12.5.dL_cycles_ci95[0]
+README.md,224,"6,013",number,held.packs.P32.5/+25.0.dL_Ah
+README.md,224,"4,003",number,held.packs.P32.5/+25.0.dL_Ah_ci95[1]
+README.md,224,"8,090",number,held.packs.P32.5/+25.0.dL_Ah_ci95[0]
+README.md,224,"6,889",number,held.packs.P32.5/-25.0.dL_Ah
+README.md,224,"4,882",number,held.packs.P32.5/-25.0.dL_Ah_ci95[1]
+README.md,224,"8,691",number,held.packs.P32.5/-25.0.dL_Ah_ci95[0]
+README.md,224,"4,300",number,held.packs.P32.5/-12.5.dL_Ah
+README.md,224,"2,102",number,held.packs.P32.5/-12.5.dL_Ah_ci95[1]
+README.md,224,"6,594",number,held.packs.P32.5/-12.5.dL_Ah_ci95[0]
+README.md,224,+5.34,number,levers.registered.s_w.value; partC.this_stage.s_w.s_pct_per_K
+README.md,224,+4.51,number,levers.registered.s_w.ci95[0]
+README.md,224,+6.17,number,levers.registered.s_w.ci95[1]
+README.md,224,1.04,number,levers.rate_form.tau.value; levers.registered.d|P32.5/-12.5.ci95[0]; levers.registered.beta.value
+README.md,224,0.82,number,sources.naylor.plate_centre_to_edge_C_at_20C; levers.registered.beta.ci95[0]
+README.md,224,1.31,number,levers.without_first.d|P32.5/+25.0.ci95[0]; levers.registered.beta.ci95[1]
+README.md,224,0.97,number,levers.registered_geslin_scale.beta[0]
+README.md,224,1.11,number,partB.over_0471; levers.registered_geslin_scale.beta[1]
+README.md,224,1,number,sources.rules.v7_share_above_pct; sources.rules.p7_gap_points; sources.rules.beta_reference_values[1]; checks.v2_attempt2.ends_beyond_3; cells.rows[6].loss_125_pct; levers.without_first.beta.value; levers.lambda_form.s1.ci95[0]; posthoc.v2_replicate_sd_ratio_median; raw_archive.T1.P32.5/0.0.minus_set_point_B1_K; levers.rate_form.pi.ci95[0] ...
+README.md,224,0,number,sources.naylor.first_check_cycle; sources.rules.beta_reference_values[0]; data.ah_break_max_dev_Ah; partB.hot_r_mm; checks.v3_max_rel; checks.v4_failed; checks.v2_attempt1.verdicts_failed; checks.v2_attempt2.deterministic_failed; checks.v2_attempt2.verdicts_failed; checks.v6_resolved_K ...
+README.md,224,25,number,sources.naylor.held_dT_K[0]; sources.naylor.held_dT_K[1]; sources.fasolato.ambient_C; partB.h_list[2]; partB.T_amb_C; partC.kit_temperatures_C[1]
+README.md,224,+5.28,number,levers.registered.s_pf.value; partC.this_stage.s_pf.s_pct_per_K
+README.md,224,+4.40,number,levers.registered.s_pf.ci95[0]
+README.md,224,+6.15,number,levers.registered.s_pf.ci95[1]
+README.md,224,-0.13,number,levers.registered.pi.value; noise.beta_detectable_geslin
+README.md,224,-0.36,number,levers.registered.pi.ci95[0]
+README.md,224,+0.08,number,partC.offsets_K[2]; levers.registered.pi.ci95[1]; partC.offsets_K[1]
+README.md,225,(3),subitem,
+README.md,225,P4,identifier,
+README.md,225,B1103,identifier,
+README.md,225,B1105,identifier,
+README.md,225,B1107,identifier,
+README.md,225,D113,identifier,
+README.md,225,0.557,number,held.packs.P32.5/+25.0.share_total; held.packs.P32.5/+25.0.share_discharge
+README.md,225,0.577,number,held.packs.P32.5/-25.0.share_discharge; held.packs.P32.5/-25.0.share_total; held.share_max; checks.v5_geslin_sim_pct_per_K
+README.md,225,0.530,number,held.packs.P32.5/-12.5.share_discharge; held.packs.P32.5/-12.5.share_total; held.share_min
+README.md,225,0.016,number,partC.largest_rate_change.pct; partC.max_rate_change_check; held.share_pm_196; checks.v5_uniform_normal_pct
+README.md,225,0.539,number,held.packs.P32.5/+25.0.share_to_first_crossing
+README.md,225,0.558,number,held.packs.P32.5/-25.0.share_to_first_crossing
+README.md,225,0.521,number,held.packs.P32.5/-12.5.share_to_first_crossing
+README.md,225,4,number,"sources.fasolato.cells; lifetimes.c_pct; levers.without_first_c_prime_pct; levers.lambda_form.s2.value; levers.without_first.s1.ci95[1]; levers.registered.s1.value; partC.by_source.Stage 7, Part A.min; partC.this_stage.s1.s_pct_per_K; posthoc.v2_failing_end_checker_z; levers.without_first.s_p|P32.5/-12.5.value ..."
+README.md,225,"3,882",number,cells.rows[5].L_Ah; held.packs.P32.5/+25.0.L_Ah_warm
+README.md,225,"9,895",number,cells.rows[4].L_Ah; held.packs.P32.5/+25.0.L_Ah_cool
+README.md,225,"3,435",number,cells.rows[8].L_Ah; held.packs.P32.5/-25.0.L_Ah_warm
+README.md,225,"10,324",number,cells.rows[9].L_Ah; held.packs.P32.5/-25.0.L_Ah_cool
+README.md,225,"5,285",number,cells.rows[10].L_Ah; held.packs.P32.5/-12.5.L_Ah_warm
+README.md,225,"9,585",number,cells.rows[11].L_Ah; held.packs.P32.5/-12.5.L_Ah_cool
+README.md,225,0.392,number,held.packs.P32.5/+25.0.L_Ah_ratio; posthoc.held.P32.5/+25.0.L_Ah_ratio
+README.md,225,0.333,number,held.packs.P32.5/-25.0.L_Ah_ratio; held.L_Ah_ratio_min; posthoc.held.P32.5/-25.0.L_Ah_ratio
+README.md,225,0.551,number,held.packs.P32.5/-12.5.L_Ah_ratio; held.L_Ah_ratio_max; posthoc.held.P32.5/-12.5.L_Ah_ratio
+README.md,225,79,number,posthoc.held.P32.5/+25.0.ah_share_of_d_pct
+README.md,225,76,number,posthoc.held.P32.5/-25.0.ah_share_of_d_pct; posthoc.ah_share_of_d_min_pct
+README.md,225,82,number,posthoc.held.P32.5/-12.5.ah_share_of_d_pct; posthoc.ah_share_of_d_max_pct
+README.md,226,Stage 5,stage,
+README.md,226,(2),subitem,
+README.md,226,P5,identifier,
+README.md,226,B1106,identifier,
+README.md,226,B1120,identifier,
+README.md,226,B1104,identifier,
+README.md,226,B1117,identifier,
+README.md,226,B1108,identifier,
+README.md,226,B1119,identifier,
+README.md,226,P5,identifier,
+README.md,226,B1,identifier,
+README.md,226,D113,identifier,
+README.md,226,95th,ordinal_or_unit,
+README.md,226,11.00,number,noise.pairs.P20.0/0.0.pair_diff_pct; noise.pair_diff_max_pct
+README.md,226,20,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,226,10.39,number,noise.pairs.P32.5/0.0.pair_diff_pct
+README.md,226,32.5,number,sources.naylor.set_points_C[1]; sources.naylor.held_mean_C; cells.rows[6].T_C; cells.rows[7].T_C; raw_archive.T1.P32.5/0.0.set_point_B1_C
+README.md,226,7.28,number,noise.pairs.P45.0/0.0.pair_diff_pct; noise.pair_diff_min_pct
+README.md,226,45,number,sources.naylor.set_points_C[2]; cells.rows[2].T_C; cells.rows[3].T_C; cells.rows[5].T_C; cells.rows[8].T_C; held.packs.P32.5/+25.0.T_warm; held.packs.P32.5/-25.0.T_warm; raw_archive.T1.P45.0/0.0.set_point_B1_C; raw_archive.T1.P32.5/-25.0.set_point_B1_C
+README.md,226,8.72,number,noise.geslin_p95_pct
+README.md,226,0.0686,number,noise.sigma_cell
+README.md,226,0.097,number,noise.sd_e_u
+README.md,226,0.045,number,posthoc.v2_failing_end_checker_sd; noise.sd_e_geslin
+README.md,226,0.104,number,noise.pairs.P32.5/0.0.pi_u; noise.sd_e_kit
+README.md,226,80,number,sources.rules.power_pct
+README.md,226,1.46,number,noise.detectable_within_uniform_pct_per_K
+README.md,226,0.67,number,levers.lambda_form.tau.ci95[1]; noise.detectable_within_geslin_pct_per_K; checks.v5_geslin_calc_pct_per_K; partB.q_W
+README.md,226,1.57,number,noise.detectable_within_kit_pct_per_K
+README.md,226,0.28,number,noise.beta_detectable_uniform
+README.md,226,0.13,number,noise.beta_detectable_geslin; levers.registered.pi.value
+README.md,226,0.30,number,levers.rate_form.beta.ci95[0]; posthoc.v2_failing_end_checker_min; noise.beta_detectable_kit
+README.md,227,D104,identifier,
+README.md,227,B1120,identifier,
+README.md,227,B1105,identifier,
+README.md,227,s1,identifier,
+README.md,227,s2,identifier,
+README.md,227,s1,identifier,
+README.md,227,10,number,sources.naylor.pause_storage_below_C; partB.h_list[1]; partC.kit_temperatures_C[0]; raw_archive.values_below_0C; levers.rate_form.s2.ci95[1]; noise.pairs.P32.5/0.0.pair_diff_pct
+README.md,227,125,number,sources.naylor.check_interval_cycles
+README.md,227,0.35,number,levers.rate_form.tau.ci95[1]; cells.rows[1].loss_125_pct; lifetimes.loss_125_min_pct; levers.rate_form.pi.ci95[1]
+README.md,227,1.97,number,cells.rows[8].loss_125_pct; lifetimes.loss_125_max_pct
+README.md,227,125,number,sources.naylor.check_interval_cycles
+README.md,227,4,number,"sources.fasolato.cells; lifetimes.c_pct; levers.without_first_c_prime_pct; levers.lambda_form.s2.value; levers.without_first.s1.ci95[1]; levers.registered.s1.value; partC.by_source.Stage 7, Part A.min; partC.this_stage.s1.s_pct_per_K; posthoc.v2_failing_end_checker_z; levers.without_first.s_p|P32.5/-12.5.value ..."
+README.md,227,+2.68,number,levers.without_first.s1.value; levers.lambda_form.s_pf.ci95[0]
+README.md,227,+1.34,number,levers.without_first.s1.ci95[0]; levers.without_first.d|P32.5/-25.0.ci95[0]
+README.md,227,+4.02,number,levers.without_first.s1.ci95[1]
+README.md,227,+5.96,number,levers.without_first.s2.value
+README.md,227,+4.63,number,levers.without_first.s2.ci95[0]
+README.md,227,+7.31,number,levers.without_first.s2.ci95[1]
+README.md,227,+4.32,number,levers.without_first.s_p|P32.5/+25.0.value; levers.without_first.s_b.value
+README.md,227,+3.65,number,levers.without_first.s_b.ci95[0]
+README.md,227,+5.00,number,"sources.naylor.nominal_Ah; sources.rules.alpha_pct; sources.rules.p7_share_pct; partB.h_list[0]; partC.by_source.Stage 7, Part A.n; partC.by_source.Stage 3.n; checks.v2_attempt1.ends_beyond_3; levers.without_first.s_b.ci95[1]"
+README.md,227,+4.34,number,levers.without_first.s_w.value
+README.md,227,+3.71,number,levers.without_first.s_w.ci95[0]
+README.md,227,+4.97,number,levers.without_first.s_w.ci95[1]
+README.md,227,1.01,number,levers.without_first.beta.value
+README.md,227,0.81,number,levers.without_first.beta.ci95[0]; levers.lambda_form.tau.value; checks.v7_power_warm; partC.this_stage.s2.median_rise_points; partC.this_stage_rise_max_points
+README.md,227,1.25,number,levers.without_first.beta.ci95[1]
+README.md,227,+5.14,number,levers.rate_form.s_b.value
+README.md,227,+2.40,number,levers.rate_form.s_b.ci95[0]
+README.md,227,+7.91,number,levers.rate_form.s_b.ci95[1]
+README.md,227,+4.44,number,levers.rate_form.s_w.value
+README.md,227,+1.84,number,levers.rate_form.s_w.ci95[0]
+README.md,227,+7.00,number,levers.rate_form.s_w.ci95[1]
+README.md,227,0.86,number,levers.rate_form.beta.value
+README.md,227,0.30,number,levers.rate_form.beta.ci95[0]; posthoc.v2_failing_end_checker_min; noise.beta_detectable_kit
+README.md,227,1.95,number,levers.rate_form.beta.ci95[1]
+README.md,227,+3.04,number,levers.lambda_form.s_b.value
+README.md,227,+2.49,number,levers.lambda_form.s_b.ci95[0]; partC.this_stage.s_pf.divergence_pct
+README.md,227,+3.59,number,levers.lambda_form.s_b.ci95[1]
+README.md,227,+3.27,number,levers.lambda_form.s_w.value
+README.md,227,+2.75,number,levers.lambda_form.s_w.ci95[0]
+README.md,227,+3.79,number,levers.lambda_form.s_w.ci95[1]
+README.md,227,1.07,number,levers.lambda_form.beta.value
+README.md,227,0.84,number,levers.without_first.d|P32.5/+25.0.ci95[1]; levers.lambda_form.beta.ci95[0]
+README.md,227,1.38,number,levers.lambda_form.beta.ci95[1]
+README.md,227,+1.91,number,partC.by_source.Stage 2.max; partC.warm_band.max; partC.warm_band.rule_max
+README.md,228,v1.4.0,version,
+README.md,228,C/3,rate,
+README.md,228,Stage 4,stage,
+README.md,228,^2,power2,
+README.md,228,(1),subitem,
+README.md,228,P6,identifier,
+README.md,228,m2,identifier,
+README.md,228,M50,identifier,
+README.md,228,D113,identifier,
+README.md,228,P6,identifier,
+README.md,228,1C,ordinal_or_unit,
+README.md,228,25,number,sources.naylor.held_dT_K[0]; sources.naylor.held_dT_K[1]; sources.fasolato.ambient_C; partB.h_list[2]; partB.T_amb_C; partC.kit_temperatures_C[1]
+README.md,228,5,number,"sources.naylor.nominal_Ah; sources.rules.alpha_pct; sources.rules.p7_share_pct; partB.h_list[0]; partC.by_source.Stage 7, Part A.n; partC.by_source.Stage 3.n; checks.v2_attempt1.ends_beyond_3; levers.without_first.s_b.ci95[1]; levers.without_first.s_w.ci95[1]; levers.without_first.s_pf.ci95[1] ..."
+README.md,228,25,number,sources.naylor.held_dT_K[0]; sources.naylor.held_dT_K[1]; sources.fasolato.ambient_C; partB.h_list[2]; partB.T_amb_C; partC.kit_temperatures_C[1]
+README.md,228,0.666,number,partB.q_W
+README.md,228,5,number,"sources.naylor.nominal_Ah; sources.rules.alpha_pct; sources.rules.p7_share_pct; partB.h_list[0]; partC.by_source.Stage 7, Part A.n; partC.by_source.Stage 3.n; checks.v2_attempt1.ends_beyond_3; levers.without_first.s_b.ci95[1]; levers.without_first.s_w.ci95[1]; levers.without_first.s_pf.ci95[1] ..."
+README.md,228,10,number,sources.naylor.pause_storage_below_C; partB.h_list[1]; partC.kit_temperatures_C[0]; raw_archive.values_below_0C; levers.rate_form.s2.ci95[1]; noise.pairs.P32.5/0.0.pair_diff_pct
+README.md,228,25,number,sources.naylor.held_dT_K[0]; sources.naylor.held_dT_K[1]; sources.fasolato.ambient_C; partB.h_list[2]; partB.T_amb_C; partC.kit_temperatures_C[1]
+README.md,228,0.524,number,partB.dT_h10_K; partB.dT_h5_K
+README.md,228,10,number,sources.naylor.pause_storage_below_C; partB.h_list[1]; partC.kit_temperatures_C[0]; raw_archive.values_below_0C; levers.rate_form.s2.ci95[1]; noise.pairs.P32.5/0.0.pair_diff_pct
+README.md,228,1.11,number,partB.over_0471; levers.registered_geslin_scale.beta[1]
+README.md,228,0.471,number,sources.fasolato.spread_before_C; partC.spreads_C[0]
+README.md,228,2.31,number,partB.over_0227; partC.largest.median_rise_points
+README.md,228,0.227,number,sources.fasolato.spread_after_C; partC.spreads_C[1]
+README.md,228,0.524,number,partB.dT_h10_K; partB.dT_h5_K
+README.md,228,0.523,number,partB.dT_h25_K
+README.md,228,5,number,"sources.naylor.nominal_Ah; sources.rules.alpha_pct; sources.rules.p7_share_pct; partB.h_list[0]; partC.by_source.Stage 7, Part A.n; partC.by_source.Stage 3.n; checks.v2_attempt1.ends_beyond_3; levers.without_first.s_b.ci95[1]; levers.without_first.s_w.ci95[1]; levers.without_first.s_pf.ci95[1] ..."
+README.md,228,25,number,sources.naylor.held_dT_K[0]; sources.naylor.held_dT_K[1]; sources.fasolato.ambient_C; partB.h_list[2]; partB.T_amb_C; partC.kit_temperatures_C[1]
+README.md,228,4.85,number,sources.fasolato.capacity_Ah; partC.warm_median.median_with_pct
+README.md,228,0.627,number,partB.paper_capacity_q_W
+README.md,228,0.493,number,partB.paper_capacity_dT_K
+README.md,228,1.05,number,levers.rate_form.s_p|P32.5/+25.0.ci95[0]; partB.paper_capacity_over_0471
+README.md,228,0.471,number,sources.fasolato.spread_before_C; partC.spreads_C[0]
+README.md,228,0.058,number,partB.c3_dT_K
+README.md,228,0.12,number,partB.c3_over_0471
+README.md,228,0.622,number,partB.radial_hottest_minus_coldest_h10_K
+README.md,228,1.32,number,levers.registered.tau.value; partB.radial_over_0471
+README.md,228,0.471,number,sources.fasolato.spread_before_C; partC.spreads_C[0]
+README.md,228,0.535,number,partB.radial_core_minus_surface_h10_K
+README.md,228,4.2,number,partB.radial_hotter_K; posthoc.radial_hotter_K; levers.rate_form.s_pf.value; levers.without_first.s_p|P32.5/-12.5.value
+README.md,229,`results/stage7_partC_levers.csv`,code,
+README.md,229,Stage 2,stage,
+README.md,229,Stage 3,stage,
+README.md,229,Stage 6,stage,
+README.md,229,(1),subitem,
+README.md,229,D107,identifier,
+README.md,229,s1,identifier,
+README.md,229,s2,identifier,
+README.md,229,INR18650HG2,identifier,
+README.md,229,A123,identifier,
+README.md,229,M50T,identifier,
+README.md,229,NMC811,identifier,
+README.md,229,2C,ordinal_or_unit,
+README.md,229,1C,ordinal_or_unit,
+README.md,229,18650s,ordinal_or_unit,
+README.md,229,2C,ordinal_or_unit,
+README.md,229,+3.88,number,"levers.registered.s1.value; partC.by_source.Stage 7, Part A.min; partC.this_stage.s1.s_pct_per_K"
+README.md,229,+6.42,number,"levers.registered.s2.value; partC.by_source.Stage 7, Part A.max; partC.this_stage.s2.s_pct_per_K"
+README.md,229,24,number,partC.by_source.Stage 2.n
+README.md,229,25,number,sources.naylor.held_dT_K[0]; sources.naylor.held_dT_K[1]; sources.fasolato.ambient_C; partB.h_list[2]; partB.T_amb_C; partC.kit_temperatures_C[1]
+README.md,229,40,number,partC.levers; partC.kit_temperatures_C[2]
+README.md,229,10,number,sources.naylor.pause_storage_below_C; partB.h_list[1]; partC.kit_temperatures_C[0]; raw_archive.values_below_0C; levers.rate_form.s2.ci95[1]; noise.pairs.P32.5/0.0.pair_diff_pct
+README.md,229,25,number,sources.naylor.held_dT_K[0]; sources.naylor.held_dT_K[1]; sources.fasolato.ambient_C; partB.h_list[2]; partB.T_amb_C; partC.kit_temperatures_C[1]
+README.md,229,-11.59,number,partC.by_source.Stage 2.min; partC.largest.s_pct_per_K; partC.fewest_pairs.s; partC.largest_rate_change.s
+README.md,229,+1.91,number,partC.by_source.Stage 2.max; partC.warm_band.max; partC.warm_band.rule_max
+README.md,229,-5.62,number,partC.by_source.Stage 3.min; levers.registered.s1.ci95[1]
+README.md,229,+3.37,number,partC.by_source.Stage 3.max
+README.md,229,-3.46,number,partC.by_source.Stage 6.min
+README.md,229,+10.57,number,partC.by_source.Stage 6.max
+README.md,229,21700,number,sources.fasolato.cell_format
+README.md,230,0-100 % 0.33/0.33C,protocol,
+README.md,230,0-100 % 1.67/1.00C,protocol,
+README.md,230,10-100 % 1.67/1.00C,protocol,
+README.md,230,(a),subitem,
+README.md,230,(2),subitem,
+README.md,230,P7,identifier,
+README.md,230,D107,identifier,
+README.md,230,s1,identifier,
+README.md,230,s2,identifier,
+README.md,230,95th,ordinal_or_unit,
+README.md,230,-0.2355,number,partC.offsets_K[0]; partC.offsets_K[3]
+README.md,230,-0.0785,number,partC.offsets_K[1]; partC.offsets_K[2]
+README.md,230,+0.0785,number,partC.offsets_K[2]; partC.offsets_K[1]
+README.md,230,+0.2355,number,partC.offsets_K[3]; partC.offsets_K[0]
+README.md,230,0.471,number,sources.fasolato.spread_before_C; partC.spreads_C[0]
+README.md,230,"100,000",number,partC.modules_per_lever
+README.md,230,4.8,number,partC.this_stage.s_w.median_without_pct; partC.this_stage.s2.median_without_pct; partC.cold_median.median_without_pct; partC.this_stage.s_b.median_without_pct; partC.this_stage.s1.median_without_pct; levers.registered_kit_scale.s_w[0]; partC.warm_median.median_without_pct; partC.this_stage.s_pf.median_without_pct; partC.largest.median_without_pct; partC.median_without_min_pct ...
+README.md,230,12.9,number,partC.p95_without_min_pct
+README.md,230,13.1,number,partC.p95_without_max_pct
+README.md,230,0.04,number,partC.warm_median.median_rise_points; noise.sd_e_geslin
+README.md,230,+1.30,number,partC.warm_median.s
+README.md,230,25,number,sources.naylor.held_dT_K[0]; sources.naylor.held_dT_K[1]; sources.fasolato.ambient_C; partB.h_list[2]; partB.T_amb_C; partC.kit_temperatures_C[1]
+README.md,230,40,number,partC.levers; partC.kit_temperatures_C[2]
+README.md,230,0.52,number,levers.without_first.d|P32.5/-12.5.value; held.packs.P32.5/-12.5.share_to_first_crossing; partB.dT_h25_K; partB.dT_h10_K; partB.dT_h5_K; partC.warm_median.share_pct
+README.md,230,0.27,number,partC.cold_median.median_rise_points
+README.md,230,-3.58,number,partC.cold_median.s
+README.md,230,10,number,sources.naylor.pause_storage_below_C; partB.h_list[1]; partC.kit_temperatures_C[0]; raw_archive.values_below_0C; levers.rate_form.s2.ci95[1]; noise.pairs.P32.5/0.0.pair_diff_pct
+README.md,230,25,number,sources.naylor.held_dT_K[0]; sources.naylor.held_dT_K[1]; sources.fasolato.ambient_C; partB.h_list[2]; partB.T_amb_C; partC.kit_temperatures_C[1]
+README.md,230,3.83,number,partC.cold_median.share_pct
+README.md,230,4.5,number,levers.registered.s_w.ci95[0]; raw_archive.values_per_pack_most_million; partC.this_stage.s1.share_pct; partC.this_stage_share_min_pct
+README.md,230,11.4,number,levers.rate_form.s1.ci95[1]; partC.this_stage.s2.share_pct; partC.this_stage_share_max_pct
+README.md,230,0.32,number,partC.this_stage.s1.median_rise_points; partC.this_stage_rise_min_points; partC.warm_median.lnL_change_pct
+README.md,230,0.81,number,levers.without_first.beta.ci95[0]; levers.lambda_form.tau.value; checks.v7_power_warm; partC.this_stage.s2.median_rise_points; partC.this_stage_rise_max_points
+README.md,230,8.1,number,partC.this_stage.s_w.share_pct
+README.md,230,0.59,number,partC.this_stage.s_w.median_rise_points
+README.md,230,-11.59,number,partC.by_source.Stage 2.min; partC.largest.s_pct_per_K; partC.fewest_pairs.s; partC.largest_rate_change.s
+README.md,230,10,number,sources.naylor.pause_storage_below_C; partB.h_list[1]; partC.kit_temperatures_C[0]; raw_archive.values_below_0C; levers.rate_form.s2.ci95[1]; noise.pairs.P32.5/0.0.pair_diff_pct
+README.md,230,25,number,sources.naylor.held_dT_K[0]; sources.naylor.held_dT_K[1]; sources.fasolato.ambient_C; partB.h_list[2]; partB.T_amb_C; partC.kit_temperatures_C[1]
+README.md,230,29.4,number,partC.largest.share_pct
+README.md,230,2.31,number,partB.over_0227; partC.largest.median_rise_points
+README.md,231,(b),subitem,
+README.md,231,(3),subitem,
+README.md,231,P7,identifier,
+README.md,231,D107,identifier,
+README.md,231,V7,identifier,
+README.md,231,0.471,number,sources.fasolato.spread_before_C; partC.spreads_C[0]
+README.md,231,0.227,number,sources.fasolato.spread_after_C; partC.spreads_C[1]
+README.md,231,5,number,"sources.naylor.nominal_Ah; sources.rules.alpha_pct; sources.rules.p7_share_pct; partB.h_list[0]; partC.by_source.Stage 7, Part A.n; partC.by_source.Stage 3.n; checks.v2_attempt1.ends_beyond_3; levers.without_first.s_b.ci95[1]; levers.without_first.s_w.ci95[1]; levers.without_first.s_pf.ci95[1] ..."
+README.md,231,80,number,sources.rules.power_pct
+README.md,231,"409,511",number,partC.warm_median.pairs
+README.md,231,"819,022",number,partC.warm_median.modules
+README.md,231,"8,234",number,partC.cold_median.pairs
+README.md,231,"16,468",number,partC.cold_median.modules
+README.md,231,11.6 million,number,partC.warm_median.pairs_kit
+README.md,231,"213,033",number,partC.cold_median.pairs_kit
+README.md,231,"2,076",number,partC.this_stage_pairs.s_b
+README.md,231,"1,826",number,partC.this_stage_pairs.s_w
+README.md,231,115,number,partC.fewest_pairs.pairs
+README.md,231,-11.59,number,partC.by_source.Stage 2.min; partC.largest.s_pct_per_K; partC.fewest_pairs.s; partC.largest_rate_change.s
+README.md,231,0.807,number,checks.v7_power_warm; levers.lambda_form.tau.value
+README.md,231,0.800,number,partB.emissivity; checks.v7_power_cold
+README.md,232,(c),subitem,
+README.md,232,(4),subitem,
+README.md,232,P7,identifier,
+README.md,232,D107,identifier,
+README.md,232,5.2,number,sources.fasolato.energy_loss_change_pct; levers.lambda_form.s_p|P32.5/-12.5.ci95[1]; cells.rows[4].loss_final_pct; levers.without_first.s_p|P32.5/+25.0.ci95[1]; levers.registered.s_b.value; partC.this_stage.s_b.s_pct_per_K
+README.md,232,0.471,number,sources.fasolato.spread_before_C; partC.spreads_C[0]
+README.md,232,0.227,number,sources.fasolato.spread_after_C; partC.spreads_C[1]
+README.md,232,0.016,number,partC.largest_rate_change.pct; partC.max_rate_change_check; held.share_pm_196; checks.v5_uniform_normal_pct
+README.md,232,-11.59,number,partC.by_source.Stage 2.min; partC.largest.s_pct_per_K; partC.fewest_pairs.s; partC.largest_rate_change.s
+README.md,232,0.0002,number,partC.warm_median.rate_change_pct
+README.md,232,0.0015,number,partC.cold_median.rate_change_pct
+README.md,232,0.244,number,partC.spread_change_K
+README.md,232,0.32,number,partC.this_stage.s1.median_rise_points; partC.this_stage_rise_min_points; partC.warm_median.lnL_change_pct
+README.md,232,0.87,number,levers.without_first.d|P32.5/-25.0.ci95[1]; levers.registered.d|P32.5/+25.0.ci95[1]; partC.cold_median.lnL_change_pct
+README.md,232,2.83,number,partC.largest_lnL_change.pct
+README.md,232,5.2,number,sources.fasolato.energy_loss_change_pct; levers.lambda_form.s_p|P32.5/-12.5.ci95[1]; cells.rows[4].loss_final_pct; levers.without_first.s_p|P32.5/+25.0.ci95[1]; levers.registered.s_b.value; partC.this_stage.s_b.s_pct_per_K
+README.md,232,-7.83,number,sources.fasolato.E_lost_pct[0]
+README.md,232,-7.42,number,sources.fasolato.E_lost_pct[1]
+README.md,232,500,number,sources.fasolato.cycles_simulated
+README.md,236,P1,identifier,
+README.md,236,s2,identifier,
+README.md,236,s2,identifier,
+README.md,236,s1,identifier,
+README.md,236,s2,identifier,
+README.md,236,s1,identifier,
+README.md,236,s1,identifier,
+README.md,236,s2,identifier,
+README.md,236,s1,identifier,
+README.md,236,0,number,sources.naylor.first_check_cycle; sources.rules.beta_reference_values[0]; data.ah_break_max_dev_Ah; partB.hot_r_mm; checks.v3_max_rel; checks.v4_failed; checks.v2_attempt1.verdicts_failed; checks.v2_attempt2.deterministic_failed; checks.v2_attempt2.verdicts_failed; checks.v6_resolved_K ...
+README.md,236,+1.91,number,partC.by_source.Stage 2.max; partC.warm_band.max; partC.warm_band.rule_max
+README.md,236,-3.45,number,partC.warm_band.min; partC.warm_band.rule_min
+README.md,236,+1.91,number,partC.by_source.Stage 2.max; partC.warm_band.max; partC.warm_band.rule_max
+README.md,236,+3.88,number,"levers.registered.s1.value; partC.by_source.Stage 7, Part A.min; partC.this_stage.s1.s_pct_per_K"
+README.md,236,+6.42,number,"levers.registered.s2.value; partC.by_source.Stage 7, Part A.max; partC.this_stage.s2.s_pct_per_K"
+README.md,236,+5.15,number,levers.registered.s_b.value; partC.this_stage.s_b.s_pct_per_K
+README.md,237,P2,identifier,
+README.md,237,0.306,number,held.packs.P32.5/+25.0.L_ratio; posthoc.held.P32.5/+25.0.L_ratio
+README.md,237,0.234,number,held.packs.P32.5/-25.0.L_ratio; posthoc.held.P32.5/-25.0.L_ratio
+README.md,237,0.484,number,held.packs.P32.5/-12.5.L_ratio; posthoc.held.P32.5/-12.5.L_ratio
+README.md,238,P3,identifier,
+README.md,238,0.75,number,sources.rules.v7_power[0]; sources.rules.p3_beta[0]; cells.rows[4].loss_125_pct
+README.md,238,1.33,number,sources.rules.p3_beta[1]
+README.md,238,1.04,number,levers.rate_form.tau.value; levers.registered.d|P32.5/-12.5.ci95[0]; levers.registered.beta.value
+README.md,238,0.82,number,sources.naylor.plate_centre_to_edge_C_at_20C; levers.registered.beta.ci95[0]
+README.md,238,1.31,number,levers.without_first.d|P32.5/+25.0.ci95[0]; levers.registered.beta.ci95[1]
+README.md,239,P4,identifier,
+README.md,239,0.557,number,held.packs.P32.5/+25.0.share_total; held.packs.P32.5/+25.0.share_discharge
+README.md,239,0.577,number,held.packs.P32.5/-25.0.share_discharge; held.packs.P32.5/-25.0.share_total; held.share_max; checks.v5_geslin_sim_pct_per_K
+README.md,239,0.530,number,held.packs.P32.5/-12.5.share_discharge; held.packs.P32.5/-12.5.share_total; held.share_min
+README.md,239,"3,882",number,cells.rows[5].L_Ah; held.packs.P32.5/+25.0.L_Ah_warm
+README.md,239,"3,435",number,cells.rows[8].L_Ah; held.packs.P32.5/-25.0.L_Ah_warm
+README.md,239,"5,285",number,cells.rows[10].L_Ah; held.packs.P32.5/-12.5.L_Ah_warm
+README.md,239,"9,895",number,cells.rows[4].L_Ah; held.packs.P32.5/+25.0.L_Ah_cool
+README.md,239,"10,324",number,cells.rows[9].L_Ah; held.packs.P32.5/-25.0.L_Ah_cool
+README.md,239,"9,585",number,cells.rows[11].L_Ah; held.packs.P32.5/-12.5.L_Ah_cool
+README.md,240,P5,identifier,
+README.md,240,95th,ordinal_or_unit,
+README.md,240,8.72,number,noise.geslin_p95_pct
+README.md,240,11.00,number,noise.pairs.P20.0/0.0.pair_diff_pct; noise.pair_diff_max_pct
+README.md,240,10.39,number,noise.pairs.P32.5/0.0.pair_diff_pct
+README.md,240,7.28,number,noise.pairs.P45.0/0.0.pair_diff_pct; noise.pair_diff_min_pct
+README.md,241,P6,identifier,
+README.md,241,10,number,sources.naylor.pause_storage_below_C; partB.h_list[1]; partC.kit_temperatures_C[0]; raw_archive.values_below_0C; levers.rate_form.s2.ci95[1]; noise.pairs.P32.5/0.0.pair_diff_pct
+README.md,241,0.9,number,sources.rules.p6_ratio[0]; levers.lambda_form.d|P32.5/-25.0.value; levers.registered_kit_scale.beta[0]; cells.rows[7].loss_125_pct; levers.lambda_form.d|P32.5/+25.0.ci95[0]; raw_archive.T1.P20.0/0.0.minus_set_point_B1_K; levers.without_first.tau.ci95[1]; partC.cold_median.lnL_change_pct; levers.registered.d|P32.5/+25.0.ci95[1]; levers.without_first.d|P32.5/-25.0.ci95[1] ...
+README.md,241,1.4,number,sources.rules.p6_ratio[1]; cells.rows[10].loss_125_pct; levers.rate_form.s_pf.ci95[0]; checks.v7_max_rel_dev_pct; levers.lambda_form.beta.ci95[1]; levers.rate_form.d|P32.5/-25.0.value
+README.md,241,0.471,number,sources.fasolato.spread_before_C; partC.spreads_C[0]
+README.md,241,0.524,number,partB.dT_h10_K; partB.dT_h5_K
+README.md,241,1.11,number,partB.over_0471; levers.registered_geslin_scale.beta[1]
+README.md,242,P7,identifier,
+README.md,242,0.471,number,sources.fasolato.spread_before_C; partC.spreads_C[0]
+README.md,242,5,number,"sources.naylor.nominal_Ah; sources.rules.alpha_pct; sources.rules.p7_share_pct; partB.h_list[0]; partC.by_source.Stage 7, Part A.n; partC.by_source.Stage 3.n; checks.v2_attempt1.ends_beyond_3; levers.without_first.s_b.ci95[1]; levers.without_first.s_w.ci95[1]; levers.without_first.s_pf.ci95[1] ..."
+README.md,242,1,number,sources.rules.v7_share_above_pct; sources.rules.p7_gap_points; sources.rules.beta_reference_values[1]; checks.v2_attempt2.ends_beyond_3; cells.rows[6].loss_125_pct; levers.without_first.beta.value; levers.lambda_form.s1.ci95[0]; posthoc.v2_replicate_sd_ratio_median; raw_archive.T1.P32.5/0.0.minus_set_point_B1_K; levers.rate_form.pi.ci95[0] ...
+README.md,242,"1,000",number,sources.rules.p7_pairs
+README.md,242,0.1,number,sources.naylor.plate_hold_C; sources.rules.p7_rate_pct; noise.sd_e_u; noise.pairs.P32.5/0.0.pi_u; noise.sd_e_kit; noise.pairs.P20.0/0.0.pi_u; levers.lambda_form.pi.value; levers.registered.pi.ci95[1]; partC.offsets_K[1]; partC.offsets_K[2] ...
+README.md,242,0.52,number,levers.without_first.d|P32.5/-12.5.value; held.packs.P32.5/-12.5.share_to_first_crossing; partB.dT_h25_K; partB.dT_h10_K; partB.dT_h5_K; partC.warm_median.share_pct
+README.md,242,3.83,number,partC.cold_median.share_pct
+README.md,242,+0.04,number,partC.warm_median.median_rise_points; noise.sd_e_geslin
+README.md,242,+0.27,number,partC.cold_median.median_rise_points
+README.md,242,"409,511",number,partC.warm_median.pairs
+README.md,242,"8,234",number,partC.cold_median.pairs
+README.md,242,0.016,number,partC.largest_rate_change.pct; partC.max_rate_change_check; held.share_pm_196; checks.v5_uniform_normal_pct
+README.md,244,`results/stage7_scorecard.json`,code,
+README.md,244,`.md`,code,
+README.md,244,Stage 4,stage,
+README.md,244,P1,identifier,
+README.md,244,s1,identifier,
+README.md,244,s2,identifier,
+README.md,244,P5,identifier,
+README.md,244,95th,ordinal_or_unit,
+README.md,244,20,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,244,32.5,number,sources.naylor.set_points_C[1]; sources.naylor.held_mean_C; cells.rows[6].T_C; cells.rows[7].T_C; raw_archive.T1.P32.5/0.0.set_point_B1_C
+README.md,244,20,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,246,`verification/stage7/`,code,
+README.md,246,`Ah_Break.mat`,code,
+README.md,246,`verification/stage7/independent/`,code,
+README.md,246,SHA-256,hash_name,
+README.md,246,Stage 4,stage,
+README.md,246,t(3),t3,
+README.md,246,(5),subitem,
+README.md,246,V1,identifier,
+README.md,246,D111,identifier,
+README.md,246,V3,identifier,
+README.md,246,V4,identifier,
+README.md,246,V5,identifier,
+README.md,246,V5,identifier,
+README.md,246,D112,identifier,
+README.md,246,V6,identifier,
+README.md,246,V7,identifier,
+README.md,246,V2,identifier,
+README.md,246,D112,identifier,
+README.md,246,V2,identifier,
+README.md,246,D103,identifier,
+README.md,246,s1,identifier,
+README.md,246,1C,ordinal_or_unit,
+README.md,246,1e-9,number,sources.rules.v1_tolerance_Ah; sources.rules.v2_relative
+README.md,246,1e-9,number,sources.rules.v1_tolerance_Ah; sources.rules.v2_relative
+README.md,246,+25,number,sources.naylor.held_dT_K[0]; sources.naylor.held_dT_K[1]; sources.fasolato.ambient_C; partB.h_list[2]; partB.T_amb_C; partC.kit_temperatures_C[1]
+README.md,246,60,number,checks.v4_checks
+README.md,246,14.04,number,checks.v5_geslin_pct
+README.md,246,11.75,number,checks.v5_kit_pct
+README.md,246,15,number,sources.rules.v5_pct; checks.v5_checker_geslin_pct; levers.rate_form.s_p|P32.5/-12.5.ci95[1]
+README.md,246,20,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,246,15.03,number,checks.v5_checker_geslin_pct
+README.md,246,9,number,checks.v5_checker_geslin_runs_inside; noise.geslin_p95_pct; cells.rows[10].loss_final_pct; levers.rate_form.s_p|P32.5/-25.0.ci95[1]
+README.md,246,20,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,246,35,number,sources.rules.geslin_cells_cycled_at_C; sources.rules.v6_case_ambient_C; checks.v2_attempt1.verdicts; checks.v2_attempt2.verdicts; partB.hot_z_mm
+README.md,246,10,number,sources.naylor.pause_storage_below_C; partB.h_list[1]; partC.kit_temperatures_C[0]; raw_archive.values_below_0C; levers.rate_form.s2.ci95[1]; noise.pairs.P32.5/0.0.pair_diff_pct
+README.md,246,6e-14,number,checks.v6_resolved_K; sources.naylor.first_check_cycle; sources.rules.beta_reference_values[0]; data.ah_break_max_dev_Ah; partB.hot_r_mm; checks.v3_max_rel; checks.v4_failed; checks.v2_attempt1.verdicts_failed; checks.v2_attempt2.deterministic_failed; checks.v2_attempt2.verdicts_failed
+README.md,246,1e-6,number,checks.v6_radial_K
+README.md,246,2,number,sources.naylor.cells_per_pack; sources.naylor.article; sources.rules.v7_share_pct; checks.v2_attempt1.v7_n_failed; cells.rows[8].loss_125_pct; lifetimes.loss_125_max_pct; sources.rules.z; levers.rate_form.beta.ci95[1]; levers.lambda_form.s_p|P32.5/-12.5.ci95[0]; partC.by_source.Stage 2.max ...
+README.md,246,30,number,checks.v7_levers_scored
+README.md,246,1,number,sources.rules.v7_share_above_pct; sources.rules.p7_gap_points; sources.rules.beta_reference_values[1]; checks.v2_attempt2.ends_beyond_3; cells.rows[6].loss_125_pct; levers.without_first.beta.value; levers.lambda_form.s1.ci95[0]; posthoc.v2_replicate_sd_ratio_median; raw_archive.T1.P32.5/0.0.minus_set_point_B1_K; levers.rate_form.pi.ci95[0] ...
+README.md,246,1.41,number,checks.v7_max_rel_dev_pct
+README.md,246,0.807,number,checks.v7_power_warm; levers.lambda_form.tau.value
+README.md,246,0.800,number,partB.emissivity; checks.v7_power_cold
+README.md,246,14,number,partC.warm_band.n; checks.v2_attempt1.deterministic_failed; checks.v5_geslin_pct
+README.md,246,"1,886",number,checks.v2_attempt1.deterministic
+README.md,246,1e-9,number,sources.rules.v1_tolerance_Ah; sources.rules.v2_relative
+README.md,246,3.18245,number,sources.rules.t3_exact
+README.md,246,3.182,number,sources.rules.t3_registered; levers.stage2_form.s1.t3_value; levers.stage2_form.s2.t3_value; levers.stage2_form.s_b.t3_value; sources.rules.t3_exact
+README.md,246,5,number,"sources.naylor.nominal_Ah; sources.rules.alpha_pct; sources.rules.p7_share_pct; partB.h_list[0]; partC.by_source.Stage 7, Part A.n; partC.by_source.Stage 3.n; checks.v2_attempt1.ends_beyond_3; levers.without_first.s_b.ci95[1]; levers.without_first.s_w.ci95[1]; levers.without_first.s_pf.ci95[1] ..."
+README.md,246,312,number,checks.v2_attempt1.ends; checks.v2_attempt2.ends; posthoc.v2_replicate_means_ends
+README.md,246,20,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,246,100,number,checks.v2_attempt2.replicates; posthoc.v2_failing_end_checker_runs; posthoc.v2_failing_end_checker_runs_above_registered
+README.md,246,"1,884",number,checks.v2_attempt2.deterministic
+README.md,246,1e-9,number,sources.rules.v1_tolerance_Ah; sources.rules.v2_relative
+README.md,246,1,number,sources.rules.v7_share_above_pct; sources.rules.p7_gap_points; sources.rules.beta_reference_values[1]; checks.v2_attempt2.ends_beyond_3; cells.rows[6].loss_125_pct; levers.without_first.beta.value; levers.lambda_form.s1.ci95[0]; posthoc.v2_replicate_sd_ratio_median; raw_archive.T1.P32.5/0.0.minus_set_point_B1_K; levers.rate_form.pi.ci95[0] ...
+README.md,246,312,number,checks.v2_attempt1.ends; checks.v2_attempt2.ends; posthoc.v2_replicate_means_ends
+README.md,246,3.64,number,checks.v2_attempt2.failing_end_sd
+README.md,246,+0.455,number,levers.rate_form.s1.ci95[0]; checks.v2_attempt2.failing_end_main
+README.md,246,+0.223,number,checks.v2_attempt2.failing_end_checker
+README.md,246,312,number,checks.v2_attempt1.ends; checks.v2_attempt2.ends; posthoc.v2_replicate_means_ends
+README.md,246,100,number,checks.v2_attempt2.replicates; posthoc.v2_failing_end_checker_runs; posthoc.v2_failing_end_checker_runs_above_registered
+README.md,246,35,number,sources.rules.geslin_cells_cycled_at_C; sources.rules.v6_case_ambient_C; checks.v2_attempt1.verdicts; checks.v2_attempt2.verdicts; partB.hot_z_mm
+README.md,248,Stage 4,stage,
+README.md,248,(3),subitem,
+README.md,248,B1,identifier,
+README.md,248,T1,identifier,
+README.md,248,B1,identifier,
+README.md,248,B1109,identifier,
+README.md,248,B1105,identifier,
+README.md,248,B1107,identifier,
+README.md,248,D114,identifier,
+README.md,248,T1,identifier,
+README.md,248,T1,identifier,
+README.md,248,M50T,identifier,
+README.md,248,D101,identifier,
+README.md,248,V2,identifier,
+README.md,248,2C,ordinal_or_unit,
+README.md,248,0.10,number,sources.naylor.plate_hold_C; sources.rules.p7_rate_pct; noise.sd_e_u; noise.pairs.P32.5/0.0.pi_u; noise.sd_e_kit
+README.md,248,20,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,248,32.5,number,sources.naylor.set_points_C[1]; sources.naylor.held_mean_C; cells.rows[6].T_C; cells.rows[7].T_C; raw_archive.T1.P32.5/0.0.set_point_B1_C
+README.md,248,45,number,sources.naylor.set_points_C[2]; cells.rows[2].T_C; cells.rows[3].T_C; cells.rows[5].T_C; cells.rows[8].T_C; held.packs.P32.5/+25.0.T_warm; held.packs.P32.5/-25.0.T_warm; raw_archive.T1.P45.0/0.0.set_point_B1_C; raw_archive.T1.P32.5/-25.0.set_point_B1_C
+README.md,248,20.88,number,raw_archive.T1.P20.0/0.0.mean_C; raw_archive.T1_mean_lowest_C
+README.md,248,31.48,number,raw_archive.T1.P32.5/0.0.mean_C
+README.md,248,42.08,number,raw_archive.T1.P45.0/0.0.mean_C; raw_archive.T1_mean_highest_C
+README.md,248,20.0,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,248,32.5,number,sources.naylor.set_points_C[1]; sources.naylor.held_mean_C; cells.rows[6].T_C; cells.rows[7].T_C; raw_archive.T1.P32.5/0.0.set_point_B1_C
+README.md,248,45.0,number,sources.naylor.set_points_C[2]; cells.rows[2].T_C; cells.rows[3].T_C; cells.rows[5].T_C; cells.rows[8].T_C; held.packs.P32.5/+25.0.T_warm; held.packs.P32.5/-25.0.T_warm; raw_archive.T1.P45.0/0.0.set_point_B1_C; raw_archive.T1.P32.5/-25.0.set_point_B1_C
+README.md,248,21.79,number,raw_archive.T1.P32.5/+25.0.mean_C
+README.md,248,42.04,number,raw_archive.T1.P32.5/-25.0.mean_C
+README.md,248,37.08,number,raw_archive.T1.P32.5/-12.5.mean_C; raw_archive.T1.P32.5/-12.5.median_C
+README.md,248,20.0,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,248,45.0,number,sources.naylor.set_points_C[2]; cells.rows[2].T_C; cells.rows[3].T_C; cells.rows[5].T_C; cells.rows[8].T_C; held.packs.P32.5/+25.0.T_warm; held.packs.P32.5/-25.0.T_warm; raw_archive.T1.P45.0/0.0.set_point_B1_C; raw_archive.T1.P32.5/-25.0.set_point_B1_C
+README.md,248,38.8,number,sources.naylor.set_points_C[3]; cells.rows[10].T_C; held.packs.P32.5/-12.5.T_warm; raw_archive.T1.P32.5/-12.5.set_point_B1_C
+README.md,248,20.88,number,raw_archive.T1.P20.0/0.0.mean_C; raw_archive.T1_mean_lowest_C
+README.md,248,42.08,number,raw_archive.T1.P45.0/0.0.mean_C; raw_archive.T1_mean_highest_C
+README.md,248,20.0,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+README.md,248,45.0,number,sources.naylor.set_points_C[2]; cells.rows[2].T_C; cells.rows[3].T_C; cells.rows[5].T_C; cells.rows[8].T_C; held.packs.P32.5/+25.0.T_warm; held.packs.P32.5/-25.0.T_warm; raw_archive.T1.P45.0/0.0.set_point_B1_C; raw_archive.T1.P32.5/-25.0.set_point_B1_C
+README.md,248,10,number,sources.naylor.pause_storage_below_C; partB.h_list[1]; partC.kit_temperatures_C[0]; raw_archive.values_below_0C; levers.rate_form.s2.ci95[1]; noise.pairs.P32.5/0.0.pair_diff_pct
+README.md,248,35,number,sources.rules.geslin_cells_cycled_at_C; sources.rules.v6_case_ambient_C; checks.v2_attempt1.verdicts; checks.v2_attempt2.verdicts; partB.hot_z_mm
+README.md,250,M50,identifier,
+README.md,250,+4.74,number,levers.registered.s_p|P32.5/+25.0.value; held.s_p_min
+README.md,250,+5.81,number,levers.registered.s_p|P32.5/-12.5.value; levers.registered.s_p|P32.5/-25.0.value; held.s_p_max
+README.md,250,+5.34,number,levers.registered.s_w.value; partC.this_stage.s_w.s_pct_per_K
+README.md,250,+5.15,number,levers.registered.s_b.value; partC.this_stage.s_b.s_pct_per_K
+README.md,250,1.04,number,levers.rate_form.tau.value; levers.registered.d|P32.5/-12.5.ci95[0]; levers.registered.beta.value
+README.md,250,0.82,number,sources.naylor.plate_centre_to_edge_C_at_20C; levers.registered.beta.ci95[0]
+README.md,250,1.31,number,levers.without_first.d|P32.5/+25.0.ci95[0]; levers.registered.beta.ci95[1]
+README.md,250,0.524,number,partB.dT_h10_K; partB.dT_h5_K
+README.md,250,10,number,sources.naylor.pause_storage_below_C; partB.h_list[1]; partC.kit_temperatures_C[0]; raw_archive.values_below_0C; levers.rate_form.s2.ci95[1]; noise.pairs.P32.5/0.0.pair_diff_pct
+README.md,250,1.11,number,partB.over_0471; levers.registered_geslin_scale.beta[1]
+README.md,250,0.471,number,sources.fasolato.spread_before_C; partC.spreads_C[0]
+README.md,250,4.8,number,partC.this_stage.s_w.median_without_pct; partC.this_stage.s2.median_without_pct; partC.cold_median.median_without_pct; partC.this_stage.s_b.median_without_pct; partC.this_stage.s1.median_without_pct; levers.registered_kit_scale.s_w[0]; partC.warm_median.median_without_pct; partC.this_stage.s_pf.median_without_pct; partC.largest.median_without_pct; partC.median_without_min_pct ...
+README.md,250,0.04,number,partC.warm_median.median_rise_points; noise.sd_e_geslin
+README.md,250,0.27,number,partC.cold_median.median_rise_points
+README.md,250,0.52,number,levers.without_first.d|P32.5/-12.5.value; held.packs.P32.5/-12.5.share_to_first_crossing; partB.dT_h25_K; partB.dT_h10_K; partB.dT_h5_K; partC.warm_median.share_pct
+README.md,250,3.83,number,partC.cold_median.share_pct
+README.md,250,0.59,number,partC.this_stage.s_w.median_rise_points
+README.md,250,8.1,number,partC.this_stage.s_w.share_pct
+README.md,250,"409,511",number,partC.warm_median.pairs
+README.md,250,"8,234",number,partC.cold_median.pairs
+README.md,250,"1,826",number,partC.this_stage_pairs.s_w
+README.md,252,`results/stage7_figure.png`,code,
+README.md,252,`results/stage7_*.csv`,code,
+README.md,252,`.json`,code,
+README.md,252,`results/stage7_paper_numbers.json`,code,
+README.md,252,`verification/stage7/text_trace.csv`,code,
+README.md,252,`results/stage7_cells.csv`,code,
+README.md,252,`inputs/naylor2024/a0/`,code,
+README.md,252,doi.org/10.5281/zenodo.10207731,doi,
+README.md,252,CC BY 4.0,licence,
+README.md,252,Stage 7,stage,
+note/thermal_lever_note.md,83,Stage 7,stage,
+note/thermal_lever_note.md,83,stage7,identifier,
+note/thermal_lever_note.md,85,doi.org/10.5281/zenodo.10207731,doi,
+note/thermal_lever_note.md,85,CC BY 4.0,licence,
+note/thermal_lever_note.md,85,Stage 4,stage,
+note/thermal_lever_note.md,85,bb51f42,identifier,
+note/thermal_lever_note.md,85,M50,identifier,
+note/thermal_lever_note.md,85,M50T,identifier,
+note/thermal_lever_note.md,85,T1,identifier,
+note/thermal_lever_note.md,85,B1,identifier,
+note/thermal_lever_note.md,85,D114,identifier,
+note/thermal_lever_note.md,85,P1,identifier,
+note/thermal_lever_note.md,85,P5,identifier,
+note/thermal_lever_note.md,85,D112,identifier,
+note/thermal_lever_note.md,85,2C,ordinal_or_unit,
+note/thermal_lever_note.md,85,1C,ordinal_or_unit,
+note/thermal_lever_note.md,85,2C,ordinal_or_unit,
+note/thermal_lever_note.md,85,2024,number,sources.naylor.year
+note/thermal_lever_note.md,85,5,number,"sources.naylor.nominal_Ah; sources.rules.alpha_pct; sources.rules.p7_share_pct; partB.h_list[0]; partC.by_source.Stage 7, Part A.n; partC.by_source.Stage 3.n; checks.v2_attempt1.ends_beyond_3; levers.without_first.s_b.ci95[1]; levers.without_first.s_w.ci95[1]; levers.without_first.s_pf.ci95[1] ..."
+note/thermal_lever_note.md,85,"2,000",number,sources.naylor.cycles_per_pack
+note/thermal_lever_note.md,85,4,number,"sources.fasolato.cells; lifetimes.c_pct; levers.without_first_c_prime_pct; levers.lambda_form.s2.value; levers.without_first.s1.ci95[1]; levers.registered.s1.value; partC.by_source.Stage 7, Part A.min; partC.this_stage.s1.s_pct_per_K; posthoc.v2_failing_end_checker_z; levers.without_first.s_p|P32.5/-12.5.value ..."
+note/thermal_lever_note.md,85,453,number,cells.rows[5].L_cycles; held.packs.P32.5/+25.0.L_warm
+note/thermal_lever_note.md,85,"1,483",number,cells.rows[4].L_cycles; held.packs.P32.5/+25.0.L_cool
+note/thermal_lever_note.md,85,45,number,sources.naylor.set_points_C[2]; cells.rows[2].T_C; cells.rows[3].T_C; cells.rows[5].T_C; cells.rows[8].T_C; held.packs.P32.5/+25.0.T_warm; held.packs.P32.5/-25.0.T_warm; raw_archive.T1.P45.0/0.0.set_point_B1_C; raw_archive.T1.P32.5/-25.0.set_point_B1_C
+note/thermal_lever_note.md,85,20,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+note/thermal_lever_note.md,85,390,number,cells.rows[8].L_cycles; lifetimes.L_min; held.packs.P32.5/-25.0.L_warm
+note/thermal_lever_note.md,85,"1,668",number,cells.rows[9].L_cycles; lifetimes.L_max; held.packs.P32.5/-25.0.L_cool
+note/thermal_lever_note.md,85,649,number,cells.rows[10].L_cycles; held.packs.P32.5/-12.5.L_warm
+note/thermal_lever_note.md,85,"1,342",number,cells.rows[11].L_cycles; held.packs.P32.5/-12.5.L_cool
+note/thermal_lever_note.md,85,38.8,number,sources.naylor.set_points_C[3]; cells.rows[10].T_C; held.packs.P32.5/-12.5.T_warm; raw_archive.T1.P32.5/-12.5.set_point_B1_C
+note/thermal_lever_note.md,85,26.3,number,sources.naylor.set_points_C[4]; cells.rows[11].T_C; held.packs.P32.5/-12.5.T_cool
+note/thermal_lever_note.md,85,+5.34,number,levers.registered.s_w.value; partC.this_stage.s_w.s_pct_per_K
+note/thermal_lever_note.md,85,95,number,sources.rules.interval_pct
+note/thermal_lever_note.md,85,+4.51,number,levers.registered.s_w.ci95[0]
+note/thermal_lever_note.md,85,+6.17,number,levers.registered.s_w.ci95[1]
+note/thermal_lever_note.md,85,20,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+note/thermal_lever_note.md,85,32.5,number,sources.naylor.set_points_C[1]; sources.naylor.held_mean_C; cells.rows[6].T_C; cells.rows[7].T_C; raw_archive.T1.P32.5/0.0.set_point_B1_C
+note/thermal_lever_note.md,85,45,number,sources.naylor.set_points_C[2]; cells.rows[2].T_C; cells.rows[3].T_C; cells.rows[5].T_C; cells.rows[8].T_C; held.packs.P32.5/+25.0.T_warm; held.packs.P32.5/-25.0.T_warm; raw_archive.T1.P45.0/0.0.set_point_B1_C; raw_archive.T1.P32.5/-25.0.set_point_B1_C
+note/thermal_lever_note.md,85,+5.15,number,levers.registered.s_b.value; partC.this_stage.s_b.s_pct_per_K
+note/thermal_lever_note.md,85,+4.27,number,levers.registered.s_b.ci95[0]
+note/thermal_lever_note.md,85,+6.02,number,levers.registered.s_b.ci95[1]
+note/thermal_lever_note.md,85,1.04,number,levers.rate_form.tau.value; levers.registered.d|P32.5/-12.5.ci95[0]; levers.registered.beta.value
+note/thermal_lever_note.md,85,0.82,number,sources.naylor.plate_centre_to_edge_C_at_20C; levers.registered.beta.ci95[0]
+note/thermal_lever_note.md,85,1.31,number,levers.without_first.d|P32.5/+25.0.ci95[0]; levers.registered.beta.ci95[1]
+note/thermal_lever_note.md,85,0.53,number,held.packs.P32.5/-12.5.share_discharge; held.packs.P32.5/-12.5.share_total; held.share_min; levers.lambda_form.d|P32.5/+25.0.ci95[1]; partB.radial_core_minus_surface_h10_K
+note/thermal_lever_note.md,85,0.58,number,checks.v5_geslin_sim_pct_per_K; held.packs.P32.5/-25.0.share_total; held.share_max; held.packs.P32.5/-25.0.share_discharge; cells.rows[0].loss_125_pct
+note/thermal_lever_note.md,85,0.33,number,levers.rate_form.pi.value; held.packs.P32.5/-25.0.L_Ah_ratio; held.L_Ah_ratio_min; posthoc.held.P32.5/-25.0.L_Ah_ratio
+note/thermal_lever_note.md,85,0.55,number,held.packs.P32.5/-12.5.L_Ah_ratio; held.L_Ah_ratio_max; posthoc.held.P32.5/-12.5.L_Ah_ratio; partC.this_stage.s_b.median_rise_points
+note/thermal_lever_note.md,85,+3.88,number,"levers.registered.s1.value; partC.by_source.Stage 7, Part A.min; partC.this_stage.s1.s_pct_per_K"
+note/thermal_lever_note.md,85,20,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+note/thermal_lever_note.md,85,32.5,number,sources.naylor.set_points_C[1]; sources.naylor.held_mean_C; cells.rows[6].T_C; cells.rows[7].T_C; raw_archive.T1.P32.5/0.0.set_point_B1_C
+note/thermal_lever_note.md,85,+6.42,number,"levers.registered.s2.value; partC.by_source.Stage 7, Part A.max; partC.this_stage.s2.s_pct_per_K"
+note/thermal_lever_note.md,85,32.5,number,sources.naylor.set_points_C[1]; sources.naylor.held_mean_C; cells.rows[6].T_C; cells.rows[7].T_C; raw_archive.T1.P32.5/0.0.set_point_B1_C
+note/thermal_lever_note.md,85,45,number,sources.naylor.set_points_C[2]; cells.rows[2].T_C; cells.rows[3].T_C; cells.rows[5].T_C; cells.rows[8].T_C; held.packs.P32.5/+25.0.T_warm; held.packs.P32.5/-25.0.T_warm; raw_archive.T1.P45.0/0.0.set_point_B1_C; raw_archive.T1.P32.5/-25.0.set_point_B1_C
+note/thermal_lever_note.md,85,7.3,number,levers.without_first.s2.ci95[1]; noise.pairs.P45.0/0.0.pair_diff_pct; noise.pair_diff_min_pct
+note/thermal_lever_note.md,85,11.0,number,noise.pairs.P20.0/0.0.pair_diff_pct; noise.pair_diff_max_pct
+note/thermal_lever_note.md,85,8.7,number,noise.geslin_p95_pct; cells.rows[10].loss_final_pct
+note/thermal_lever_note.md,85,2025,number,sources.fasolato.year
+note/thermal_lever_note.md,85,25,number,sources.naylor.held_dT_K[0]; sources.naylor.held_dT_K[1]; sources.fasolato.ambient_C; partB.h_list[2]; partB.T_amb_C; partC.kit_temperatures_C[1]
+note/thermal_lever_note.md,85,0.524,number,partB.dT_h10_K; partB.dT_h5_K
+note/thermal_lever_note.md,85,10,number,sources.naylor.pause_storage_below_C; partB.h_list[1]; partC.kit_temperatures_C[0]; raw_archive.values_below_0C; levers.rate_form.s2.ci95[1]; noise.pairs.P32.5/0.0.pair_diff_pct
+note/thermal_lever_note.md,85,1.11,number,partB.over_0471; levers.registered_geslin_scale.beta[1]
+note/thermal_lever_note.md,85,0.471,number,sources.fasolato.spread_before_C; partC.spreads_C[0]
+note/thermal_lever_note.md,85,0.471,number,sources.fasolato.spread_before_C; partC.spreads_C[0]
+note/thermal_lever_note.md,85,4.8,number,partC.this_stage.s_w.median_without_pct; partC.this_stage.s2.median_without_pct; partC.cold_median.median_without_pct; partC.this_stage.s_b.median_without_pct; partC.this_stage.s1.median_without_pct; levers.registered_kit_scale.s_w[0]; partC.warm_median.median_without_pct; partC.this_stage.s_pf.median_without_pct; partC.largest.median_without_pct; partC.median_without_min_pct ...
+note/thermal_lever_note.md,85,0.04,number,partC.warm_median.median_rise_points; noise.sd_e_geslin
+note/thermal_lever_note.md,85,0.27,number,partC.cold_median.median_rise_points
+note/thermal_lever_note.md,85,0.52,number,levers.without_first.d|P32.5/-12.5.value; held.packs.P32.5/-12.5.share_to_first_crossing; partB.dT_h25_K; partB.dT_h10_K; partB.dT_h5_K; partC.warm_median.share_pct
+note/thermal_lever_note.md,85,3.83,number,partC.cold_median.share_pct
+note/thermal_lever_note.md,85,0.59,number,partC.this_stage.s_w.median_rise_points
+note/thermal_lever_note.md,85,8.1,number,partC.this_stage.s_w.share_pct
+note/thermal_lever_note.md,85,"409,511",number,partC.warm_median.pairs
+note/thermal_lever_note.md,85,"8,234",number,partC.cold_median.pairs
+note/thermal_lever_note.md,85,"1,826",number,partC.this_stage_pairs.s_w
+note/thermal_lever_note.md,85,20.88,number,raw_archive.T1.P20.0/0.0.mean_C; raw_archive.T1_mean_lowest_C
+note/thermal_lever_note.md,85,42.08,number,raw_archive.T1.P45.0/0.0.mean_C; raw_archive.T1_mean_highest_C
+note/thermal_lever_note.md,85,20.0,number,sources.naylor.check_temperature_C; sources.naylor.set_points_C[0]; cells.rows[0].T_C; cells.rows[1].T_C; cells.rows[4].T_C; cells.rows[9].T_C; held.packs.P32.5/+25.0.T_cool; held.packs.P32.5/-25.0.T_cool; checks.v5_checker_kit_runs_inside; checks.v5_checker_runs ...
+note/thermal_lever_note.md,85,45.0,number,sources.naylor.set_points_C[2]; cells.rows[2].T_C; cells.rows[3].T_C; cells.rows[5].T_C; cells.rows[8].T_C; held.packs.P32.5/+25.0.T_warm; held.packs.P32.5/-25.0.T_warm; raw_archive.T1.P45.0/0.0.set_point_B1_C; raw_archive.T1.P32.5/-25.0.set_point_B1_C
+note/thermal_lever_note.md,85,312,number,checks.v2_attempt1.ends; checks.v2_attempt2.ends; posthoc.v2_replicate_means_ends
+note/thermal_lever_note.md,87,"![](../results/stage7_figure.png){style=""width:100%;margin:2pt 0 0 0""}",markup,
+note/thermal_lever_note.md,89,Stage 7,stage,
+note/thermal_lever_note.md,89,"Stages 2, 3 and 6",stage,
+note/thermal_lever_note.md,89,Figure 6,figure,
+note/thermal_lever_note.md,89,(a),subitem,
+note/thermal_lever_note.md,89,(b),subitem,
+note/thermal_lever_note.md,89,(c),subitem,
+note/thermal_lever_note.md,89,B1,identifier,
+note/thermal_lever_note.md,89,B2,identifier,
+note/thermal_lever_note.md,89,0.1C,ordinal_or_unit,
+note/thermal_lever_note.md,89,4,number,"sources.fasolato.cells; lifetimes.c_pct; levers.without_first_c_prime_pct; levers.lambda_form.s2.value; levers.without_first.s1.ci95[1]; levers.registered.s1.value; partC.by_source.Stage 7, Part A.min; partC.this_stage.s1.s_pct_per_K; posthoc.v2_failing_end_checker_z; levers.without_first.s_p|P32.5/-12.5.value ..."
+note/thermal_lever_note.md,89,95,number,sources.rules.interval_pct
+note/thermal_lever_note.md,89,0.471,number,sources.fasolato.spread_before_C; partC.spreads_C[0]

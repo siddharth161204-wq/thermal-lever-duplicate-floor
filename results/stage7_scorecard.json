@@ -1,0 +1,379 @@
+{
+ "rules": "DECISIONS.md D109",
+ "fallback_used": false,
+ "registered_form": "ln L",
+ "c": 0.04,
+ "readings_fixed_before_outcomes": [
+  "P7 (a): the median gap's rise is below one percentage point, a negative difference included",
+  "P7 (b): a lever whose effect is not positive needs no finite number of pairs, counted as more than 1,000"
+ ],
+ "rows": [
+  {
+   "id": "P1",
+   "question": "Do the levers between the uniform packs fall where the bands of Stages 2 and 3 put them: s2 (32.5 to 45 C) positive, above s1 (20 to 32.5 C) and above the warm band's largest lever, with s1 inside the warm band?",
+   "rule": "s2 > 0, s2 > s1, s2 > +1.9097 % per K, and -3.4548 <= s1 <= +1.9097 % per K",
+   "predicted": "s1 +1.5, s2 +6.2, s_b +3.8 % per K; uncertain (the clause on s1 at risk)",
+   "observed": {
+    "s1": 3.881320503602773,
+    "s2": 6.422498564389103,
+    "s_b": 5.151909533995937
+   },
+   "intervals": {
+    "s1": [
+     2.1204198811042296,
+     5.6204162578839805
+    ],
+    "s2": [
+     4.6869252737740625,
+     8.169676949572018
+    ],
+    "s_b": [
+     4.267808244630224,
+     6.023961522614433
+    ]
+   },
+   "stage2_form": {
+    "s1": {
+     "se": 0.5487909332110453,
+     "z": [
+      2.805690274509124,
+      4.956950732696422
+     ],
+     "t3": [
+      2.1350677541252265,
+      5.627573253080319
+     ],
+     "t3_value": 3.182
+    },
+    "s2": {
+     "se": 0.5487909332110453,
+     "z": [
+      5.346868335295454,
+      7.498128793482751
+     ],
+     "t3": [
+      4.676245814911557,
+      8.168751313866649
+     ],
+     "t3_value": 3.182
+    },
+    "s_b": {
+     "se": 0.27439546660552266,
+     "z": [
+      4.6140944194491125,
+      5.689724648542762
+     ],
+     "t3": [
+      4.278783159257164,
+      6.0250359087347105
+     ],
+     "t3_value": 3.182
+    }
+   },
+   "clauses": {
+    "s2 > 0": true,
+    "s2 > s1": true,
+    "s2 > +1.9097": true,
+    "s1 within -3.4548 to +1.9097": false
+   },
+   "holds": false,
+   "verdict": "fails"
+  },
+  {
+   "id": "P2",
+   "question": "In each of the three held-apart packs, does the warmer cell have the shorter lifetime L?",
+   "rule": "d_p = ln(L_w / L_c) < 0 in each held-apart pack",
+   "predicted": "L_w / L_c about 0.38 in both 25 K packs and 0.62 in the 12.5 K pack; likely",
+   "observed": {
+    "P32.5/+25.0": {
+     "d": -1.1857105610856422,
+     "L_w_over_L_c": 0.30552900532837085
+    },
+    "P32.5/-25.0": {
+     "d": -1.4532454489093807,
+     "L_w_over_L_c": 0.23381023623000824
+    },
+    "P32.5/-12.5": {
+     "d": -0.7263570048917369,
+     "L_w_over_L_c": 0.4836677838771707
+    }
+   },
+   "intervals": {
+    "P32.5/+25.0": [
+     -1.4953420584850108,
+     -0.873264279968714
+    ],
+    "P32.5/-25.0": [
+     -1.764993309038497,
+     -1.1442762850971318
+    ],
+    "P32.5/-12.5": [
+     -1.0373380159199774,
+     -0.41114731334250093
+    ]
+   },
+   "clauses": {
+    "P32.5/+25.0": true,
+    "P32.5/-25.0": true,
+    "P32.5/-12.5": true
+   },
+   "holds": true,
+   "verdict": "holds"
+  },
+  {
+   "id": "P3",
+   "question": "Does the recovery coefficient beta = s_w / s_b lie between 0.75 and 1.33?",
+   "rule": "0.75 <= beta <= 1.33",
+   "predicted": "beta 1.0 (plausible 0.85 to 1.2); likely",
+   "observed": {
+    "beta": 1.035951424787062,
+    "s_w": 5.33712802211714,
+    "s_b": 5.151909533995937,
+    "beta_piecewise": 1.035744122132374
+   },
+   "intervals": {
+    "beta": [
+     0.8223220687614051,
+     1.3076516798050497
+    ],
+    "s_w": [
+     4.506687867755669,
+     6.167656456976603
+    ]
+   },
+   "clauses": {
+    "0.75 <= beta <= 1.33": true
+   },
+   "holds": true,
+   "verdict": "holds"
+  },
+  {
+   "id": "P4",
+   "question": "In each held-apart pack, does the warmer cell carry more than half the throughput, reach the common loss level first, and have the shorter lifetime in Ah of its own throughput?",
+   "rule": "in each held-apart pack: warm share of total throughput > 0.5, warm cell reaches c first, warm L_Ah shorter",
+   "predicted": "warm share about 0.57 (25 K packs) and 0.53 (12.5 K pack); L_Ah ratio 0.51 and 0.70; likely",
+   "observed": {
+    "P32.5/+25.0": {
+     "warm": "B1103",
+     "cool": "B1109",
+     "share_total": 0.5571558480050915,
+     "share_discharge": 0.556597953420058,
+     "share_to_first_crossing": 0.5385305219970833,
+     "first_to_reach_c": "B1103",
+     "L_Ah_warm": 3881.6498568883876,
+     "L_Ah_cool": 9895.06912407147,
+     "ageing_goes_with_throughput": true
+    },
+    "P32.5/-25.0": {
+     "warm": "B1105",
+     "cool": "B1111",
+     "share_total": 0.5771921042489002,
+     "share_discharge": 0.5768332223733453,
+     "share_to_first_crossing": 0.5580335193053333,
+     "first_to_reach_c": "B1105",
+     "L_Ah_warm": 3435.1388447261747,
+     "L_Ah_cool": 10324.058640233885,
+     "ageing_goes_with_throughput": true
+    },
+    "P32.5/-12.5": {
+     "warm": "B1107",
+     "cool": "B1102",
+     "share_total": 0.5302049962499781,
+     "share_discharge": 0.5300733769700027,
+     "share_to_first_crossing": 0.520942845594266,
+     "first_to_reach_c": "B1107",
+     "L_Ah_warm": 5285.041863772924,
+     "L_Ah_cool": 9585.242852097537,
+     "ageing_goes_with_throughput": true
+    }
+   },
+   "intervals": {
+    "P32.5/+25.0": {
+     "share_total_pm_1.96_sd_sh": [
+      0.5409715146704834,
+      0.5733401813396997
+     ],
+     "share_total_t3": [
+      0.5308810782751309,
+      0.5834306177350522
+     ],
+     "dL_Ah": [
+      -8090.274932077932,
+      -4003.4125424205495
+     ]
+    },
+    "P32.5/-25.0": {
+     "share_total_pm_1.96_sd_sh": [
+      0.5610077709142921,
+      0.5933764375835083
+     ],
+     "share_total_t3": [
+      0.5509173345189395,
+      0.6034668739788609
+     ],
+     "dL_Ah": [
+      -8691.058461171895,
+      -4882.298470149034
+     ]
+    },
+    "P32.5/-12.5": {
+     "share_total_pm_1.96_sd_sh": [
+      0.51402066291537,
+      0.5463893295845862
+     ],
+     "share_total_t3": [
+      0.5039302265200174,
+      0.5564797659799388
+     ],
+     "dL_Ah": [
+      -6593.933584769694,
+      -2102.081733955494
+     ]
+    }
+   },
+   "clauses": {
+    "P32.5/+25.0: warm share > 0.5": true,
+    "P32.5/+25.0: warm cell reaches c first": true,
+    "P32.5/+25.0: warm cell's L_Ah shorter": true,
+    "P32.5/-25.0: warm share > 0.5": true,
+    "P32.5/-25.0: warm cell reaches c first": true,
+    "P32.5/-25.0: warm cell's L_Ah shorter": true,
+    "P32.5/-12.5: warm share > 0.5": true,
+    "P32.5/-12.5: warm cell reaches c first": true,
+    "P32.5/-12.5: warm cell's L_Ah shorter": true
+   },
+   "holds": true,
+   "verdict": "holds"
+  },
+  {
+   "id": "P5",
+   "question": "Is each uniform pack's pair difference |L_B1 - L_B2| / mean at most the Geslin floor's 95th percentile (8.7176 %)?",
+   "rule": "pair difference <= 8.7176 % in each uniform pack",
+   "predicted": "P20.0/0.0 7.6 %, P45.0/0.0 4.9 %, P32.5/0.0 3.0 %; uncertain (the 20 C pair)",
+   "observed": {
+    "P20.0/0.0": 11.002389782710173,
+    "P32.5/0.0": 10.38549671220627,
+    "P45.0/0.0": 7.2767629956870525
+   },
+   "intervals": {
+    "P20.0/0.0": [
+     0.6921632967367769,
+     44.44226590773317
+    ],
+    "P32.5/0.0": [
+     0.6417489730665888,
+     44.02346264398049
+    ],
+    "P45.0/0.0": [
+     0.45935880897111814,
+     42.127713941052555
+    ]
+   },
+   "threshold_pct": 8.717631863980333,
+   "clauses": {
+    "P20.0/0.0": false,
+    "P32.5/0.0": false,
+    "P45.0/0.0": true
+   },
+   "holds": false,
+   "verdict": "fails"
+  },
+  {
+   "id": "P6",
+   "question": "At the model paper's conditions (1C discharge, 25 C ambient), is the resolved cell's hottest-minus-coldest difference at h = 10 W/(m2 K) between 0.9 and 1.4 times the paper's 0.471 C?",
+   "rule": "0.4239 <= dT <= 0.6594 K (0.9 and 1.4 times 0.471)",
+   "predicted": "0.524 K, 1.11 times 0.471 and 2.31 times 0.227 C; likely",
+   "observed": {
+    "dT_cell_K": 0.5240066615301657,
+    "over_0.471": 1.1125406826542796,
+    "over_0.227": 2.30839939000073
+   },
+   "intervals": {
+    "bracket_h_and_heat": {
+     "h = 5, registered": 0.5244093125267,
+     "h = 10, registered": 0.5240066615301657,
+     "h = 25, registered": 0.5227744944495498,
+     "h = 5, paper_capacity": 0.49341967788183183,
+     "h = 10, paper_capacity": 0.4930398384016712,
+     "h = 25, paper_capacity": 0.4918794910653901,
+     "h = 5, c3_charge": 0.058272910152766144,
+     "h = 10, c3_charge": 0.05822642304042347,
+     "h = 25, c3_charge": 0.05808776131232207
+    },
+    "radial_beside": {
+     "h = 5": {
+      "hottest_minus_coldest_K": 0.6228920225750514,
+      "core_minus_surface_K": 0.5355351211897315
+     },
+     "h = 10": {
+      "hottest_minus_coldest_K": 0.6221993674113335,
+      "core_minus_surface_K": 0.5345211756802328
+     },
+     "h = 25": {
+      "hottest_minus_coldest_K": 0.6201535342063984,
+      "core_minus_surface_K": 0.5315295130645907
+     }
+    }
+   },
+   "clauses": {
+    "0.9 x 0.471 <= dT <= 1.4 x 0.471": true
+   },
+   "holds": true,
+   "verdict": "holds"
+  },
+  {
+   "id": "P7",
+   "question": "Under the Geslin floor with 0.471 C across a four-cell module, is the thermal share of the within-module variance of ln L below 5 % and the median gap's rise below one percentage point at both band medians; does the paired comparison of 0.471 against 0.227 C need more than 1,000 pairs at both; and does no lever of the band imply a change of 0.1 % or more in the module's mean cell ageing rate?",
+   "rule": "(a) share < 5 % and median gap rise < 1 pp at both band medians; (b) > 1,000 pairs at both; (c) every band lever's rate change < 0.1 %",
+   "predicted": "(a) shares 0.52 and 3.83 %, gap rises about 0.02 and 0.17 pp; (b) about 390,000 and 6,900 pairs; (c) largest 0.016 % (-11.59 % per K); likely",
+   "observed": {
+    "warm": {
+     "s_pct_per_K": 1.302942364773262,
+     "share_analytic": 0.0052450208330750885,
+     "share_simulated": 0.005192061453538894,
+     "median_gap_diff_pp": 0.04263193692350675,
+     "mean_gap_diff_pp": 0.03236626322119171,
+     "pairs_needed_Geslin": 409511,
+     "modules_needed_Geslin": 819022,
+     "pairs_needed_KIT": 11598885
+    },
+    "cold": {
+     "s_pct_per_K": -3.5800471015633453,
+     "share_analytic": 0.03828295728206547,
+     "share_simulated": 0.03782404636252471,
+     "median_gap_diff_pp": 0.2728283696464655,
+     "mean_gap_diff_pp": 0.22969932140684407,
+     "pairs_needed_Geslin": 8234,
+     "modules_needed_Geslin": 16468,
+     "pairs_needed_KIT": 213033
+    },
+    "largest_rate_change": {
+     "id": "KIT 10-100 1.67/1.00C 10 to 25 C",
+     "s_pct_per_K": -11.590560937378827,
+     "divergence_at_0471_pct": 5.459154201505427,
+     "i_change_hot_cold_lnL_pct": 2.8280968687204333,
+     "ii_rate_change_rel": 0.00015889164549429864,
+     "ii_rate_change_pct": 0.015889164549429863,
+     "mean_rate_0471_minus_1": 0.00020697257316825562,
+     "mean_rate_0227_minus_1": 4.807328922992694e-05
+    }
+   },
+   "intervals": {
+    "note": "no interval is registered for Part C; Monte Carlo standard deviations are in results/stage7_partC.json"
+   },
+   "clauses": {
+    "(a) share < 5 % at the warm median": true,
+    "(a) share < 5 % at the cold median": true,
+    "(a) median gap rise < 1 pp at the warm median": true,
+    "(a) median gap rise < 1 pp at the cold median": true,
+    "(b) more than 1,000 pairs at the warm median": true,
+    "(b) more than 1,000 pairs at the cold median": true,
+    "(c) no lever of the band implies a rate change of 0.1 % or more": true
+   },
+   "holds": true,
+   "verdict": "holds"
+  }
+ ],
+ "held": 5,
+ "of": 7
+}

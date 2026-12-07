@@ -1,0 +1,8 @@
+Rule (D108): every deterministic number to 1e-9 relative, every interval end within three Monte Carlo standard deviations of the difference, every verdict. Spread of the interval ends: each code's 20 batches.
+
+Deterministic numbers compared: 1886; outside 1e-9 relative: 14. Largest relative difference: 0.13 (B.c3_charge.h25.energy_residual_rel).
+Interval ends compared: 312; beyond three standard deviations: 5 (expected by chance 1.5); beyond two: 19 (expected 16.6); root mean square z 1.10. Largest: 3.60 (A.rate.bootstrap_chi2.s_pf[hi]).
+Verdicts and clauses compared: 35; disagreeing: 0.
+Beside, Monte Carlo estimates that are not interval ends: 4884; beyond three standard deviations 33 (expected by chance 33.3), beyond two 280 (expected 284.9); root mean square z 1.05. Largest: 4.94 (C.Stage 6 Severson s_w.normal_Geslin.registered.with.median).
+Keys present on one side only (not compared): 0.
+V2 attempt 1: FAIL

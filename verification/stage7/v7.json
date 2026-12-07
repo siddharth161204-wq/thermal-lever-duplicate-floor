@@ -1,0 +1,382 @@
+{
+ "share": {
+  "rule": "simulated within 2 % (relative) of analytic where analytic > 1 %; Geslin floor, registered offsets",
+  "levers": [
+   {
+    "id": "Stage 7 s1",
+    "share_analytic": 0.044697242360669666,
+    "share_simulated": 0.045151218541489464,
+    "relative_deviation": 0.01015669327330282,
+    "mc_sd_relative": 0.006671205342000179,
+    "pass": true
+   },
+   {
+    "id": "Stage 7 s2",
+    "share_analytic": 0.11356293870676647,
+    "share_simulated": 0.11203985138717439,
+    "relative_deviation": -0.013411834326732985,
+    "mc_sd_relative": 0.006990338997412785,
+    "pass": true
+   },
+   {
+    "id": "Stage 7 s_b",
+    "share_analytic": 0.07615788886322578,
+    "share_simulated": 0.07544360770552516,
+    "relative_deviation": -0.009378951653759904,
+    "mc_sd_relative": 0.006941072903362977,
+    "pass": true
+   },
+   {
+    "id": "Stage 7 s_w",
+    "share_analytic": 0.0812792094143014,
+    "share_simulated": 0.08151709922251647,
+    "relative_deviation": 0.0029268223685898764,
+    "mc_sd_relative": 0.006475807719249192,
+    "pass": true
+   },
+   {
+    "id": "Stage 7 s_pf",
+    "share_analytic": 0.07962843342511214,
+    "share_simulated": 0.07903394623844676,
+    "relative_deviation": -0.007465765193339857,
+    "mc_sd_relative": 0.006652920905325524,
+    "pass": true
+   },
+   {
+    "id": "KIT 0-100 0.33/0.33C 10 to 25 C",
+    "share_analytic": 0.04774706939155943,
+    "share_simulated": 0.047584791533213114,
+    "relative_deviation": -0.003398697771700321,
+    "mc_sd_relative": 0.007115483580614318,
+    "pass": true
+   },
+   {
+    "id": "KIT 0-100 0.33/1.00C 10 to 25 C",
+    "share_analytic": 0.029057390402260626,
+    "share_simulated": 0.02897174608280853,
+    "relative_deviation": -0.0029474195124360447,
+    "mc_sd_relative": 0.0073487022730679905,
+    "pass": true
+   },
+   {
+    "id": "KIT 0-100 1.00/1.00C 25 to 40 C",
+    "share_analytic": 0.0219010823194152,
+    "share_simulated": 0.021891602387408084,
+    "relative_deviation": -0.0004328522156511472,
+    "mc_sd_relative": 0.008178072043416026,
+    "pass": true
+   },
+   {
+    "id": "KIT 0-100 1.00/1.00C 10 to 25 C",
+    "share_analytic": 0.03350765515450269,
+    "share_simulated": 0.03374395515472699,
+    "relative_deviation": 0.007052119855439631,
+    "mc_sd_relative": 0.006977627247908992,
+    "pass": true
+   },
+   {
+    "id": "KIT 0-100 1.67/1.00C 25 to 40 C",
+    "share_analytic": 0.035744483543613884,
+    "share_simulated": 0.035511459754838895,
+    "relative_deviation": -0.006519153885400586,
+    "mc_sd_relative": 0.007444595824494322,
+    "pass": true
+   },
+   {
+    "id": "KIT 0-100 1.67/1.00C 10 to 25 C",
+    "share_analytic": 0.03828295728206547,
+    "share_simulated": 0.03782404636252471,
+    "relative_deviation": -0.011987342465722861,
+    "mc_sd_relative": 0.007843841874995346,
+    "pass": true
+   },
+   {
+    "id": "KIT 10-100 0.33/0.33C 10 to 25 C",
+    "share_analytic": 0.014645904807987303,
+    "share_simulated": 0.01472323544227978,
+    "relative_deviation": 0.005280017541169801,
+    "mc_sd_relative": 0.008294027462509585,
+    "pass": true
+   },
+   {
+    "id": "KIT 10-100 0.33/1.00C 10 to 25 C",
+    "share_analytic": 0.03968794996177291,
+    "share_simulated": 0.03990027433440311,
+    "relative_deviation": 0.005349844797594816,
+    "mc_sd_relative": 0.006631609188043237,
+    "pass": true
+   },
+   {
+    "id": "KIT 10-100 1.00/1.00C 10 to 25 C",
+    "share_analytic": 0.05121966903964298,
+    "share_simulated": 0.0510619730973426,
+    "relative_deviation": -0.003078816112191629,
+    "mc_sd_relative": 0.006839027811906242,
+    "pass": true
+   },
+   {
+    "id": "KIT 10-100 1.67/1.00C 25 to 40 C",
+    "share_analytic": 0.011259500050294973,
+    "share_simulated": 0.011273745762482036,
+    "relative_deviation": 0.001265217116517503,
+    "mc_sd_relative": 0.006926874097447062,
+    "pass": true
+   },
+   {
+    "id": "KIT 10-100 1.67/1.00C 10 to 25 C",
+    "share_analytic": 0.2944049558424699,
+    "share_simulated": 0.29523409354013086,
+    "relative_deviation": 0.002816317053115913,
+    "mc_sd_relative": 0.00555788553469836,
+    "pass": true
+   },
+   {
+    "id": "KIT 10-90 0.33/0.33C 25 to 40 C",
+    "share_analytic": 0.01120049998835005,
+    "share_simulated": 0.01118771649162742,
+    "relative_deviation": -0.0011413326847843352,
+    "mc_sd_relative": 0.006840633071165487,
+    "pass": true
+   },
+   {
+    "id": "KIT 10-90 0.33/1.00C 10 to 25 C",
+    "share_analytic": 0.014999097774688844,
+    "share_simulated": 0.014958354688560509,
+    "relative_deviation": -0.002716369127021001,
+    "mc_sd_relative": 0.008777824107126249,
+    "pass": true
+   },
+   {
+    "id": "KIT 10-90 1.00/1.00C 10 to 25 C",
+    "share_analytic": 0.04455885348215914,
+    "share_simulated": 0.04414756451120315,
+    "relative_deviation": -0.009230241328374134,
+    "mc_sd_relative": 0.0075989139212732934,
+    "pass": true
+   },
+   {
+    "id": "KIT 10-90 1.67/1.00C 10 to 25 C",
+    "share_analytic": 0.07850457946099988,
+    "share_simulated": 0.07917417519241543,
+    "relative_deviation": 0.008529384349459379,
+    "mc_sd_relative": 0.007146199106482984,
+    "pass": true
+   },
+   {
+    "id": "Sandia LFP 15 to 25 C",
+    "share_analytic": 0.03410695140486735,
+    "share_simulated": 0.03399892502319295,
+    "relative_deviation": -0.0031672834195022315,
+    "mc_sd_relative": 0.007016724892502904,
+    "pass": true
+   },
+   {
+    "id": "Sandia NCA 25 to 35 C",
+    "share_analytic": 0.012727347955841411,
+    "share_simulated": 0.012803786508937905,
+    "relative_deviation": 0.00600585081524474,
+    "mc_sd_relative": 0.00699480530204776,
+    "pass": true
+   },
+   {
+    "id": "Sandia NMC 25 to 35 C",
+    "share_analytic": 0.018202433265780003,
+    "share_simulated": 0.01815307042667365,
+    "relative_deviation": -0.0027118813394664265,
+    "mc_sd_relative": 0.007747607661586267,
+    "pass": true
+   },
+   {
+    "id": "Sandia NMC 15 to 25 C",
+    "share_analytic": 0.08941168325808177,
+    "share_simulated": 0.08917851041588581,
+    "relative_deviation": -0.0026078565317120272,
+    "mc_sd_relative": 0.007464601159669496,
+    "pass": true
+   },
+   {
+    "id": "Stage 6 pooled s_w",
+    "share_analytic": 0.019757297636807003,
+    "share_simulated": 0.01959892643672971,
+    "relative_deviation": -0.008015833085505242,
+    "mc_sd_relative": 0.00748949251173906,
+    "pass": true
+   },
+   {
+    "id": "Stage 6 pooled s_b",
+    "share_analytic": 0.2262952597789635,
+    "share_simulated": 0.22592495525187858,
+    "relative_deviation": -0.0016363777458114903,
+    "mc_sd_relative": 0.005490282042754704,
+    "pass": true
+   },
+   {
+    "id": "Stage 6 Severson s_w",
+    "share_analytic": 0.035884118653031434,
+    "share_simulated": 0.035379189294376376,
+    "relative_deviation": -0.014071109382322922,
+    "mc_sd_relative": 0.007248845976285884,
+    "pass": true
+   },
+   {
+    "id": "Stage 6 Severson s_b",
+    "share_analytic": 0.25751638271480976,
+    "share_simulated": 0.2561961352778239,
+    "relative_deviation": -0.005126848331230116,
+    "mc_sd_relative": 0.005362327249072604,
+    "pass": true
+   },
+   {
+    "id": "Stage 6 Attia s_w",
+    "share_analytic": 0.01197839637396443,
+    "share_simulated": 0.012061012001219352,
+    "relative_deviation": 0.006897052382945912,
+    "mc_sd_relative": 0.007076846686499382,
+    "pass": true
+   },
+   {
+    "id": "Stage 6 Attia s_b",
+    "share_analytic": 0.1169134879521839,
+    "share_simulated": 0.11779328575291916,
+    "relative_deviation": 0.007525203602642305,
+    "mc_sd_relative": 0.0061790322554476015,
+    "pass": true
+   }
+  ],
+  "pass": true
+ },
+ "share_beside_not_V7": {
+  "Geslin|bracket_ends": {
+   "levers": 32,
+   "max_abs_relative_deviation": 0.013867830898398381,
+   "within_2pct": 32
+  },
+  "Geslin|bracket_mid": {
+   "levers": 30,
+   "max_abs_relative_deviation": 0.014026134092110287,
+   "within_2pct": 30
+  },
+  "KIT|registered": {
+   "levers": 10,
+   "max_abs_relative_deviation": 0.012253683735322984,
+   "within_2pct": 10
+  },
+  "KIT|bracket_ends": {
+   "levers": 20,
+   "max_abs_relative_deviation": 0.012028377369396104,
+   "within_2pct": 20
+  },
+  "KIT|bracket_mid": {
+   "levers": 10,
+   "max_abs_relative_deviation": 0.01228527651872402,
+   "within_2pct": 10
+  },
+  "normal_Geslin|registered": {
+   "levers": 30,
+   "max_abs_relative_deviation": 0.005524245884482193,
+   "within_2pct": 30
+  },
+  "normal_Geslin|bracket_ends": {
+   "levers": 32,
+   "max_abs_relative_deviation": 0.005109330569191828,
+   "within_2pct": 32
+  },
+  "normal_Geslin|bracket_mid": {
+   "levers": 30,
+   "max_abs_relative_deviation": 0.005614719693929571,
+   "within_2pct": 30
+  },
+  "normal_KIT|registered": {
+   "levers": 10,
+   "max_abs_relative_deviation": 0.004831141067532796,
+   "within_2pct": 10
+  },
+  "normal_KIT|bracket_ends": {
+   "levers": 20,
+   "max_abs_relative_deviation": 0.004734156462039341,
+   "within_2pct": 20
+  },
+  "normal_KIT|bracket_mid": {
+   "levers": 10,
+   "max_abs_relative_deviation": 0.004859701341917377,
+   "within_2pct": 10
+  }
+ },
+ "power": {
+  "rule": "simulated power at the calculated n between 0.75 and 0.85, band medians, Geslin floor",
+  "cases": {
+   "warm": {
+    "pairs": 409511,
+    "experiments": 10000,
+    "rejections": 8072,
+    "power": 0.8072,
+    "power_mc_sd": 0.003944973510684197,
+    "wall_s": 1030.5758588314056,
+    "seeds": [
+     [
+      20261207,
+      500,
+      0,
+      0
+     ],
+     [
+      20261207,
+      500,
+      0,
+      1
+     ],
+     [
+      20261207,
+      500,
+      0,
+      2
+     ],
+     [
+      20261207,
+      500,
+      0,
+      3
+     ]
+    ],
+    "pass": true
+   },
+   "cold": {
+    "pairs": 8234,
+    "experiments": 10000,
+    "rejections": 8000,
+    "power": 0.8,
+    "power_mc_sd": 0.003999999999999999,
+    "wall_s": 16.379329681396484,
+    "seeds": [
+     [
+      20261207,
+      500,
+      1,
+      0
+     ],
+     [
+      20261207,
+      500,
+      1,
+      1
+     ],
+     [
+      20261207,
+      500,
+      1,
+      2
+     ],
+     [
+      20261207,
+      500,
+      1,
+      3
+     ]
+    ],
+    "pass": true
+   }
+  },
+  "pass": true
+ },
+ "pass": true
+}
