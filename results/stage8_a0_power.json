@@ -23,6 +23,16 @@
   "resistance_two_levels_18_against_18": 0.9674602309012409,
   "ageing_27_against_27": 0.7899279707144116
  },
+ "with_test_32_read_as_aged_26_against_28": {
+  "tests": 54,
+  "noise_df": 28,
+  "fit": "least squares on the design as run; each level's mean averaged evenly over the other factors' levels",
+  "detectable_in_sd": {
+   "ambient_40_against_10": 0.9674602309012437,
+   "resistance_3_against_0": 0.9674602309012437,
+   "ageing": 0.8024203240193025
+  }
+ },
  "beside_LG_M50T_tests_alone": {
   "levels": [
    3,

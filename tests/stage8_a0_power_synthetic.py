@@ -55,6 +55,31 @@ check("4 known effect returned, zero noise", abs(r["difference"] - 1.1) < 1e-12 
 r = PW.contrast_test(y, design, PW.LEVELS, 3, 0, 1)
 check("4 the two-level factor's effect", abs(r["difference"] - 0.2) < 1e-12)
 
+# ---- the factorial fitted by least squares, balanced and with one test moved between the ageing levels
+ls = PW.ls_contrast(y, design, PW.LEVELS, 0, 0, 2)
+r0 = PW.contrast_test(y, design, PW.LEVELS, 0, 0, 2)
+check("6 least squares on the balanced design gives the level means' difference and its standard error",
+      abs(ls["difference"] - r0["difference"]) < 1e-12 and ls["df"] == 28 and abs(ls["se_over_sd"] - math.sqrt(2.0 / 18)) < 1e-12,
+      "%.6f" % ls["se_over_sd"])
+check("6 detectable effect by least squares equals the balanced one",
+      abs(PW.detectable_ls(design, PW.LEVELS, 3, 0, 1) - PW.detectable(27, 28)) < 1e-9)
+moved = PW.design_with_test_moved(design, (1, 1, 0, 0), (1, 1, 0, 1))
+check("6 one test moved: 54 tests, 26 unaged and 28 aged", len(moved) == 54 and sum(r[3] for r in moved) == 28)
+y2 = np.array([2.0 + [0.0, 0.3, 1.1][r[0]] + ab[r[0], r[1]] + 0.2 * r[3] + 0.05 * r[2] * r[3] for r in moved])
+ls2 = PW.ls_contrast(y2, moved, PW.LEVELS, 3, 0, 1)
+check("6 one test moved: the ageing effect is returned exactly, the noise keeps 28 degrees of freedom",
+      abs(ls2["difference"] - 0.25) < 1e-10 and ls2["df"] == 28 and ls2["noise_sd"] < 1e-10, "%.12f df %d" % (ls2["difference"], ls2["df"]))
+d2 = PW.detectable_ls(moved, PW.LEVELS, 3, 0, 1)
+check("6 one test moved: the detectable ageing effect is a little larger than balanced", PW.detectable(27, 28) < d2 < 1.2 * PW.detectable(27, 28),
+      "%.4f against %.4f" % (d2, PW.detectable(27, 28)))
+hit = 0
+for _ in range(2000):
+    e = rng.normal(size=54)
+    eff = np.array([d2 if r[3] == 1 else 0.0 for r in moved])
+    hit += PW.ls_contrast(e + eff, moved, PW.LEVELS, 3, 0, 1)["p_reject"]
+z = (hit - 2000 * 0.8) / math.sqrt(2000 * 0.16)
+check("6 one test moved, simulated: power 0.80 at the detectable effect", abs(z) < 3.0, "%d of 2000, z = %.2f" % (hit, z))
+
 n_sim = 4000
 for factor, a, b, per in ((0, 0, 2, 18), (3, 0, 1, 27)):
     delta = PW.detectable(per, PW.noise_df(PW.LEVELS))

@@ -199,6 +199,8 @@ def build(path, head=RAW_HEAD):
         zf.writestr(LONG + "1_Single_cell_tests/NMC_cells/P14_OCV.mat",
                     mat_file([dbl("CurrentData", 7, 1, [1.5] * 7), dbl("TimeData", 7, 1, [0.5] * 7),
                               struct_("Info", {"label": char("", "P14"), "v": dbl("", 2, 2, [1.0] * 4)})], compress=False))
+        zf.writestr(LONG + "2_Hall_sensors_calibration/H9_v73.mat",
+                    b"MATLAB 7.3 MAT-file, Platform: PCWIN64".ljust(116, b" ") + b"\0" * 8 + b"\x00\x02IM" + b"\x89HDF\r\n\x1a\n" + b"\0" * 64)
 
 
 def run(script, *args):
@@ -256,6 +258,10 @@ def main():
             arr = {a["path"]: a for v in c["variables"] for a in v["arrays"]}
             check("1 mat: plain arrays and a struct's label",
                   arr["CurrentData"]["dims"] == [7, 1] and arr["Info.label"].get("text") == "P14" and arr["Info.v"]["dims"] == [2, 2])
+            check("1 a version 7.3 file is named as such and not parsed",
+                  by["H9_v73.mat"]["kind"] == "mat73" and "variables" not in by["H9_v73.mat"] and "error" not in by["H9_v73.mat"]
+                  and "version 7.3" in r.stdout and "7.3" in open(os.path.join(out, "structure_summary.txt")).read(),
+                  by["H9_v73.mat"].get("kind", "") + " | " + r.stdout[-120:])
             check("1 a summary by layout is written", os.path.exists(os.path.join(out, "structure_summary.txt")))
             check("1 no planted value in the listing", not no_sentinel(out), str(no_sentinel(out)[:3]))
         # ---------------- the same plain file through Stage 7's lister, written apart

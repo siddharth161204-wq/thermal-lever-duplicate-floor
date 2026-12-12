@@ -9,6 +9,7 @@ library only; meant to run where the archive is:  python -I a0_structure.py ARCH
   array is stepped over by its byte count and is never unpacked, printed or kept. A MATLAB table is an opaque
   object whose content sits in the file's subsystem; the subsystem is walked the same way (classes, sizes, short
   text), and the list of class and property names in its first cell is decoded. Nothing else of it is read.
+  A MAT-file of version 7.3 (an HDF5 container) is named as such and not parsed.
 .xlsx: sheet names, each sheet's stated range, its number of rows, the text of its first row (the header), the
   kinds of cell in its second row (text or number), and, for a sheet of at most 60 rows, its text cells. The value
   of a numeric cell is never read: the code takes a cell's content only when the cell is marked as text.
@@ -142,6 +143,8 @@ def clean(recs):
 
 
 def list_mat(data):
+    if data[:10] == b"MATLAB 7.3":                    # an HDF5 container: named, and left for the author to decide
+        return {"kind": "mat73", "header": data[:116].rstrip(b" \0").decode("latin-1")}
     out = {"kind": "mat", "header": data[:116].rstrip(b" \0").decode("latin-1"), "variables": []}
     e = "<" if data[126:128] == b"IM" else ">"
     sub_off = struct.unpack_from(e + "q", data, 116)[0]
@@ -330,6 +333,7 @@ def main(archive, out_dir):
                 rec["kind"] = rec.get("kind", ext)
                 rec["error"] = "%s: %s" % (type(err).__name__, err)
             entries.append(rec)
+            print("%3d %-6s %s" % (len(entries), rec.get("kind"), info.filename.rsplit("/", 1)[-1]), flush=True)
     doc = {"archive": os.path.basename(archive), "archive_bytes": os.path.getsize(archive), "entries": entries}
     with open(os.path.join(out_dir, "structure.json"), "w", encoding="utf-8") as f:
         json.dump(doc, f, indent=1)
@@ -337,8 +341,9 @@ def main(archive, out_dir):
     for e in entries:
         folder = "/".join(e["path"].split("/")[2:-1])
         groups.setdefault((folder.split("/")[0] if folder else "", e["kind"], signature(e) if "error" not in e else "error"), []).append(e)
+    n73 = sum(1 for e in entries if e["kind"] == "mat73")
     with open(os.path.join(out_dir, "structure_summary.txt"), "w", encoding="utf-8") as f:
-        f.write("%d entries in %d layouts\n" % (len(entries), len(groups)))
+        f.write("%d entries in %d layouts; MAT-files of version 7.3: %d\n" % (len(entries), len(groups), n73))
         for (folder, kind, sig), es in sorted(groups.items(), key=lambda kv: (kv[0][0], kv[0][1], -len(kv[1]))):
             f.write("\n== %s | %s | %d files | example: %s\n" % (folder, kind, len(es), es[0]["path"].split("/")[-1]))
             ex = es[0]
@@ -364,7 +369,8 @@ def main(archive, out_dir):
                     for a in ex["subsystem"]["arrays"]:
                         f.write("    %s: %s %s%s\n" % (a["path"], a["class"], a.get("dims"), " %r" % a["text"] if "text" in a else ""))
     bad = [e for e in entries if "error" in e]
-    print("%d entries listed, %d layouts, %d not followed" % (len(entries), len(groups), len(bad)))
+    print("%d entries listed, %d layouts, %d not followed, %d MAT-files of version 7.3 (not parsed)" % (
+        len(entries), len(groups), len(bad), n73))
     return 1 if bad else 0
 
 
