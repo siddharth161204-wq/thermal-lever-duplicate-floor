@@ -1,0 +1,40 @@
+{
+ "names_file": {
+  "bytes": 1981,
+  "sha256": "ca03e9daefe78d7680280c533eaf94c15a4cfbfd8a464d74b0621e620fd2ec70"
+ },
+ "tests_in_table": 54,
+ "files_with_names": 54,
+ "agree": 54,
+ "disagree": [],
+ "no_file_for_test": [],
+ "aged_cells_by_position_in_files": {
+  "GS3": {
+   "2": 9,
+   "4": 9
+  },
+  "Y1": {
+   "4": 19
+  }
+ },
+ "test_32": {
+  "label_in_table": "Unaged",
+  "cells_in_table": [
+   "P20",
+   "P11",
+   "P17",
+   "Y1"
+  ],
+  "file_names_its_cells": true,
+  "cells_in_file": [
+   "P20",
+   "P11",
+   "P17",
+   "Y1"
+  ],
+  "position_4": "Y1",
+  "registered_reading": "aged",
+  "factorial": "26 unaged and 28 aged"
+ },
+ "files_with_no_row": []
+}

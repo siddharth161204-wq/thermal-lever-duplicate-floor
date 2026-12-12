@@ -13,6 +13,7 @@ a file without four names makes the run end with exit code 1 and is flagged; the
 article's Table 5 counts agreements, names disagreements and applies the rule on test 32 both ways.
 """
 import csv
+import hashlib
 import json
 import os
 import struct
@@ -158,6 +159,10 @@ def main():
         check("4 test 32: the file names Y1 in position 4, so it is read as aged, 26 against 28",
               res["test_32"]["file_names_its_cells"] and res["test_32"]["position_4"] == "Y1" and
               res["test_32"]["registered_reading"] == "aged" and res["test_32"]["factorial"] == "26 unaged and 28 aged")
+        raw = open(os.path.join(out, "cells_name.csv"), "rb").read()
+        check("4 the names file's size and SHA-256 are written beside the comparison",
+              res.get("names_file") == {"bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest()},
+              str(res.get("names_file")))
         alt = os.path.join(d, "alt.csv")
         txt = open(os.path.join(out, "cells_name.csv")).read().replace("P20,P11,P17,Y1", "P20,P11,P17,P5")
         open(alt, "w").write(txt)

@@ -2,13 +2,15 @@
 
 Usage:  python3 src/stage8/a0_cellnames_check.py CELLS_NAME.csv [OUT.json]
 
-CELLS_NAME.csv is the output of a0_cellnames.py (label, position_1 to position_4). The table is the repository's
+CELLS_NAME.csv is the output of a0_cellnames.py (label, position_1 to position_4); its size and SHA-256 are written
+beside the comparison, so that the result names the file it was made from. The table is the repository's
 transcription, inputs/piombo2024/table5_test_matrix.csv. A file is matched to its row by module, chemistry,
 ageing label, interconnection resistance and ambient, read from its name. The rule on test 32 (DECISIONS, D117):
 if the test's own file names Y1 in position 4, the test is read as aged (26 unaged and 28 aged tests); if the
 file names another cell there, or does not name its cells, it keeps its label, unaged (27 and 27).
 """
 import csv
+import hashlib
 import json
 import os
 import re
@@ -37,7 +39,9 @@ def compare(names_csv, table_csv=TABLE5):
             raise SystemExit("STOP: two files for one combination of factors: %r" % (k,))
         files[k] = (x["label"], [x["position_%d" % i] for i in (1, 2, 3, 4)])
     rows = list(csv.DictReader(l for l in open(table_csv, newline="", encoding="utf-8") if not l.startswith("#")))
-    res = {"tests_in_table": len(rows), "files_with_names": len(files), "agree": 0, "disagree": [], "no_file_for_test": [],
+    raw = open(names_csv, "rb").read()
+    res = {"names_file": {"bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest()},
+           "tests_in_table": len(rows), "files_with_names": len(files), "agree": 0, "disagree": [], "no_file_for_test": [],
            "aged_cells_by_position_in_files": {}, "test_32": None}
     seen = set()
     for r in rows:
