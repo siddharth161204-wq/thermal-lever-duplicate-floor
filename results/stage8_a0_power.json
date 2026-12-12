@@ -1,0 +1,42 @@
+{
+ "what": "Stage 8 A0 item 7: smallest effects told from zero, in units of the noise's sd, before any outcome",
+ "levels": {
+  "ambient": 3,
+  "resistance": 3,
+  "chemistry": 3,
+  "ageing": 2
+ },
+ "tests": 54,
+ "alpha": 0.05,
+ "power": 0.8,
+ "df_by_order": {
+  "1": 7,
+  "2": 18,
+  "3": 20,
+  "4": 8
+ },
+ "noise_df": 28,
+ "t_crit": 2.0484071417955505,
+ "nc_needed": 2.902380692703723,
+ "detectable_in_sd": {
+  "ambient_two_levels_18_against_18": 0.9674602309012409,
+  "resistance_two_levels_18_against_18": 0.9674602309012409,
+  "ageing_27_against_27": 0.7899279707144116
+ },
+ "beside_LG_M50T_tests_alone": {
+  "levels": [
+   3,
+   3,
+   2
+  ],
+  "tests": 18,
+  "noise_df": 4,
+  "t_crit": 2.7764451051979933,
+  "nc_needed": 3.7610595538253264,
+  "detectable_in_sd": {
+   "ambient_two_levels_6_against_6": 2.1714487458392657,
+   "resistance_two_levels_6_against_6": 2.1714487458392657,
+   "ageing_9_against_9": 1.7729804766375594
+  }
+ }
+}
