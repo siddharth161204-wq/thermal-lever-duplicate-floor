@@ -4,7 +4,7 @@ How large a temperature spread a lifetime divergence needs, and how large a modu
 
 Author: Siddharth Satte, independent researcher, Pune, India (ORCID 0009-0001-3584-1008).
 
-Archived at https://doi.org/10.5281/zenodo.24368252 (version v1.5.0: Stage 1, and Stages 2 to 6 below; all versions https://doi.org/10.5281/zenodo.23309130). Version v1.4.0 (Stages 1 to 5) is https://doi.org/10.5281/zenodo.23753694.
+Archived at https://doi.org/10.5281/zenodo.24368252 (version v1.5.0: Stage 1, and Stages 2 to 6 below; all versions https://doi.org/10.5281/zenodo.23309130). Version v1.4.0 (Stages 1 to 5) is https://doi.org/10.5281/zenodo.23753694. Stage 7 below is version v1.6.0, to be archived under the same all-versions DOI.
 
 Nominally identical cells cycled under one protocol at one temperature still drift apart. In the Stanford dynamic-cycling dataset (Geslin et al., Nature Energy 2025; 92 commercial cylindrical SiOx-graphite/NCA cells, 47 protocols in duplicate, all at 35 C) the duplicate cells' lifetimes to 90 % state of health differ by 3.0 % on average and by 8.7 % at the 95th percentile, and the worst of eight identical cells falls 4.1 % below the module mean by selection alone (the floor, doi.org/10.5281/zenodo.23205413). A thermal explanation of cell-to-cell divergence in a module has to exceed that floor. This repository asks two questions before any module experiment or model is built:
 
@@ -196,7 +196,7 @@ What it means for the thesis. Under fast charging the within-set lever is not th
 
 The Stage 6 figure is `results/stage6_figure.png`; every number is in `results/stage6_*.csv` and `.json`, the quoted ones in `results/stage6_paper_numbers.json` and, post hoc, `results/stage6_posthoc.json`.
 
-## Stage 7: the lever inside packs held apart in temperature, and what half a kelvin can do (branch stage7)
+## Stage 7: the lever inside packs held apart in temperature, and what half a kelvin can do (v1.6.0)
 
 Stages 1 to 6 ended on one sentence: existing replicates sit too close in temperature to measure the thermal share of cell-to-cell lifetime divergence, and the chamber experiment sized in Stage 4 can. The pack study of Naylor Marlow, Chen and Wu (Communications Engineering 3, 2, 2024) ran a version of that experiment, and its data are public (doi.org/10.5281/zenodo.10207731, CC BY 4.0): twelve Kokam SLPB11543140H5 pouch cells (5 Ah, an NMC/LCO blend against graphite) in six packs of two in parallel, each cell's broad faces held between plates at its own set point, 2,000 cycles at 2C, and each cell's 0.1C capacity checked at 20 C every 125 cycles. Three packs are uniform, at 20.0, 32.5 and 45.0 C; three are held apart about 32.5 C, by 25 K with the warmer cell at position B2 (P32.5/+25.0), by 25 K with it at B1 (P32.5/-25.0) and by 12.5 K (P32.5/-12.5, 38.8 against 26.3 C). Stage 7 asks what the lever is inside a pack held apart and whether it follows the lever between packs; what one temperature per cell hides at the conditions of the module model of Fasolato, Allam, Onori and Raimondo (Journal of Energy Storage 129, 116942, 2025: four LG M50T cells in parallel, one lumped temperature each, SEI growth over 500 simulated cycles); and what half a kelvin across a four-cell module can do against the duplicate floor, as a distribution (DECISIONS.md D99 to D113). Signs as before: s = -d ln L / dT, positive when the warmer cell lives shorter; L is the cycle count at which a cell's checked capacity loss first reaches the common level c, interpolated between checks.
 

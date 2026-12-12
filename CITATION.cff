@@ -7,9 +7,9 @@ authors:
     given-names: Siddharth
     affiliation: Independent Researcher
     orcid: https://orcid.org/0009-0001-3584-1008
-version: v1.5.0
+version: v1.6.0
 doi: 10.5281/zenodo.23309130
-date-released: 2026-11-19
+date-released: 2026-12-12
 repository-code: https://github.com/siddharth161204-wq/thermal-lever-duplicate-floor
 license:
   - MIT
@@ -29,6 +29,7 @@ keywords:
   - fast charging
   - LiFePO4 A123 APR18650M1A
   - cell temperature
+  - parallel-connected battery pack
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24368252
@@ -40,6 +41,17 @@ identifiers:
     value: 10.5281/zenodo.23309130
     description: All versions on Zenodo
 references:
+  - type: data
+    title: "Underlying dataset for battery pack degradation - Understanding aging in parallel-connected lithium-ion batteries under thermal gradients"
+    authors:
+      - family-names: Naylor Marlow
+        given-names: Max
+      - family-names: Wu
+        given-names: Billy
+    year: 2023
+    publisher:
+      name: Zenodo
+    doi: 10.5281/zenodo.10207731
   - type: data
     title: "Comprehensive battery aging dataset: capacity and impedance fade measurements of a lithium-ion NMC/C-SiO cell [dataset, version 2: result data]"
     authors:
