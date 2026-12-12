@@ -1,0 +1,235 @@
+194 entries in 7 layouts; MAT-files of version 7.3: 0
+
+== 1_Single_cell_characterisation | mat | 38 files | example: HPPC_MultiSine_GS3.mat
+  header: MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Tue Oct  3 14:07:25 2023
+  CurrentData: double [73109, 1]
+  VoltageData: double [73109, 1]
+  TimeData: double [73109, 1]
+  StepIndex: double [73109, 1]
+  CycleIndex: double [73109, 1]
+  TempData: double [73109, 1]
+
+== 1_Single_cell_characterisation | mat | 38 files | example: OCVDis_GS3.mat
+  header: MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Tue Oct  3 13:19:15 2023
+  TimeData: double [7261, 1]
+  CurrentData: double [7261, 1]
+  OCV: double [7261, 1]
+  TempData: double [7261, 1]
+
+== 1_Single_cell_characterisation | mat | 1 files | example: HPPC_MultiSine_Y1.mat
+  header: MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Tue Oct  3 14:17:03 2023
+  CurrentData: double [76710, 1]
+  CycleIndex: double [76710, 1]
+  StepIndex: double [76710, 1]
+  TempData: double [76710, 1]
+  TimeData: double [76710, 1]
+  VoltageData: double [76710, 1]
+
+== 1_Single_cell_characterisation | mat | 1 files | example: OCVDis_Y1.mat
+  header: MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Tue Oct  3 13:34:17 2023
+  CurrentData: double [6916, 1]
+  OCV: double [6916, 1]
+  TempData: double [6916, 1]
+  TimeData: double [6916, 1]
+
+== 2_Hall_sensors_calibration | mat | 8 files | example: H1_Calibration.mat
+  header: MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Tue Oct  3 15:29:39 2023
+  Data: opaque None <table>
+  Data<table>: uint32 [6, 1]
+  subsystem names: ['data', 'ndims', 'nrows', 'rownames', 'nvars', 'varnames', 'props', 'table']
+    : struct [1, 1]
+    .MCOS: opaque None
+    .MCOS<FileWrapper__>: cell [11, 1]
+    .MCOS<FileWrapper__>{1}: uint8 [288, 1]
+    .MCOS<FileWrapper__>{2}: empty [0, 0]
+    .MCOS<FileWrapper__>{3}: cell [1, 9]
+    .MCOS<FileWrapper__>{3}{1}: double [2463, 1]
+    .MCOS<FileWrapper__>{3}{2}: double [2463, 1]
+    .MCOS<FileWrapper__>{3}{3}: double [2463, 1]
+    .MCOS<FileWrapper__>{3}{4}: double [2463, 1]
+    .MCOS<FileWrapper__>{3}{5}: double [2463, 1]
+    .MCOS<FileWrapper__>{3}{6}: double [2463, 1]
+    .MCOS<FileWrapper__>{3}{7}: double [2463, 1]
+    .MCOS<FileWrapper__>{3}{8}: double [2463, 1]
+    .MCOS<FileWrapper__>{3}{9}: double [2463, 1]
+    .MCOS<FileWrapper__>{4}: double [1, 1]
+    .MCOS<FileWrapper__>{5}: double [1, 1]
+    .MCOS<FileWrapper__>{6}: cell [0, 0]
+    .MCOS<FileWrapper__>{7}: double [1, 1]
+    .MCOS<FileWrapper__>{8}: cell [1, 9]
+    .MCOS<FileWrapper__>{8}{1}: char [1, 10] 'Test_Times'
+    .MCOS<FileWrapper__>{8}{2}: char [1, 10] 'Step_Times'
+    .MCOS<FileWrapper__>{8}{3}: char [1, 10] 'Step_Index'
+    .MCOS<FileWrapper__>{8}{4}: char [1, 11] 'Cycle_Index'
+    .MCOS<FileWrapper__>{8}{5}: char [1, 8] 'CurrentA'
+    .MCOS<FileWrapper__>{8}{6}: char [1, 11] 'HallVoltage'
+    .MCOS<FileWrapper__>{8}{7}: char [1, 18] 'PowerSupplyVoltage'
+    .MCOS<FileWrapper__>{8}{8}: char [1, 12] 'CellTempData'
+    .MCOS<FileWrapper__>{8}{9}: char [1, 15] 'AmbientTempData'
+    .MCOS<FileWrapper__>{9}: struct [1, 1]
+    .MCOS<FileWrapper__>{9}.useVariableNamesOriginal: uint8 [1, 1]
+    .MCOS<FileWrapper__>{9}.useDimensionNamesOriginal: uint8 [1, 1]
+    .MCOS<FileWrapper__>{9}.CustomProps: struct [1, 1]
+    .MCOS<FileWrapper__>{9}.VariableCustomProps: struct [1, 1]
+    .MCOS<FileWrapper__>{9}.versionSavedFrom: double [1, 1]
+    .MCOS<FileWrapper__>{9}.minCompatibleVersion: double [1, 1]
+    .MCOS<FileWrapper__>{9}.incompatibilityMsg: char [0, 0] ''
+    .MCOS<FileWrapper__>{9}.VersionSavedFrom: double [1, 1]
+    .MCOS<FileWrapper__>{9}.Description: char [0, 0] ''
+    .MCOS<FileWrapper__>{9}.VariableNamesOriginal: cell [0, 0]
+    .MCOS<FileWrapper__>{9}.DimensionNames: cell [1, 2]
+    .MCOS<FileWrapper__>{9}.DimensionNames{1}: char [1, 3] 'Row'
+    .MCOS<FileWrapper__>{9}.DimensionNames{2}: char [1, 9] 'Variables'
+    .MCOS<FileWrapper__>{9}.DimensionNamesOriginal: cell [0, 0]
+    .MCOS<FileWrapper__>{9}.UserData: double [0, 0]
+    .MCOS<FileWrapper__>{9}.VariableDescriptions: cell [0, 0]
+    .MCOS<FileWrapper__>{9}.VariableUnits: cell [0, 0]
+    .MCOS<FileWrapper__>{9}.VariableContinuity: cell [0, 0]
+    .MCOS<FileWrapper__>{10}: int32 [2, 1]
+    .MCOS<FileWrapper__>{11}: cell [2, 1]
+    .MCOS<FileWrapper__>{11}{1}: struct [1, 0]
+    .MCOS<FileWrapper__>{11}{2}: struct [1, 1]
+    .MCOS<FileWrapper__>{11}{2}.data: cell [1, 0]
+    : uint8 [1, 88]
+
+== 3_Module_level_experiments | mat | 54 files | example: M1_Mixed_Aged_R0_T10.mat
+  header: MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Tue Dec 12 15:46:32 2023
+  Data_processed: struct [1, 1]
+  Data_processed.Data: opaque None <table>
+  Data_processed.Data<table>: uint32 [6, 1]
+  Data_processed.Cells_name: opaque None <table>
+  Data_processed.Cells_name<table>: uint32 [6, 1]
+  subsystem names: ['data', 'ndims', 'nrows', 'rownames', 'nvars', 'varnames', 'props', 'table', 'any', 'string']
+    : struct [1, 1]
+    .MCOS: opaque None
+    .MCOS<FileWrapper__>: cell [22, 1]
+    .MCOS<FileWrapper__>{1}: uint8 [632, 1]
+    .MCOS<FileWrapper__>{2}: empty [0, 0]
+    .MCOS<FileWrapper__>{3}: cell [1, 15]
+    .MCOS<FileWrapper__>{3}{1}: double [44011, 1]
+    .MCOS<FileWrapper__>{3}{2}: double [44011, 1]
+    .MCOS<FileWrapper__>{3}{3}: double [44011, 1]
+    .MCOS<FileWrapper__>{3}{4}: double [44011, 1]
+    .MCOS<FileWrapper__>{3}{5}: double [44011, 1]
+    .MCOS<FileWrapper__>{3}{6}: double [44011, 1]
+    .MCOS<FileWrapper__>{3}{7}: double [44011, 1]
+    .MCOS<FileWrapper__>{3}{8}: double [44011, 1]
+    .MCOS<FileWrapper__>{3}{9}: double [44011, 1]
+    .MCOS<FileWrapper__>{3}{10}: double [44011, 1]
+    .MCOS<FileWrapper__>{3}{11}: double [44011, 1]
+    .MCOS<FileWrapper__>{3}{12}: double [44011, 1]
+    .MCOS<FileWrapper__>{3}{13}: double [44011, 1]
+    .MCOS<FileWrapper__>{3}{14}: double [44011, 1]
+    .MCOS<FileWrapper__>{3}{15}: double [44011, 1]
+    .MCOS<FileWrapper__>{4}: double [1, 1]
+    .MCOS<FileWrapper__>{5}: double [1, 1]
+    .MCOS<FileWrapper__>{6}: cell [0, 0]
+    .MCOS<FileWrapper__>{7}: double [1, 1]
+    .MCOS<FileWrapper__>{8}: cell [1, 15]
+    .MCOS<FileWrapper__>{8}{1}: char [1, 10] 'Test_Times'
+    .MCOS<FileWrapper__>{8}{2}: char [1, 10] 'Step_Times'
+    .MCOS<FileWrapper__>{8}{3}: char [1, 10] 'Step_Index'
+    .MCOS<FileWrapper__>{8}{4}: char [1, 11] 'Cycle_Index'
+    .MCOS<FileWrapper__>{8}{5}: char [1, 8] 'VoltageV'
+    .MCOS<FileWrapper__>{8}{6}: char [1, 8] 'CurrentA'
+    .MCOS<FileWrapper__>{8}{7}: char [1, 19] 'TemperatureC_Cell_1'
+    .MCOS<FileWrapper__>{8}{8}: char [1, 19] 'TemperatureC_Cell_2'
+    .MCOS<FileWrapper__>{8}{9}: char [1, 19] 'TemperatureC_Cell_3'
+    .MCOS<FileWrapper__>{8}{10}: char [1, 19] 'TemperatureC_Cell_4'
+    .MCOS<FileWrapper__>{8}{11}: char [1, 20] 'Ambient_TemperatureC'
+    .MCOS<FileWrapper__>{8}{12}: char [1, 15] 'CurrentA_Cell_1'
+    .MCOS<FileWrapper__>{8}{13}: char [1, 15] 'CurrentA_Cell_2'
+    .MCOS<FileWrapper__>{8}{14}: char [1, 15] 'CurrentA_Cell_3'
+    .MCOS<FileWrapper__>{8}{15}: char [1, 15] 'CurrentA_Cell_4'
+    .MCOS<FileWrapper__>{9}: struct [1, 1]
+    .MCOS<FileWrapper__>{9}.useVariableNamesOriginal: uint8 [1, 1]
+    .MCOS<FileWrapper__>{9}.useDimensionNamesOriginal: uint8 [1, 1]
+    .MCOS<FileWrapper__>{9}.CustomProps: struct [1, 1]
+    .MCOS<FileWrapper__>{9}.VariableCustomProps: struct [1, 1]
+    .MCOS<FileWrapper__>{9}.versionSavedFrom: double [1, 1]
+    .MCOS<FileWrapper__>{9}.minCompatibleVersion: double [1, 1]
+    .MCOS<FileWrapper__>{9}.incompatibilityMsg: char [0, 0] ''
+    .MCOS<FileWrapper__>{9}.VersionSavedFrom: double [1, 1]
+    .MCOS<FileWrapper__>{9}.Description: char [0, 0] ''
+    .MCOS<FileWrapper__>{9}.VariableNamesOriginal: cell [0, 0]
+    .MCOS<FileWrapper__>{9}.DimensionNames: cell [1, 2]
+    .MCOS<FileWrapper__>{9}.DimensionNames{1}: char [1, 3] 'Row'
+    .MCOS<FileWrapper__>{9}.DimensionNames{2}: char [1, 9] 'Variables'
+    .MCOS<FileWrapper__>{9}.DimensionNamesOriginal: cell [0, 0]
+    .MCOS<FileWrapper__>{9}.UserData: double [0, 0]
+    .MCOS<FileWrapper__>{9}.VariableDescriptions: cell [0, 0]
+    .MCOS<FileWrapper__>{9}.VariableUnits: cell [0, 0]
+    .MCOS<FileWrapper__>{9}.VariableContinuity: cell [0, 0]
+    .MCOS<FileWrapper__>{10}: uint64 [1, 6]
+    .MCOS<FileWrapper__>{11}: uint64 [1, 6]
+    .MCOS<FileWrapper__>{12}: uint64 [1, 6]
+    .MCOS<FileWrapper__>{13}: uint64 [1, 6]
+    .MCOS<FileWrapper__>{14}: cell [1, 4]
+    .MCOS<FileWrapper__>{14}{1}: uint32 [6, 1]
+    .MCOS<FileWrapper__>{14}{2}: uint32 [6, 1]
+    .MCOS<FileWrapper__>{14}{3}: uint32 [6, 1]
+    .MCOS<FileWrapper__>{14}{4}: uint32 [6, 1]
+    .MCOS<FileWrapper__>{15}: double [1, 1]
+    .MCOS<FileWrapper__>{16}: double [1, 1]
+    .MCOS<FileWrapper__>{17}: cell [0, 0]
+    .MCOS<FileWrapper__>{18}: double [1, 1]
+    .MCOS<FileWrapper__>{19}: cell [1, 4]
+    .MCOS<FileWrapper__>{19}{1}: char [1, 10] 'Position_1'
+    .MCOS<FileWrapper__>{19}{2}: char [1, 10] 'Position_2'
+    .MCOS<FileWrapper__>{19}{3}: char [1, 10] 'Position_3'
+    .MCOS<FileWrapper__>{19}{4}: char [1, 10] 'Position_4'
+    .MCOS<FileWrapper__>{20}: struct [1, 1]
+    .MCOS<FileWrapper__>{20}.useVariableNamesOriginal: uint8 [1, 1]
+    .MCOS<FileWrapper__>{20}.useDimensionNamesOriginal: uint8 [1, 1]
+    .MCOS<FileWrapper__>{20}.CustomProps: struct [1, 1]
+    .MCOS<FileWrapper__>{20}.VariableCustomProps: struct [1, 1]
+    .MCOS<FileWrapper__>{20}.versionSavedFrom: double [1, 1]
+    .MCOS<FileWrapper__>{20}.minCompatibleVersion: double [1, 1]
+    .MCOS<FileWrapper__>{20}.incompatibilityMsg: char [0, 0] ''
+    .MCOS<FileWrapper__>{20}.VersionSavedFrom: double [1, 1]
+    .MCOS<FileWrapper__>{20}.Description: char [0, 0] ''
+    .MCOS<FileWrapper__>{20}.VariableNamesOriginal: cell [0, 0]
+    .MCOS<FileWrapper__>{20}.DimensionNames: cell [1, 2]
+    .MCOS<FileWrapper__>{20}.DimensionNames{1}: char [1, 3] 'Row'
+    .MCOS<FileWrapper__>{20}.DimensionNames{2}: char [1, 9] 'Variables'
+    .MCOS<FileWrapper__>{20}.DimensionNamesOriginal: cell [0, 0]
+    .MCOS<FileWrapper__>{20}.UserData: double [0, 0]
+    .MCOS<FileWrapper__>{20}.VariableDescriptions: cell [0, 0]
+    .MCOS<FileWrapper__>{20}.VariableUnits: cell [0, 0]
+    .MCOS<FileWrapper__>{20}.VariableContinuity: cell [0, 0]
+    .MCOS<FileWrapper__>{21}: int32 [3, 1]
+    .MCOS<FileWrapper__>{22}: cell [3, 1]
+    .MCOS<FileWrapper__>{22}{1}: struct [1, 0]
+    .MCOS<FileWrapper__>{22}{2}: struct [1, 1]
+    .MCOS<FileWrapper__>{22}{2}.data: cell [1, 0]
+    .MCOS<FileWrapper__>{22}{3}: struct [1, 0]
+    : uint8 [1, 88]
+
+== 3_Module_level_experiments | xlsx | 54 files | example: M1_Mixed_Aged_R0_T10.xlsx
+  sheet 'Global_Info' range A1:O5 rows 5..5 columns 15
+    header: [None, None, None, 'TEST REPORT']
+    second row: ['text', 'text', 'text', 'empty', 'empty', 'empty', 'empty']
+    text R2C4: TEST_37_MIX_R0_T10_AGED_DOE2
+    text R2C5: Serial Number
+    text R2C7: C:\ArbinSoftware\DataPro\Result\TEST_37_MIX_R0_T10_AGED_DOE2
+    text R4C1: Channel
+    text R4C2: Start DateTime
+    text R4C3: Schedule File Name
+    text R4C4: Creator
+    text R4C5: Comments
+    text R4C6: Software Version
+    text R4C7: Schedule Version
+    text R4C8: MASS
+    text R4C9: Specific Capacity
+    text R4C10: Capacity
+    text R4C11: Item ID
+    text R4C12: Has Aux
+    text R4C13: Has Specail
+    text R4C14: Log Aux Data Flag
+    text R4C15: Log Special Flag
+    text R5C3: INR21700_m50T\ParallelStringSCCharacterisation\TEST4P_DEFINITIVO_V2.sdu
+    text R5C6: Mits7  PV Build: 201903USB
+    text R5C7: Schedule Version 7.00.15
+  sheet 'Data' range A1:W44012 rows 30640..52915 columns 23
+    header: ['Date_Time', 'Test_Time(s)', 'Step_Time(s)', 'Step_Index', 'Cycle_Index', 'Voltage(V)', 'Current(A)', 'Charge_Capacity(Ah)', 'Discharge_Capacity(Ah)', 'Charge_Energy(Wh)', 'Discharge_Energy(Wh)', 'Internal Resistance(Ohm)', 'dV/dt(V/s)', 'Aux_Voltage(V)_1', 'Aux_Voltage(V)_2', 'Aux_Voltage(V)_3', 'Aux_Voltage(V)_4', 'Aux_Voltage(V)_5', 'Aux_Temperature(¡æ)_1', 'Aux_Temperature(¡æ)_2', 'Aux_Temperature(¡æ)_3', 'Aux_Temperature(¡æ)_4', 'Aux_Temperature(¡æ)_5']
+    second row: ['number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number']
