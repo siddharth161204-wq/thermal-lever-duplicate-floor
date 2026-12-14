@@ -1,0 +1,73 @@
+{
+ "files": {
+  "processed/tests.csv": {
+   "bytes": 4243,
+   "sha256": "d9ea8b3ab170843b31ab957451bb2018c25c5fc6194cc66ea8c7a2f4b53520db"
+  },
+  "raw/tests.csv": {
+   "bytes": 4297,
+   "sha256": "817242942f3a9d60e3e4c6fef4a3b19e50209a1613148ff98c97e9c544b03886"
+  },
+  "compare.csv": {
+   "bytes": 3793,
+   "sha256": "cd0670993cec064b8825e1167a2b661f7a2c9a47893abaf32ac178c7788bb0a8"
+  }
+ },
+ "tests": 54,
+ "rows": {
+  "smallest": 30639,
+  "largest": 52914
+ },
+ "steps_a_test": {
+  "8": 54
+ },
+ "processed_and_raw_tables_agree": true,
+ "columns_not_kept": {
+  "processed": [
+   8
+  ],
+  "raw": [
+   15
+  ]
+ },
+ "sampling": {
+  "median_s": [
+   1.0
+  ],
+  "smallest_s": {
+   "smallest": 9.999999747e-05,
+   "largest": 0.0008000000016
+  },
+  "largest_s": {
+   "smallest": 1.172604,
+   "largest": 2.0
+  },
+  "tests_with_a_step_of_2_s_or_more": [
+   "M2_NCA_Aged_R3_T25"
+  ]
+ },
+ "test_time_s": {
+  "first": {
+   "smallest": 1.0,
+   "largest": 1.0007
+  },
+  "last": {
+   "smallest": 30633.17333,
+   "largest": 52909.6847
+  }
+ },
+ "compare": {
+  "tests": 54,
+  "tests_not_compared": [],
+  "tests_with_unequal_rows": [],
+  "tests_with_any_difference": [],
+  "largest_abs_diff": {
+   "test_time_s": 0.0,
+   "step_index": 0.0,
+   "cycle_index": 0.0,
+   "voltage_V": 0.0,
+   "current_A": 0.0,
+   "ambient_C": 0.0
+  }
+ }
+}
