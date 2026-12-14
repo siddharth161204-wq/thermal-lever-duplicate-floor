@@ -3,19 +3,27 @@
 
 Usage:  python3 src/stage8/a0_columns_check.py FOLDER [OUT.json]
 
-FOLDER holds processed/tests.csv, raw/tests.csv and compare.csv as a0_processed.py, a0_read.py and a0_compare.py
-wrote them where the archive is (DECISIONS, D124). Each file is named by its size and SHA-256, so the result says
-which files it was made from. Then, as they come and with nothing judged: the number of tests, the range of their
-rows, the number of steps a test, the sampling, whether the two sources' tables agree, and the comparison of the
-processed file's kept columns against the raw file's, row against row.
+FOLDER holds processed/tests.csv, raw/tests.csv, compare.csv and the two steps.csv as a0_processed.py, a0_read.py
+and a0_compare.py wrote them where the archive is (DECISIONS, D124). Each file is named by its size and SHA-256, so
+the result says which files it was made from. Then, as they come and with nothing judged: the number of tests, the
+range of their rows, the number of steps a test, the sampling, whether the two sources' tables agree, and the
+comparison of the processed file's kept columns against the raw file's, row against row. Of the steps: whether the
+two sources' steps tables are equal byte for byte; for each step in the order it comes, across the tests, its
+index and cycle, its duration, samples, currents and voltages, and for a step with no current its durations
+counted by the minute; and by the ambient of the test's label, the step's duration and the ambient thermocouple's
+mean, extremes and range within the step.
 """
 import csv
 import hashlib
 import json
 import os
+import re
+import statistics
 import sys
 
 FILES = ("processed/tests.csv", "raw/tests.csv", "compare.csv")
+STEPS = ("processed/steps.csv", "raw/steps.csv")
+RANGED = ("samples", "current_mean_A", "current_first_A", "current_last_A", "voltage_start_V", "voltage_end_V")
 COLS = ("test_time_s", "step_index", "cycle_index", "voltage_V", "current_A", "ambient_C")
 
 
@@ -23,9 +31,60 @@ def table(path):
     return list(csv.DictReader(open(path, newline="", encoding="utf-8")))
 
 
+def span(v, middle=False):
+    out = {"smallest": min(v), "largest": max(v)}
+    if middle:
+        out = {"smallest": min(v), "median": statistics.median(v), "largest": max(v)}
+    return out
+
+
+def one_step(S):
+    """One step in the order it comes, across the tests that have it."""
+    dur = [float(s["t_end_s"]) - float(s["t_start_s"]) for s in S]
+    out = {"tests": len(S), "step_index": sorted({int(s["step_index"]) for s in S}),
+           "cycle_index": sorted({int(s["cycle_index"]) for s in S}), "duration_s": span(dur, True)}
+    for k in RANGED:
+        out[k] = span([(int if k == "samples" else float)(s[k]) for s in S])
+    if all(float(s[k]) == 0.0 for s in S for k in ("current_mean_A", "current_first_A", "current_last_A")):
+        mins = [round(d / 60.0) for d in dur]
+        out["duration_min_counted"] = {str(m): mins.count(m) for m in sorted(set(mins))}
+    return out
+
+
+def one_step_by_ambient(S):
+    dur = [float(s["t_end_s"]) - float(s["t_start_s"]) for s in S]
+    return {"tests": len(S), "duration_s": span(dur, True),
+            "ambient_mean_C": span([float(s["ambient_mean_C"]) for s in S]),
+            "ambient_min_C": min(float(s["ambient_min_C"]) for s in S),
+            "ambient_max_C": max(float(s["ambient_max_C"]) for s in S),
+            "ambient_range_in_step_C": span([float(s["ambient_max_C"]) - float(s["ambient_min_C"]) for s in S], True)}
+
+
+def steps(folder, P):
+    """What the steps tables say, as they come. P is the processed tests table, for the count of steps a test."""
+    a, b = (open(os.path.join(folder, *f.split("/")), "rb").read() for f in STEPS)
+    S = table(os.path.join(folder, *STEPS[0].split("/")))
+    res = {"steps_tables_equal": a == b}
+    counted = {}
+    for s in S:
+        counted[s["label"]] = counted.get(s["label"], 0) + 1
+    res["tests_whose_steps_differ_from_their_table"] = sorted(
+        p["label"] for p in P if counted.get(p["label"], 0) != int(p["steps"]))
+    orders = sorted({int(s["order"]) for s in S})
+    res["steps"] = {str(k): one_step([s for s in S if int(s["order"]) == k]) for k in orders}
+    amb = {}
+    for s in S:
+        m = re.search(r"_T(\d+)$", s["label"])
+        amb.setdefault(m.group(1) if m else "not in the label", []).append(s)
+    res["steps_by_ambient"] = {T: {str(k): one_step_by_ambient([s for s in L if int(s["order"]) == k])
+                                   for k in orders if any(int(s["order"]) == k for s in L)}
+                               for T, L in sorted(amb.items(), key=lambda x: (len(x[0]), x[0]))}
+    return res
+
+
 def check(folder):
     res = {"files": {}}
-    for f in FILES:
+    for f in FILES + STEPS:
         raw = open(os.path.join(folder, *f.split("/")), "rb").read()
         res["files"][f] = {"bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest()}
     P, R, C = (table(os.path.join(folder, *f.split("/"))) for f in FILES)
@@ -58,6 +117,7 @@ def check(folder):
         "tests_with_any_difference": sorted(c["label"] for c in C if any(
             float(c["max_abs_diff_" + k]) != 0.0 or int(c["rows_that_differ_" + k]) != 0 for k in COLS)),
         "largest_abs_diff": {k: max(float(c["max_abs_diff_" + k]) for c in C) for k in COLS}}
+    res.update(steps(folder, P))
     return res
 
 
