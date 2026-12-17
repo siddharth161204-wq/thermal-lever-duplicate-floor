@@ -13,17 +13,21 @@ Nothing here comes from the dataset: the test matrix is the repository's transcr
 
 The planted test. Rows every 5 s (every test) with the step lengths below; in tests whose number is a multiple of 7
 the spacing alternates 4 and 6 s, so that a mean that is not weighted by time is caught. The ambient is the label's
-temperature plus 0.3 K plus a slow sine of 0.5 K; each thermocouple reads the ambient plus its own offset plus the
+temperature plus 0.3 K plus a slow sine of 0.5 K, held at the label plus 0.3 K through the first rest's last twenty
+minutes so that the planted tests are settled by SPEC 3.4; each thermocouple reads the ambient plus its own offset plus the
 planted rise theta_i, so the rise the definitions give back is theta_i exactly where the first rest is settled.
 theta_i is zero in the first rest, rises along a straight line through the charge (to b_i at its end), falls back
 along a straight line to zero through the second rest, rises along a straight line from zero to a_i through the
-discharge, decays as a_i exp(-(t - t_e) / tau_i) through the third rest and holds g_i through the second charge.
+discharge, decays as a_i exp(-(t - t_e) / tau_i) through the third rest, with a bump that is gone 1,200 s after the
+discharge (so that the registered fit returns tau_i exactly and the fit from 600 s does not), and holds g_i through the
+second charge.
 The spread of the a_i is twice the planted S_mean, which is additive in the four factors plus a term of the three
 factors ambient, resistance and chemistry, so that the factorial's main effects are recovered exactly in the
 balanced reading.
 
 Module current I_m = 14.55 A in the discharge (the file's CurrentA is -I_m), 6.4667 A of charge in step 2 and a
-falling charge current in steps 3 and 8, zero at rest. Each cell carries share w_i of it in the discharge, a quarter in
+falling charge current in steps 3 and 8, zero at rest. Each cell carries share w_i of it in the discharge plus a ripple that sums to zero over the four cells and grows
+through the discharge (so that no channel is flat or saturated by SPEC 4.5), a quarter in
 the charges, and in the third rest a balancing current beta_i exp(-(t - t_e) / 300 s) that sums to zero. A Hall
 channel reads the cell's current divided by a common gain g plus its own zero; the file holds minus that. Planted
 faults, each in named tests: an error on cell 1's channel that does not close (flagged under both tolerances, or under
@@ -70,6 +74,8 @@ R_OHM = {0: 0.0054e-3, 1: 1.05e-3, 3: 3.02e-3}
 R_C = 1.21e-3
 OCV0, OCV_SLOPE, C20 = 4.19, 0.28, 0.35
 V_REST = 4.10
+RIPPLE = np.array([0.20, -0.12, 0.05, -0.13])  # A; sums to zero, grows through the discharge (no channel flat or saturated)
+BUMP, BUMP_S = 0.05, 1200.0                    # a decaying bump on the rise in the third rest's first 1,200 s
 
 FLAG_BOTH = {3: 0.5, 40: 1.5}          # test: amplitude (A) of cell 1's non-closing error; flagged under both
 FLAG_1PCT = {9: 0.25}                  # flagged under the 1 % tolerance only (module 1: 0.239 A registered)
@@ -169,11 +175,14 @@ def series(r, P):
         theta[m, i] = P["a"][i] * p[m] / STEP_S[5]
         m = k == 6
         theta[m, i] = P["a"][i] * np.exp(-(t[m] - t_e) / P["tau"][i])
+        early = m & (t < t_e + BUMP_S)                          # heat still made before the registered window
+        theta[early, i] += BUMP * P["a"][i] * (1.0 - (t[early] - t_e) / BUMP_S) ** 2
         m = (k == 7) | (k == 8)
         theta[m, i] = P["g"][i]
     T_lab = float(r["temp_c"])
-    amb = T_lab + 0.3 + 0.5 * np.sin(2 * math.pi * t / 7000.0)
     t1 = t[k == 1][-1]
+    amb = T_lab + 0.3 + 0.5 * np.sin(2 * math.pi * t / 7000.0)
+    amb[(k == 1) & (t >= t1 - 1200.0)] = T_lab + 0.3        # steady through the first rest's last twenty minutes
     drift = np.zeros((n, 4))
     w1 = (k == 1) & (t >= t1 - 1200.0)
     if t_no in DRIFT_ONE:
@@ -198,7 +207,7 @@ def series(r, P):
         Im[m] = -I_CH * np.exp(-p[m] / 600.0)
     Itrue = np.zeros((n, 4))
     m5 = k == 5
-    Itrue[m5] = I_DIS * P["w"][None, :]
+    Itrue[m5] = I_DIS * P["w"][None, :] + RIPPLE[None, :] * ((p[m5] / STEP_S[5]) * np.sin(2 * math.pi * p[m5] / 437.0))[:, None]
     for s in (2, 3, 7, 8):
         m = k == s
         Itrue[m] = Im[m, None] * 0.25

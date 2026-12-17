@@ -236,3 +236,98 @@ A code may write more keys; only keys both write are compared, and a key one wri
    estimated from those runs (the root of the sum of the two codes' variances over their runs). Pairs needed are
    simulated numbers and are judged so (D112's lesson); the verdict of P11 (c) is exact.
 6. A failure of any comparison is a strike on V2. Two strikes: stop and report what happened, verbatim.
+
+## 11. Readings settled before either code is frozen (stated here)
+
+The independent recomputation, written from sections 1 to 10 alone, listed the places where they left a choice or
+read two ways. Each is settled here, for both codes, before either is frozen and before any outcome is opened.
+
+1. The archive's own size and SHA-256 are taken from the first line of `manifest_files.csv` (`# zip=...;
+   bytes=...; sha256=...`), which carries the same values as `MANIFEST.md`; the entries from its rows. Either
+   mismatch stops the run with a line starting `STOP:` and exit code 3 before anything is written. The laptop part
+   also reads `table5_test_matrix.csv` and `calibration.csv`, from the repository it sits in.
+2. C is `time_constants.C_cell_J_per_K` of `results/posthoc.json` as stored, 54.65464 J/K (54.65 in D118 (10) is
+   that value rounded).
+3. Windows: "the last ten minutes" is t >= t_end - 600; "the ten minutes before" is t_end - 1200 <= t <= t_end -
+   600, so a row at exactly t_end - 600 is in both.
+4. Every mean not marked unweighted in sections 3 to 7 is section 2's time-weighted mean: the zeros (4.2), the mean
+   of I_m for the 1 % tolerance (4.4), the threshold of the settling time (4.8, on |I'_i|), V_rest (5.2) and Part B's
+   ambient (7.5). The fitted change (3.3), the scatter (3.5), k, r and the closures (4.3) are unweighted.
+5. The resolution step is taken over all of step 1. A channel that reads one value there has no step; the step is
+   the largest of those that have one; if none has, the step is null and tol = 0.05 K.
+6. S_max and U_max are row maxima over the discharge. The uncorrected rises are T_i - T_a.
+7. "Any channel" in 4.5 is any of the four cell channels `CurrentA_Cell_i` (D118 (7) speaks of the Hall channels).
+   A test with unusable currents still carries its zeros, k, r, closures, tolerances and the two flags; its shares,
+   carriers, settling times and heats are null.
+8. Settling time (4.8): the threshold is a tenth of the time-weighted mean of |I'_i| over the discharge; the time is
+   that of the first row of the last unbroken run of step 6's rows below it, less t_e; none if step 6's last row is
+   not below it.
+9. Shares in a flagged test (4.6): c_i = I'_i I_m / sum_j I'_j row by row, integrated by trapezoid and normalised
+   by their sum. Both tolerances' shares are written for every usable test; they differ only where the flags do.
+10. The OCV curve (5.1): Q is the trapezoidal integral of |CurrentData| over every row from the first selected row
+    on, kept at the selected rows; "the previous row" is the last row kept. "U at Q = 0" is the first kept row's U;
+    "below every U" is V_rest < U at every kept row, and then Q0 = the last kept Q.
+11. Held rows (5.3): rows whose z lies outside [first kept Q, last kept Q].
+12. Heats are computed on the laptop for every test with usable currents. The results file carries heats, the
+    largest heat, the rank correlation and Part B only for tests not flagged under the registered tolerance. For the
+    1 % variants of P5 and P10, the tests not flagged under 1 % are used, and Part B is also solved for NMC tests
+    flagged under the registered tolerance but not under 1 %; those enter only the variant, never a `t/L/...` key.
+13. Fits (6.2): a window with fewer than p + 1 rows gives no fit. Two fits are compared for disagreement only where
+    both have a time constant and an interval; the flag is null when no pair can be compared.
+14. Part B (7.5): the field is Stage 1's steady solve restated to keep it (`a0_working.resolved_field` in the
+    study's code; each code its own restatement), checked against `SteadyCell.solve`'s `dT_cell_K` to 1e-9 K, else
+    the run stops. D_in = the field's hottest less coolest node. m_i = the volume-weighted mean of the field less the
+    plain mean of the outer-radius nodes at the height nearest mid-height. Ratio 2 is null where the range of the d_i
+    is zero. Beside, where a cell's fits disagree, ratios 1 and 2 with every LG cell at its free-end h and at its
+    600 s h (`partB/ratio1_free`, `ratio2_free`, `ratio1_600`, `ratio2_600`). `B/median_h_25C` is the median of h
+    over the LG cells of the NMC tests at 25 °C.
+15. Part C (7.6): medians and 95th percentiles by numpy's defaults; the simulated share's mean of squares is over
+    every module and cell of the gap's draws.
+16. Whose heat (7.3): `tests` counts the tests with heats; `median_rank` is the median of the rank correlations
+    where defined; "no spread" is four bit-equal values. Share spreads (7.4) are averaged over the usable tests at
+    each level, flagged tests with their scaled shares. A factorial effect the settled set cannot estimate is null
+    with its se and interval.
+17. Scorecard keys (section 9's `P/<n>/<part>/...`). Orders in P2 (a) and P3 (a) are strict. A part that cannot be
+    judged has a null verdict, and so has its prediction.
+    - P1: `a_T10`, `a_T25`, `a_T40` (value S_mean, verdict), `a` (verdict, all three), `b` (value S_mean at 10 °C),
+      `c` (value S_max at 25 °C).
+    - P2: `mean/T10`, `mean/T25`, `mean/T40`; `a` (verdict); `b` (value the ratio). P3: `mean/R0`, `mean/R1`,
+      `mean/R3`; `a`; `b` (value the ratio).
+    - P4: `a` (count, of, threshold 27).
+    - P5: `a` (count, of, chance); `b` (value b_own, lo, hi).
+    - P6: `a` (value, the mean of d at 0 mOhm); `b` (value, the mean of d at 3 mOhm).
+    - P7: `a` (count, of, chance: the tests whose only aged cell by Table 5 is in position 4); `mixed` (count, of,
+      chance at p = 1/2, no verdict: the mixed tests, either aged cell the warmest).
+    - P8: `a` (count, of, chance).
+    - P9: `a` (value the median h, count the cells with h, none the cells without).
+    - P10: `a` (value the median of ratio 1, of); `b` (value the median of ratio 2, of).
+    - P11: `a`, `b`, `c` (count of the nine modules where the clause holds, of); `T10`, `T25`, `T40` (count of the
+      ambient's modules where all three hold, of).
+    A verdict holds where a count reaches its chance count (P5, P8), stays below it (P7), or reaches the threshold
+    (P4).
+18. Variants beside (`Pbeside/<variant>/<n>/...`): `settled` (all eleven; P1 to P4 on the tests settled for the
+    spread, the others settled for the rises; a P1 clause whose test is not settled is null; P4's threshold stays
+    27; P11 judges only the settled modules), `test32_unaged` (P7), `tol_1pct` (P5, P8, P10), `discharge` (d_i in
+    place of c_i for the warmest: P5, P7, P8), `unflagged` (P8 on tests not flagged under the registered
+    tolerance).
+19. The raw check (8): the sheet named `Data` found through the workbook's relationships; empty cells read as NaN;
+    the rms written for every cell i, channel j, form and sign.
+20. `ambient_change_K` is signed: the time-weighted mean of T_a over the first rest's last ten minutes less that
+    over the ten minutes before. Settling compares its absolute value with tol.
+21. Settling's comparisons "no larger than tol" (3.3, 3.4) are judged as <= tol + 1e-9 K, so that a value equal to
+    tol in exact arithmetic is not lost to rounding.
+22. Saturated (4.5): the discharge rows at which the channel's file value equals the channel's largest value over
+    the whole table or equals its smallest, counted together, number a tenth or more of the discharge's rows.
+23. The analytic share (7.6) uses the lever as a fraction: with s in per cent, a = (s / 100)^2 v_T and the share is
+    a / (a + sd_e^2 / 2), as Stage 7's `share_analytic`.
+24. The median of the six (predictions item 5): for each ambient and resistance, over the six tests there, at the
+    median lever of the ambient's band (j = 12 at 10 °C, 5 at 25 and 40 °C), the median of `share_analytic`,
+    `median_gap_diff_points` and `pairs_needed`, as `C/median6/T<T>_R<r>/<key>`. A null `pairs_needed` (delta <= 0)
+    orders after every number; the median of six is the mean of the third and fourth, null if either is null. Each
+    band lever also carries `modules_needed` = 2 `pairs_needed` (null where that is null).
+25. A clause that a variant cannot judge (11.18) has a null verdict; its value, count and of are still written.
+26. Stage 7's registered inside difference (Part B item 4) is written as `B/stage7_dT_K`, read from
+    `results/stage7_partB.json` (`registered/dT_cell_K`).
+27. P10's `of` is the number of tests in the rule (the NMC tests with heats under the set's tolerance, in a settled
+    variant those settled for the rises); `count` beside it is the number of those tests whose ratio exists, the
+    ratios the median is taken over. A test with unusable currents has a null throughput, with its shares (11.7).
