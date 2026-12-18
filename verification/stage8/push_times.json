@@ -1,0 +1,39 @@
+{
+ "what": "Stage 8: commit times (git) and push times, as the push to origin's branch stage8 reported them (this session cannot push; each push was a fast-forward from a bundle of the branch, D132 (1), D133 (1))",
+ "commits": {
+  "predictions": {
+   "short": "abfe6f7",
+   "sha": "abfe6f720cb9a0092427911dd2022be86c3f91a7",
+   "committed_utc": "2026-12-17T11:46:40Z",
+   "push_started_utc": "2026-12-17T11:53:08Z",
+   "pushed_utc": "2026-12-17T11:53:10Z"
+  },
+  "specification": {
+   "short": "792175d",
+   "sha": "792175db345f0f27c062cb9940bf8cec551bf57d",
+   "committed_utc": "2026-12-17T12:03:15Z",
+   "push_started_utc": "2026-12-17T14:48:07Z",
+   "pushed_utc": "2026-12-17T14:48:09Z"
+  },
+  "freeze": {
+   "short": "d76e179",
+   "sha": "d76e179a37c0dfd10c42f85c644fa4a822039aeb",
+   "committed_utc": "2026-12-17T14:44:30Z",
+   "push_started_utc": "2026-12-17T14:48:07Z",
+   "pushed_utc": "2026-12-17T14:48:09Z"
+  }
+ },
+ "predictions_sha256_at_commit": "c6eb93cea41a351e4d586f375509767cb4069c84e07b2a3e4a5d5ed7238d9d7e",
+ "predictions_sha256_now": "c6eb93cea41a351e4d586f375509767cb4069c84e07b2a3e4a5d5ed7238d9d7e",
+ "laptop_run": {
+  "start_utc": "2026-12-18T02:57:31Z",
+  "end_utc": "2026-12-18T03:01:43Z",
+  "from_commit": "d76e179a37c0dfd10c42f85c644fa4a822039aeb"
+ },
+ "base": {
+  "what": "main, from which stage8 was made (Brief 38)",
+  "short": "547084d",
+  "sha": "547084dc17bd9a9011f026dad021fb8f75b521a6",
+  "version": "v1.6.0"
+ }
+}

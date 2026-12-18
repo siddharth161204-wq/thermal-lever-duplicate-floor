@@ -1,0 +1,4 @@
+compared: {"analytic": 1440, "exact": 6989, "fe": 258, "fitted": 2598, "simulated": 10530}
+failed: 1; simulated unresolved: 0; judged by replicates: 0 (0 agree)
+keys only in the study's file: 216; only in the independent file: 125
+FAIL {"key": "Pbeside/settled/7/mixed/chance", "class": "exact", "main": null, "ind": 4}

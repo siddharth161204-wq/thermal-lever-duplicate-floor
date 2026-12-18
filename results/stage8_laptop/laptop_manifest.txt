@@ -1,0 +1,18 @@
+Stage 8 laptop run: the thirteen outputs in this folder, with the size and SHA-256 that the laptop reported for each.
+Scripts: the twelve files of commit d76e179a37c0dfd10c42f85c644fa4a822039aeb, each checked against the commit's size and SHA-256 before the run.
+Run: 2026-12-18 02:57:31 UTC to 2026-12-18 03:01:43 UTC. Exit codes: s8_laptop.py 0, ind8_laptop.py 0.
+Every file below equals, in size and SHA-256, the copy committed beside this manifest.
+path	bytes	sha256
+main.log	3729	7de0f9924fb0f1305b33ac70754e7add435c52cac21ca6762afa00168d0a6003
+main/cells.csv	111664	a9932781a9380dd4e72ea9ee8551f305ebc594d3f8959ab85820a99ea88ab14f
+main/figure_series.csv	194520	c3ea0b428b1a3499aab2c2d2e679491363363fea2e181e0d10500fb6815d4aec
+main/laptop.json	293020	cf621965df98150802bec194fc36a3b0a5b7dc5811f8dd30157176620db04cb3
+main/raw_check.csv	181354	8809865a4245b63a12a2095efb5793fc541ab43fff268ca9e533efd254e4c6f0
+main/run.json	364	97bd2864decb31deef5ddc87f744ad9939c444003c1a1b4c871321258254ce1d
+main/tests.csv	32958	1ea6c825f2c9c03db4f5ca13aaf39d5b916362ae6f6c625cd02bbff46b63b7bc
+independent.log	49	7dbdde0e8fa145453b02c0963bb592f14a56b7559bd542d4c73284436f500e3a
+independent/cells.csv	93563	5ecdd9c9011ac8a46fa5441750ff6d9778d8035a294b427d8200792de9b6b361
+independent/laptop.json	467106	28b7dd0b172856e3ab10433450cf04d88081829c79dd77d9263238598a65cc90
+independent/raw_check.csv	211900	6c7eaa7d96f581841b2e686fec81398ab5cd32bfd7dee158cc79c43ab437439e
+independent/run.json	529	66212d8f39c1f9fa37e819b0070ac2513fb9627ac27582388540bc67ac97ef15
+independent/tests.csv	25667	0388b84281f24fb515f36f3a2e4c640da2c268353db28f5081642c361f39a97e

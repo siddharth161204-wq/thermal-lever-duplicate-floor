@@ -1,0 +1,16 @@
+{
+ "archive_bytes": 758227888,
+ "archive_sha256": "1a2b578859bc83bf71a32f5ad0df8841001ec8cb5c2b2c810818cbe746c20fa1",
+ "calibration_sha256": "ce7dba94714d6c85d1c4f5523f03cfcc32e09cc9c00f410e63521160a303d5f7",
+ "numpy": "2.5.3",
+ "ocv_files": 39,
+ "processed_files": 54,
+ "python": "3.13.16",
+ "raw_files": 54,
+ "raw_present": true,
+ "scipy": "1.18.1",
+ "seconds": 108.167,
+ "spec": "verification/stage8/SPEC.md",
+ "table5_sha256": "d53302da5822c9bb2b15d1b57b957fa76576b6bdae1eb95c650106cd8d7231cd",
+ "workers": 4
+}

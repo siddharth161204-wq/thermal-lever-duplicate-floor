@@ -1,0 +1,12 @@
+{
+ "archive_bytes": 758227888,
+ "archive_sha256": "1a2b578859bc83bf71a32f5ad0df8841001ec8cb5c2b2c810818cbe746c20fa1",
+ "tests": 54,
+ "c20_files": 39,
+ "raw_files_read": 54,
+ "python": "3.13.16 (main, Oct 20 2026, 22:25:31) [MSC v.1944 64 bit (AMD64)]",
+ "numpy": "2.5.3",
+ "scipy": "1.18.1",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "seconds": 140.4
+}

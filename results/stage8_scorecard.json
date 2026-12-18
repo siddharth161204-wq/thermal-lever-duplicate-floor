@@ -1,0 +1,185 @@
+{
+ "_from": "results/stage8_results.json (P/ and Pbeside/ keys), verification/stage8/ind8_results.json",
+ "rules": "predictions_stage8.md and DECISIONS.md D131",
+ "rows": [
+  {
+   "prediction": "P1",
+   "rule": "(a) S_mean below 2.043, 1.063 and 0.584 K at 10, 25 and 40 C in M1_NMC_Unaged_R0_T10, _T25, _T40; (b) at 10 C below 0.947 K; (c) at 25 C S_max above 0.471 C",
+   "predicted": "1.16, 0.63 and 0.35 K (forecast with the approach at h = 10); about 0.38 to 0.54 K (sources); about 40 %",
+   "found": "S_mean 0.3798, 0.8183, 0.4976 K; S_max at 25 C 1.9949 K",
+   "verdict": "holds",
+   "independent_verdict": "holds"
+  },
+  {
+   "prediction": "P2",
+   "rule": "(a) mean S_mean largest at 10 C and smallest at 40 C over 18 tests each; (b) 1 < mean(10 C) / mean(40 C) < 2.65",
+   "predicted": "factor 1.6; about 60 %",
+   "found": "means 1.0108, 0.8832, 0.7849 K; factor 1.2879",
+   "verdict": "holds",
+   "independent_verdict": "holds"
+  },
+  {
+   "prediction": "P3",
+   "rule": "(a) mean S_mean smallest at 0 and largest at 3 mOhm over 18 tests each; (b) mean(3) >= 1.5 mean(0)",
+   "predicted": "ratio about 2.5; about 70 %",
+   "found": "means 0.4962, 0.8183, 1.3644 K; ratio 2.7497",
+   "verdict": "holds",
+   "independent_verdict": "holds"
+  },
+  {
+   "prediction": "P4",
+   "rule": "S_mean > 3 F in at least 27 of the 54 tests",
+   "predicted": "about 32 of 54 (10 to 50); about 55 %",
+   "found": "35 of 54 (threshold 27)",
+   "verdict": "holds",
+   "independent_verdict": "holds"
+  },
+  {
+   "prediction": "P5",
+   "rule": "(a) the cell with the largest heat has the largest mean rise over the cycle in at least the chance count of tests; (b) rise per kJ of own heat (position and test as factors) positive and below 0.89 K per kJ",
+   "predicted": "count about 21 of 54; 0.31 to 0.54 K per kJ (0.20 to 0.89); about 40 %",
+   "found": "(a) 22 of 54 (chance 20); (b) 0.1548 K per kJ [0.0927, 0.2168]",
+   "verdict": "holds",
+   "independent_verdict": "holds"
+  },
+  {
+   "prediction": "P6",
+   "rule": "d = mean rise of cells 2 and 3 less cells 1 and 4: (a) mean d over 0 mOhm tests > 0; (b) mean d at 3 mOhm < mean d at 0 mOhm",
+   "predicted": "d 0.36, 0.21 and 0.12 K at 10, 25 and 40 C (equal currents); about 40 %",
+   "found": "(a) 0.0318 K; (b) -0.0137 K",
+   "verdict": "holds",
+   "independent_verdict": "holds"
+  },
+  {
+   "prediction": "P7",
+   "rule": "the aged cell in position 4 is the warmest in fewer than 9 of the 19 tests with one aged cell",
+   "predicted": "5 or 6 of 19; about 55 %",
+   "found": "3 of 19 (chance 9); mixed, unscored: 5 of 9 (chance 8)",
+   "verdict": "holds",
+   "independent_verdict": "holds"
+  },
+  {
+   "prediction": "P8",
+   "rule": "the cell with the largest share of throughput is the warmest in at least the chance count of tests",
+   "predicted": "about 19 of 54; about 45 %",
+   "found": "20 of 54 (chance 20)",
+   "verdict": "holds",
+   "independent_verdict": "holds"
+  },
+  {
+   "prediction": "P9",
+   "rule": "median loss coefficient over the LG M50T cells of the 18 NMC tests between 5 and 25 W/(m2 K)",
+   "predicted": "about 15 W/(m2 K); about 65 %",
+   "found": "median 15.75 W/(m2 K) over 63 cells; 9 cells without a positive time constant",
+   "verdict": "holds",
+   "independent_verdict": "holds"
+  },
+  {
+   "prediction": "P10",
+   "rule": "(a) median ratio 1 below 1; (b) median ratio 2 between 0.95 and 1.10, over the NMC tests with heats",
+   "predicted": "ratio 1 about 0.7, ratio 2 about 1.02; about 55 %",
+   "found": "ratio 1 median 0.7613 (15 of 18 tests); ratio 2 median 1.0198",
+   "verdict": "holds",
+   "independent_verdict": "holds"
+  },
+  {
+   "prediction": "P11",
+   "rule": "in each of the nine NMC unaged modules at its band's median lever: (a) thermal share below 5 %; (b) median gap raised by less than 1 point; (c) more than 1,000 pairs",
+   "predicted": "share 4.1 % at 10 C, 0.2 % at 25 C, 0.06 % at 40 C; about 4,000 pairs at 10 C; about 60 %",
+   "found": "(a) 9 of 9, (b) 9 of 9, (c) 9 of 9 modules; by ambient 3/3, 3/3, 3/3",
+   "verdict": "holds",
+   "independent_verdict": "holds"
+  }
+ ],
+ "held": 11,
+ "of": 11,
+ "independent_agrees": true,
+ "variants_beside": {
+  "discharge": {
+   "P5": {
+    "verdict": "holds",
+    "found": "(a) 25 of 54 (chance 20); (b) 0.1548 K per kJ [0.0927, 0.2168]"
+   },
+   "P7": {
+    "verdict": "holds",
+    "found": "5 of 19 (chance 9); mixed, unscored: 4 of 9 (chance 8)"
+   },
+   "P8": {
+    "verdict": "holds",
+    "found": "23 of 54 (chance 20)"
+   }
+  },
+  "settled": {
+   "P1": {
+    "verdict": "holds",
+    "found": "S_mean 0.3798, 0.8183, 0.4976 K; S_max at 25 C 1.9949 K"
+   },
+   "P10": {
+    "verdict": "holds",
+    "found": "ratio 1 median 0.7613 (7 of 9 tests); ratio 2 median 1.0217"
+   },
+   "P11": {
+    "verdict": "holds",
+    "found": "(a) 3 of 3, (b) 3 of 3, (c) 3 of 3 modules; by ambient 1/1, 0/0, 2/2"
+   },
+   "P2": {
+    "verdict": "holds",
+    "found": "means 1.0277, 0.8891, 0.7892 K; factor 1.3023"
+   },
+   "P3": {
+    "verdict": "holds",
+    "found": "means 0.5074, 0.8403, 1.3549 K; ratio 2.6703"
+   },
+   "P4": {
+    "verdict": "holds",
+    "found": "31 of 46 (threshold 27)"
+   },
+   "P5": {
+    "verdict": "holds",
+    "found": "(a) 14 of 24 (chance 11); (b) 0.1666 K per kJ [0.0490, 0.2842]"
+   },
+   "P6": {
+    "verdict": "holds",
+    "found": "(a) 0.0305 K; (b) -0.0204 K"
+   },
+   "P7": {
+    "verdict": "holds",
+    "found": "3 of 9 (chance 5); mixed, unscored: 3 of 3 (chance None)"
+   },
+   "P8": {
+    "verdict": "fails",
+    "found": "8 of 24 (chance 11)"
+   },
+   "P9": {
+    "verdict": "holds",
+    "found": "median 15.06 W/(m2 K) over 31 cells; 5 cells without a positive time constant"
+   }
+  },
+  "test32_unaged": {
+   "P7": {
+    "verdict": "holds",
+    "found": "3 of 18 (chance 9); mixed, unscored: 5 of 9 (chance 8)"
+   }
+  },
+  "tol_1pct": {
+   "P10": {
+    "verdict": "holds",
+    "found": "ratio 1 median 0.7613 (15 of 18 tests); ratio 2 median 1.0198"
+   },
+   "P5": {
+    "verdict": "holds",
+    "found": "(a) 22 of 54 (chance 20); (b) 0.1548 K per kJ [0.0927, 0.2168]"
+   },
+   "P8": {
+    "verdict": "holds",
+    "found": "20 of 54 (chance 20)"
+   }
+  },
+  "unflagged": {
+   "P8": {
+    "verdict": "holds",
+    "found": "20 of 54 (chance 20)"
+   }
+  }
+ }
+}
