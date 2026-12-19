@@ -7,9 +7,9 @@ authors:
     given-names: Siddharth
     affiliation: Independent Researcher
     orcid: https://orcid.org/0009-0001-3584-1008
-version: v1.6.0
+version: v1.7.0
 doi: 10.5281/zenodo.23309130
-date-released: 2026-12-12
+date-released: 2026-12-19
 repository-code: https://github.com/siddharth161204-wq/thermal-lever-duplicate-floor
 license:
   - MIT
@@ -30,6 +30,8 @@ keywords:
   - LiFePO4 A123 APR18650M1A
   - cell temperature
   - parallel-connected battery pack
+  - parallel-connected battery module
+  - temperature spread between cells
 identifiers:
   - type: doi
     value: 10.5281/zenodo.25112460
@@ -44,6 +46,30 @@ identifiers:
     value: 10.5281/zenodo.23309130
     description: All versions on Zenodo
 references:
+  - type: data
+    title: "Full factorial design of experiments dataset for parallel-connected lithium-ion cells imbalanced performance investigation"
+    authors:
+      - family-names: Piombo
+        given-names: G.
+      - family-names: Fasolato
+        given-names: S.
+      - family-names: Heymer
+        given-names: R.
+      - family-names: Hidalgo
+        given-names: M. F.
+      - family-names: Faraji Niri
+        given-names: M.
+      - family-names: Raimondo
+        given-names: D. M.
+      - family-names: Marco
+        given-names: J.
+      - family-names: Onori
+        given-names: S.
+    year: 2024
+    version: "2"
+    publisher:
+      name: Mendeley Data
+    doi: 10.17632/zh58byr53c.2
   - type: data
     title: "Underlying dataset for battery pack degradation - Understanding aging in parallel-connected lithium-ion batteries under thermal gradients"
     authors:

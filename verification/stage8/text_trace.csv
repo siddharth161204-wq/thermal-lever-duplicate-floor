@@ -1,4 +1,5 @@
 text,line,as_printed,kind,matches (keys of results/stage8_paper_numbers.json) or note
+README.md,254,v1.7.0,version,
 README.md,254,Stage 8,stage,
 README.md,254,10,number,registered_constants.ambients_C[0]; registered_constants.window_minutes; registered_constants.kit_cold_C[0]; registered_constants.stage7_h_K[1]; registered_constants.spec_sections[0]; registered_constants.minutes_rise; tests.M1_NMC_Unaged_R0_T10.ambient_C; tests.M2_Mixed_Unaged_R3_T10.ambient_C; tests.M1_NCA_Unaged_R0_T10.ambient_C; tests.M2_NMC_Aged_R1_T10.ambient_C ...
 README.md,254,25,number,registered_constants.ambients_C[1]; registered_constants.sandia_nmc_warm_C[0]; registered_constants.sandia_cold_C[1]; registered_constants.kit_warm_C[0]; registered_constants.kit_cold_C[1]; registered_constants.p9_bounds[1]; registered_constants.stage7_h_K[2]; registered_constants.model_conditions.ambient_C; tests.M1_NCA_Unaged_R0_T25.ambient_C; tests.M1_Mixed_Aged_R0_T25.ambient_C ...
@@ -552,6 +553,7 @@ README.md,318,doi:10.17632/zh58byr53c.2,doi,
 README.md,318,"Data in Brief 53, 110227, 2024",citation,
 README.md,318,CC BY 4.0,licence,
 README.md,318,Stage 8,stage,
+note/thermal_lever_note.md,91,v1.7.0,version,
 note/thermal_lever_note.md,91,Stage 8,stage,
 note/thermal_lever_note.md,93,doi:10.17632/zh58byr53c.2,doi,
 note/thermal_lever_note.md,93,"Data in Brief 53, 110227, 2024",citation,
