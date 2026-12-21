@@ -1,0 +1,18 @@
+{
+ "abstract": 199,
+ "sections": {
+  "Introduction": 1001,
+  "Methods": 1758,
+  "Results": 1594,
+  "Discussion": 1610,
+  "Conclusions": 274
+ },
+ "main_text": 6237,
+ "intro_last_paragraph": 412,
+ "title": 20,
+ "limits": {
+  "abstract": 200,
+  "main_text": 7500,
+  "title": 20
+ }
+}

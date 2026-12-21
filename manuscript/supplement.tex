@@ -1,0 +1,76 @@
+\documentclass[preprint,12pt]{elsarticle}
+% Brief 39, Part M5: the supplement. Every number is a \val key resolved by trace_numbers.py, a literal listed with its
+% source in literals.csv, or a table that make_supplement.py and make_tables.py copy from the repository's files.
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\input{numbers.tex}
+\makeatletter
+\def\ps@pprintTitle{\let\@oddhead\@empty\let\@evenhead\@empty
+  \def\@oddfoot{\footnotesize\itshape Supplementary material\hfill\today}\let\@evenfoot\@oddfoot}
+\makeatother
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\biboptions{numbers,sort&compress}
+
+\begin{document}
+\begin{frontmatter}
+\title{Supplementary material for: \val{title}}
+\author{Siddharth Satte}
+\address{Independent researcher, Pune, India}
+\end{frontmatter}
+
+Every stage named here is a version of the repository \url{https://github.com/siddharth161204-wq/thermal-lever-duplicate-floor}; each entry written D and a number is an entry of its \texttt{DECISIONS.md}, and each file named is a file of the repository at the version the main text gives. Readings made after an outcome was opened are labelled post hoc wherever they appear.
+
+\section{The registered definitions, and the decisions that fix the inputs}
+\label{sec:S-defs}
+
+\paragraph{The floor} The dynamic-cycling floor is copied, not recomputed, from the archived re-analysis \cite{SatteFloor}, with the file's hash (D1): the relative difference in equivalent full cycles to the dataset's end of life between the two cells of each duplicate pair, summarised by its mean, median and 95th percentile with bootstrap intervals. The KIT floor is the same quantity for the two lowest-numbered cells of each parameter set (D31); the uniform packs' floor is the difference between the two cells of each pack held at one plate temperature (D102, D103). For the product the floor enters through a symmetric log-normal shape with the floor's mean and 95th percentile (D61).
+
+\paragraph{The lever} $s = -\mathrm{d}\ln L/\mathrm{d}T$, positive when the warmer cell lives shorter. Between conditions it is the difference of the group means of $\ln L$ over the difference of the logged group temperatures (D30, D44, D95; within fast-charging policies D93); within sets the recovery coefficient $\beta$ is the slope through the origin of the observed log ratio on the one the lever between sets predicts (D73, D74); inside packs held apart it is the same ratio for the two cells of one pack (D102). The bands of levers, and the median lever of each band as the lever at the median of $|s|$, are fixed in D57 and carried into the module in D107 and D131.
+
+\paragraph{The spread} A cell's rise is its surface reading less the ambient's, each taken less its own mean over the last minutes of the first rest; the spread is the largest less the smallest of the four rises; $S_\mathrm{mean}$ is its mean over the discharge, and the rest floor $F$ is its mean late in the rest that follows the discharge (D118, D129). The loss coefficient of each cell, and the resolved cell that turns it into the difference inside a cell, are fixed in D118 and D129.
+
+\paragraph{The product} Each cell's lifetime is $\ln L_i = \ln L_0 - s\,t_i + e_i$, $t_i$ the cell's offset from the module mean over the cycle; the thermal share is $s^2 v_T/(s^2 v_T + \sigma_e^2/2)$; the first-to-last gap and the paired test are fixed in D107, D131 and D61, with the scoring of each stage's predictions fixed in the entry before its outcomes (D34, D48, D63, D78, D96, D109, D131).
+
+\paragraph{The computed module (Stages 1 and 4)} Stage 1 built a lumped thermal network of eight LG M50 cells with a resolved finite-element cell (D6 to D14), and evaluated two published ageing laws: the printed cycle counts of Kucinskis et al.\ \cite{Kucinskis2022} (Law 1, D3) and the temperature-dependent model of Schimpe et al.\ \cite{Schimpe2018} (Law 2, D4). Law 1 peaks near the dataset's temperature, which is why its predictions expected it to fail the first stage's range (D22, D23). Stage 4 carried the network to three ambients with the resistance of each (D56, D58, D65); the computed spread between cells is \val{s1_spread_c2} K at C/2 in warm air and \val{s4_spread_1C_10} K at 1C in cold air (the main text's results on availability). The heat at each cell's own temperature is a post hoc bracket (D70).
+
+\section{The levers}
+\label{sec:S-levers}
+Table~\ref{tab:S-levers} lists each lever that enters the product.
+\input{supp_levers.tex}
+
+\section{The registered predictions and their verdicts}
+\label{sec:S-pred}
+Table~\ref{tab:S-pred} lists the \val{n_pred} predictions: \val{n_held} held, \val{n_failed} failed and \val{n_unscored} could not be scored. Each stage's predictions were committed and pushed before any outcome they concern was computed; the commit that first added each file is in the main text's table of the registration record.
+\input{supp_predictions.tex}
+
+\section{The product in each module, and the module tests}
+\label{sec:S-product}
+Table~\ref{tab:S-product} gives the product in the nine registered modules; Table~\ref{tab:S-tests} gives every module test.
+\input{supp_tables.tex}
+\input{supp_tests.tex}
+
+\section{The independent recomputations}
+\label{sec:S-indep}
+In every stage a separate checker wrote its own code from the recorded decisions and the inputs, without the study's code, and compared its numbers with the study's. The reports are in the repository under \texttt{verification/}, and the entries that record them are D23 (Stage 1), the README's record of Stage 2's checks with \texttt{verification/stage2/v2\_independent\_report.md} (Stage 2), D55 (Stage 3), D69 (Stage 4), D81 (Stage 5), D98 (Stage 6), D112 (Stage 7) and D133 (Stage 8). Every verdict agreed in every stage. Two departures are recorded as they happened: in Stage 7 the comparison failed twice under its registered rule, on one end of a bootstrap interval of a side form that no prediction uses, and was stopped (D112); in Stage 8 one number of an unscored variant was written as none by one code and as 4 by the other, both meaning that three tests cannot reach the 5\,\% level, and is recorded as a strike, not repaired (D133). The intervals of the levers between conditions were checked on synthetic files with planted levers, which they held in \val{kit_v4_in} of \val{kit_v4_of} cases (Stage 2).
+
+\section{Test 32 and its position 4 (post hoc)}
+\label{sec:S-test32}
+Test 32 of the parallel-module dataset is labelled unaged in the data article's table, while its file lists the aged cell in position 4 (D117). The registered analysis follows the file. Whether the recorded currents fit the aged cell or a fresh one in that position was checked after the outcomes, with its comparison and pass rule written first (D135): the aged cell's capacity and resistance against those of the fresh cells, and the share of the current that the ladder circuit gives position 4 at 25\,\textdegree C and 1 m$\Omega$ with the aged cell against a fresh one, set beside the recorded share with the spread of the fresh-cell shares as the yardstick.
+The check ran where the archive lies, from the code committed before anything of it was computed; every file's hash matched, and it ended without a stop. The aged cell Y1 holds \val{p0_y1_Q} Ah against \val{p0_fresh_Q_min} to \val{p0_fresh_Q_max} Ah for the \val{p0_n_fresh} fresh cells, and its discharge pulse resistance is \val{p0_y1_R10} m$\Omega$ against \val{p0_fresh_R10_min} to \val{p0_fresh_R10_max} m$\Omega$. The circuit gives position 4 a share of \val{p0_sim_y1} of test 32's throughput with Y1 there and a median \val{p0_sim_fresh} with a fresh cell there; the recorded share is \val{p0_rec}, \val{p0_d_y1} from the first and \val{p0_d_fresh} from the second. The difference between the two simulated shares, \val{p0_delta}, is below the rule's bar of \val{p0_bar}, which is twice the circuit's largest error on the five other tests (\val{p0_e}) and exceeds the yardstick, the range of the recorded shares in fresh-cell tests (\val{p0_w}). By the rule the check is therefore \val{p0_verdict}. The recorded share lies nearer the share with Y1, but the rule written before the computation does not let that decide it, and no registered number changes.
+\input{supp_part0.tex}
+
+\section{Readings after the outcomes (post hoc)}
+\label{sec:S-posthoc}
+Each of these was made after the outcomes it concerns were opened, and none changes a registered number or verdict: the dataset's own discharge profiles in Stage 1 (D24); the heat at each cell's own temperature in Stage 4 (D70); what the replicates resolve, and the numbers after the results, in Stage 5 (D80); the readings of Stage 6 after its lifetimes and its independent check (D97, D98); the end-corrected field and the raw archive's logged temperatures in Stage 7 (D113, D114); and the readings of Stage 8 after its outcomes (D134). The calibration of the statistical rules in the main text is a verification made for the paper, not a registered result, and the check of test 32 in Section~\ref{sec:S-test32} is post hoc.
+
+\bibliographystyle{elsarticle-num}
+\bibliography{references}
+\end{document}

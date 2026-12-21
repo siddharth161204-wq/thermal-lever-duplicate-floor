@@ -1,0 +1,5 @@
+In nine modules temperature carries 0.011 to 1.73 % of the variance of lifetime
+Duplicate cells on one protocol differ in lifetime by 3.0 % of their mean on average
+Lifetime per kelvin: median 1.30 % of either sign at 25-40 °C, 3.58 % at 10-25 °C
+In two-cell packs held 12.5 or 25 K apart, the warmer cell aged first
+Four parallel cells sit 0.47 to 1.64 K apart, set mostly by resistance between them

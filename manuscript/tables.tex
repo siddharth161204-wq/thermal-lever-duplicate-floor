@@ -1,0 +1,80 @@
+% written by manuscript/make_tables.py; do not edit
+\begin{table}[p]
+\centering\small
+\caption{The six datasets: what each holds and what it gives. None is redistributed; every value derived from them is attributed to its source.}
+\label{tab:data}
+\begin{tabular}{@{}p{0.18\linewidth}p{0.33\linewidth}p{0.25\linewidth}p{0.14\linewidth}@{}}
+\toprule
+Dataset & Cells and conditions & What it gives here & Licence \\
+\midrule
+Dynamic cycling \cite{Geslin2025,GeslinData} & SiO$_x$-graphite/NCA cylindrical; 47 protocols, two cells each; 35\,\textdegree C & floor (45 duplicate pairs, from \cite{SatteFloor}) & CC BY 4.0 \\
+KIT ageing \cite{Luh2024,LuhData} & LG INR18650HG2, NMC against SiO$_x$-graphite; 12 protocols at 0, 10, 25, 40\,\textdegree C, three cells each & lever between pool temperatures and within sets; floor & CC BY 4.0 \\
+Sandia cycling \cite{Preger2020} & LFP, NCA, NMC 18650; 15, 25, 35\,\textdegree C; 0.5C to 3C discharge & levers for three chemistries; no usable floor & shared by Battery Archive on request \\
+Fast charging \cite{Severson2019,Attia2020} & A123 LFP; 3.6C to 8C charge; 30\,\textdegree C chamber & lever within and between policies & CC BY 4.0 \\
+Packs held apart \cite{NaylorMarlow2024,NaylorMarlowData} & Kokam pouch, NMC/LCO blend; six packs of two in parallel; 2C; plates at set points & lever between and inside packs; floor of uniform packs & CC BY 4.0 \\
+Parallel modules \cite{Piombo2024dib,Piombo2024est,PiomboData} & four 21700 cells in parallel (NMC, NCA or mixed); 54 tests at 10, 25, 40\,\textdegree C and 0, 1, 3\,m$\Omega$ & measured spread between and inside cells; no lifetime & CC BY 4.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[p]
+\centering\small
+\caption{The 40 levers $s = -\mathrm{d}\ln L/\mathrm{d}T$ (\%~per~K; positive when the warmer cell lives shorter), by dataset and comparison, and the band each enters in the module. Each lever with its 95\% interval is in Table~S1.}
+\label{tab:levers}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}p{0.2\linewidth}p{0.36\linewidth}rll@{}}
+\toprule
+Dataset & Comparison & Levers & Range, \% per K & Band \\
+\midrule
+KIT & between pools, 25 to 40\,\textdegree C & 12 & $-$3.45 to +1.91 & warm \\
+KIT & between pools, 10 to 25\,\textdegree C & 12 & $-$11.59 to $-$1.76 & cold \\
+Sandia, NMC & between chambers, 25 to 35\,\textdegree C & 1 & $-$2.44 & warm \\
+Sandia, NCA & between chambers, 25 to 35\,\textdegree C & 1 & $-$2.04 & none \\
+Sandia, LFP, NCA, NMC & between chambers, 15 to 25\,\textdegree C & 3 & $-$5.62 to +3.37 & cold \\
+Fast charging & within policies (pooled and each dataset) & 3 & $-$3.46 to $-$1.98 & none \\
+Fast charging & between policies (pooled and each dataset) & 3 & +6.53 to +10.57 & none \\
+Packs held apart & between uniform packs & 3 & +3.88 to +6.42 & none \\
+Packs held apart & inside packs held apart & 2 & +5.28 to +5.34 & none \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{\linewidth}{\footnotesize Warm band: 13 levers of both signs; the lever at the median magnitude is +1.30 \% per K and the signed median $-$0.42 \% per K. Cold band: 15 levers; the lever at the median magnitude is $-$3.58 \% per K, the steepest $-$11.59 \% per K.}
+\end{table}
+
+\begin{table}[p]
+\centering\small
+\caption{The measured spread between four cells in parallel: $S_\mathrm{mean}$ (K), the mean over a discharge of the spread of the cells' surface rises, as the mean of the six tests at each ambient and interconnection resistance; in brackets the mean rest floor $F$ (K), and the tests of six whose $S_\mathrm{mean}$ exceeds $3F$.}
+\label{tab:grid}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Ambient & 0\,m$\Omega$ & 1\,m$\Omega$ & 3\,m$\Omega$ \\
+\midrule
+10\,\textdegree C & 0.47 (0.18; 2 of 6) & 0.92 (0.24; 4 of 6) & 1.64 (0.21; 6 of 6) \\
+25\,\textdegree C & 0.53 (0.19; 2 of 6) & 0.81 (0.23; 4 of 6) & 1.31 (0.20; 6 of 6) \\
+40\,\textdegree C & 0.48 (0.16; 3 of 6) & 0.73 (0.21; 3 of 6) & 1.14 (0.21; 5 of 6) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[p]
+\centering\small
+\caption{The registration record: each stage's question, the commit that first added its predictions, and its verdicts. Each prediction with its rule and value is in Table~S2.}
+\label{tab:reg}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}rp{0.30\linewidth}lrrrr@{}}
+\toprule
+Stage & Question & Commit & Registered & Held & Failed & Unscored \\
+\midrule
+1 & Do published ageing laws need more than a module offers to reach the floor? & \texttt{24ab8d3} & 5 & 2 & 3 & 0 \\
+2 & The lever between temperatures, and the floor, in replicate data & \texttt{f15ee11} & 8 & 5 & 3 & 0 \\
+3 & The lever in a second laboratory's data & \texttt{bf4b993} & 10 & 4 & 4 & 2 \\
+4 & The measured levers in the module, and the experiment that would settle it & \texttt{c1e58a1} & 7 & 4 & 3 & 0 \\
+5 & The lever within replicate sets & \texttt{da613a1} & 8 & 6 & 2 & 0 \\
+6 & The lever within and between fast-charging policies & \texttt{c87690b} & 8 & 5 & 3 & 0 \\
+7 & The lever inside packs held apart & \texttt{bb51f42} & 7 & 5 & 2 & 0 \\
+8 & The spread measured in parallel modules, and what it does to lifetime & \texttt{abfe6f7} & 11 & 11 & 0 & 0 \\
+\midrule
+& All & & 64 & 42 & 20 & 2 \\
+\bottomrule
+\end{tabular}
+\end{table}
+

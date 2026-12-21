@@ -1,0 +1,105 @@
+{
+ "what": "Brief 39, Part M7 (2): how often the registered paired tests reject at their nominal 5 % when the thermal term is",
+ "label": "verification, not a registered result",
+ "seed": 20261221,
+ "stage4": [
+  {
+   "floor": "Geslin",
+   "pairs": 3,
+   "experiments": 200000,
+   "rejection_rate": 0.049535,
+   "mc_sd": 0.0004851869937199471,
+   "s": 0.029929637908935547
+  },
+  {
+   "floor": "Geslin",
+   "pairs": 6,
+   "experiments": 200000,
+   "rejection_rate": 0.03899,
+   "mc_sd": 0.00043283819089816924,
+   "s": 0.04023146629333496
+  },
+  {
+   "floor": "Geslin",
+   "pairs": 25,
+   "experiments": 200000,
+   "rejection_rate": 0.043615,
+   "mc_sd": 0.00045668770387979576,
+   "s": 0.16569256782531738
+  },
+  {
+   "floor": "Geslin",
+   "pairs": 128,
+   "experiments": 200000,
+   "rejection_rate": 0.048325,
+   "mc_sd": 0.00047952942753808135,
+   "s": 0.7711904048919678
+  },
+  {
+   "floor": "KIT",
+   "pairs": 3,
+   "experiments": 200000,
+   "rejection_rate": 0.05576,
+   "mc_sd": 0.0005130829484596034,
+   "s": 0.02360248565673828
+  },
+  {
+   "floor": "KIT",
+   "pairs": 6,
+   "experiments": 200000,
+   "rejection_rate": 0.04086,
+   "mc_sd": 0.0004426649997458575,
+   "s": 0.03889727592468262
+  },
+  {
+   "floor": "KIT",
+   "pairs": 25,
+   "experiments": 200000,
+   "rejection_rate": 0.04575,
+   "mc_sd": 0.0004672094685470319,
+   "s": 0.15332746505737305
+  },
+  {
+   "floor": "KIT",
+   "pairs": 128,
+   "experiments": 200000,
+   "rejection_rate": 0.04826,
+   "mc_sd": 0.0004792231860000098,
+   "s": 0.7727420330047607
+  }
+ ],
+ "stage7_8": [
+  {
+   "floor": "Geslin",
+   "pairs": 115,
+   "experiments": 100000,
+   "rejection_rate": 0.04872,
+   "mc_sd": 0.0006807816213735503,
+   "s": 5.621374130249023
+  },
+  {
+   "floor": "Geslin",
+   "pairs": 256,
+   "experiments": 50000,
+   "rejection_rate": 0.04934,
+   "mc_sd": 0.0009685614528774103,
+   "s": 6.891656160354614
+  },
+  {
+   "floor": "Geslin",
+   "pairs": 906,
+   "experiments": 20000,
+   "rejection_rate": 0.05025,
+   "mc_sd": 0.001544748159086134,
+   "s": 9.428457975387573
+  },
+  {
+   "floor": "Geslin",
+   "pairs": 2002,
+   "experiments": 10000,
+   "rejection_rate": 0.0473,
+   "mc_sd": 0.0021227979178433352,
+   "s": 10.597614765167236
+  }
+ ]
+}

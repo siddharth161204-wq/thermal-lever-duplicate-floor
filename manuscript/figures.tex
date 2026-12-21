@@ -1,0 +1,56 @@
+% Figures of the manuscript; every number in a caption is a \val key resolved by trace_numbers.py.
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{figures/F1_question.pdf}
+\caption{The question. The floor is how far apart duplicate cells end up when nothing is done to them; the lever is the lifetime a kelvin costs; the availability is the temperature difference a parallel module offers between its cells. Their product, against the floor, is the thermal share of the variance of lifetime within a module, the rise it causes in the gap between a module's first and last cell to reach end of life, and the number of pairs an experiment needs to see it. Under each box, the datasets that give each quantity here.}
+\label{fig:question}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=0.75\linewidth]{figures/F2_floor.pdf}
+\caption{The floor. Bars: the relative difference in lifetime between the two cells of each of the \val{floorK_pairs} registered KIT replicate pairs, with their mean and 95th percentile (dashed). Top: the mean and 95th percentile of the \val{floorG_pairs} duplicate pairs of the dynamic-cycling dataset, with bootstrap 95\,\% intervals \cite{SatteFloor}. Diamonds: the relative difference between the two cells of each uniform pack held at one plate temperature, placed at an arbitrary height. Each dataset's lifetime is defined as in Section~\ref{sec:lever}.}
+\label{fig:floor}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{figures/F3_levers.pdf}
+\caption{The \val{n_levers} levers, each with its 95\,\% interval, by dataset and comparison, coloured by the band each enters in the module (warm, cold, or neither). Positive: the warmer cell lives shorter. Lines: the lever at the median magnitude of each band, \val{warm_median} \% per K in the warm band, whose levers take both signs, and \val{cold_median} \% per K in the cold band.}
+\label{fig:levers}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{figures/F4_within.pdf}
+\caption{The lever within sets and within packs. (a) KIT replicate sets: the observed log ratio of the warmer to the cooler cell's lifetime against the one the lever between sets predicts from their temperature difference, by band, with the identity and the fitted recovery coefficient $\beta$ = \val{beta_kit}. (b) Packs of two cells in parallel: the cycles each cell took to reach the common capacity loss against its plates' set point; grey, the uniform packs; lines join the two cells of one pack held apart.}
+\label{fig:within}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{figures/F5_spread.pdf}
+\caption{The measured spread. (a) to (c) The surface rise above the ambient of the four cells of one NMC module with no added interconnection resistance, through one cycle, at 10, 25 and 40\,\textdegree C. (d) All \val{n_tests} tests: the mean spread over the discharge, $S_\mathrm{mean}$, against three times the rest floor $F$, by interconnection resistance; dashed, $S_\mathrm{mean} = 3F$.}
+\label{fig:spread}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=0.75\linewidth]{figures/F6_inside.pdf}
+\caption{Inside one cell against between cells, in the \val{f6_tests} tests where every cell has its resolved estimate. (a) The difference between the hottest and coolest point inside one cell, mean of the four cells, against the spread between cells. (b) The spread of the cells' mean temperatures against the spread of their surface rises; dashed, the identity.}
+\label{fig:inside}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{figures/F7_product.pdf}
+\caption{The product in the nine registered modules (the NMC tests labelled unaged), at each ambient and interconnection resistance. (a) The thermal share of the variance of lifetime within a module; dashed, 5\,\%. (b) The rise of the median first-to-last gap. (c) The pairs of modules a paired comparison needs for 80\,\% power at the 5\,\% level. Dots, the band's median lever; dashes, each lever of the band (cold band at 10\,\textdegree C, warm band at 25 and 40\,\textdegree C).}
+\label{fig:product}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=0.75\linewidth]{figures/F8_experiment.pdf}
+\caption{The experiment that would measure the lever: the duplicate pairs needed for 80\,\% power at the 5\,\% level against the temperature difference held within each pair, in a 10\,\textdegree C chamber under the cold band's median lever and a 35\,\textdegree C chamber under the warm band's, against the dynamic-cycling and the KIT floors.}
+\label{fig:experiment}
+\end{figure}

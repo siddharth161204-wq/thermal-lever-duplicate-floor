@@ -1,0 +1,84 @@
+% written by manuscript/make_supplement.py; do not edit
+\begingroup\small\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}rrp{0.66\linewidth}l@{}}
+\caption{Every registered prediction, as its stage's predictions file states it (for Stages 7 and 8 with the pass rule its scorecard records), and its verdict as the stage's scorecard gives it. The files are in the repository; each stage's scorecard holds the values each verdict rests on.}\label{tab:S-pred}\\
+\toprule
+Stage & No. & Prediction & Verdict \\
+\midrule
+\endfirsthead
+\toprule Stage & No. & Prediction & Verdict \\ \midrule
+\endhead
+1 & P1 & Delta T\_floor for f = 8.7 \% at 35 C lies between 1 and 3 K for every law used. & failed \\
+1 & P2 & At C/2 average rate with h = 10 W/(m2 K), the eight-cell lumped spread Delta T\_module is below 1 K. & held \\
+1 & P3 & At C/2 the within-cell spread Delta T\_cell of the resolved cell is below 0.5 K. & held \\
+1 & P4 & The lowest rate at which Delta T\_module exceeds Delta T\_floor(8.7 \%) with h = 10 W/(m2 K) is 1C or higher, and with h = 5 W/(m2 K) it is one step lower. & failed \\
+1 & P5 & The two laws' Delta T\_floor(8.7 \%) differ by less than a factor of 2. & failed \\
+\midrule
+2 & P1 & For the protocols with the lowest charge rate in the design, the 25 to 40 C lever s is positive in every SOC window, and their mean lies between 1 and 6 \% per K (central 3 \% per K). & failed \\
+2 & P2 & Within each SOC window, s at the highest charge rate is lower than s at the lowest charge rate (all three windows). & held \\
+2 & P3 & Across the twelve protocols, the 25 to 40 C point estimates of s take both signs: the lever's sign near 35 C is a property of the protocol, not of the cell. (Uncertain; may fail.) & held \\
+2 & P4 & The replicate floor of this dataset is within a factor of two of the Geslin floor: mean pair difference at 90 \% between 1.5 and 6.0 \%, 95th percentile between 4.4 and 17.4 \% (central 3.0 and 8.7 \%). & failed \\
+2 & P5 & Within triplets, the warmer cell reaches 90 \% first in 45 to 65 \% of pairs (central 55 \%): with the cells in oil pools, the thermal share among replicates is weak. & failed \\
+2 & P6 & No protocol's s exceeds 7.7 \% per K, so at every protocol Stage 1's largest module offer of 0.391 K implies a divergence below the 3.0 \% mean floor. & held \\
+2 & P7 & The mean s of P1's protocols lies between Law 1's registered secant (-0.99 \% per K) and Law 2's value (5.2 \% per K). & held \\
+2 & P8 & From 10 to 25 C, s is negative (the colder cells reach 90 \% sooner) for at least half of the protocols whose charge rate is 1C or higher. & held \\
+\midrule
+3 & P1 & NMC, 25 to 35 C, 0 to 100 \%, 0.5C charge, 1C discharge: s lies between minus 3.5 and plus 0.5 (central minus 1.5), inside the band the KIT protocols at 0.33/1.00 C and 1.00/1.00 C span for the same window (minus 0.62 to minus 2.69). & held \\
+3 & P2 & NMC, 15 to 25 C: s is negative, and larger in magnitude than the 25 to 35 C value. & held \\
+3 & P3 & NCA, 25 to 35 C: s lies between 0 and 5 (central 2). & failed \\
+3 & P4 & LFP's 25 to 35 C s is larger than both NCA's and NMC's, and has the sign of Law 2 at the same conditions, within a factor of three of it. & not scored \\
+3 & P5 & The replicate floor: for each chemistry with at least five pairs, the mean relative difference at the registered threshold lies between 1.5 and 10 \% (central 4 \%). & failed \\
+3 & P6 & At discharge rates of 1C or below, the self-heating difference within a pair is below 1 K in at least 80 \% of pairs (central 0.3 K). & held \\
+3 & P7 & The warmer cell, by self-heating, has the shorter life in between 35 and 65 \% of pairs (central 50 \%): at these offsets the thermal share among replicates is not detectable in the sign. & failed \\
+3 & P8 & That share is larger in the 2C and 3C pairs than in the pairs at 1C or below (scored only if each group holds at least five pairs). & not scored \\
+3 & P9 & Under the measured NCA lever, Stage 1's offer of 0.391 K implies a lifetime divergence below 1.5 \%, half the Geslin mean floor. & held \\
+3 & P10 & The 15 to 25 C lever is negative in all three chemistries. & failed \\
+\midrule
+4 & P1 & At 35 C ambient, no case up to 1C offers a thermal share above the 3.0 \% mean floor under the median warm lever, at any cooling. & held \\
+4 & P2 & At 35 C ambient and 2C, the module offers a thermal share above the mean floor at h = 5 under the median warm lever, and a detectable one (above 8.7 \%) under none of the warm levers. & failed \\
+4 & P3 & At 10 C ambient the module's spread at 1C exceeds its 35 C spread at 1C by at least 30 \%, because the resistance rises in the cold. & held \\
+4 & P4 & At 10 C ambient and 1C, the module offers a thermal share above the mean floor under the median cold lever at every cooling, and a detectable one (above 8.7 \%) at h = 5. & held \\
+4 & P5 & Under the KIT floors (7.3 and 20.5 \%), no case at 35 C ambient offers a thermal share, and at 10 C ambient only 2C does. & failed \\
+4 & P6 & The within-cell spread of the resolved cell at 1C and 10 C stays below one third of the module's cell-to-cell spread. & held \\
+4 & P7 & The experiment: at dT = 5 K in the cold chamber under the central cold lever, fewer than 10 duplicate pairs detect the thermal share against the Geslin floor; in the warm chamber at dT = 2 K under the central warm lever, more than 30 pairs are needed. & failed \\
+\midrule
+5 & P1 & The 95 \% interval of beta for KIT includes zero. & held \\
+5 & P2 & The 95 \% interval of beta for KIT also includes one. & held \\
+5 & P3 & The within-set warm-band lever in KIT (B2) has the sign of the band's median between-set lever (positive). & failed \\
+5 & P4 & The within-set cold-band lever in KIT is negative. & held \\
+5 & P5 & The sign agreement in KIT (B3) is not distinguishable from one half (binomial p above 0.05). & held \\
+5 & P6 & The smallest detectable \textbar{}s\textbar{} in KIT at 80 \% power (C1) exceeds the band's median between-set \textbar{}s\textbar{} in both bands. & held \\
+5 & P7 & The Sandia pairs, tied within the check spacing in 59 of 60, give a beta interval wider than KIT's by at least a factor of two. & failed \\
+5 & P8 & The pooled beta interval excludes values above 3 (a within-set lever three times the between-set one). & held \\
+\midrule
+6 & P1 & The pooled smallest detectable \textbar{}s\textbar{} under the KIT floor (A0.8) is below 3.4 \% per K, Sandia's lever for this cell from 15 to 25 C. & held \\
+6 & P2 & s\_w is positive and its 95 \% interval excludes zero. & failed \\
+6 & P3 & With the resistance held (B2), the temperature's slope keeps its sign and at least half its size. & held \\
+6 & P4 & s\_b is positive and its interval excludes zero. & held \\
+6 & P5 & The interval of s\_b minus s\_w excludes zero, with s\_b the larger. & held \\
+6 & P6 & The reliability of the registered temperature (A0.5, odd against even cycles) exceeds 0.8. & held \\
+6 & P7 & s\_w lies inside Sandia's interval for this cell from 25 to 35 C at 2C (8.3 to 13.7 \% per K). & failed \\
+6 & P8 & The within-set standard deviation of ln L after B1 lies between the Geslin floor (0.0445) and the KIT floor (0.1041). & failed \\
+\midrule
+7 & P1 & The levers between the uniform packs against the bands of Stages 2 and 3. Rule: s2 \textgreater{} 0, s2 \textgreater{} s1, s2 \textgreater{} +1.9097 \% per K, and -3.4548 \textless{}= s1 \textless{}= +1.9097 \% per K & failed \\
+7 & P2 & Which cell reaches the common level first. Rule: d\_p = ln(L\_w / L\_c) \textless{} 0 in each held-apart pack & held \\
+7 & P3 & The recovery coefficient. Rule: 0.75 \textless{}= beta \textless{}= 1.33 & held \\
+7 & P4 & Throughput. Rule: in each held-apart pack: warm share of total throughput \textgreater{} 0.5, warm cell reaches c first, warm L\_Ah shorter & held \\
+7 & P5 & The uniform pairs against the floor. Rule: pair difference \textless{}= 8.7176 \% in each uniform pack & failed \\
+7 & P6 & What one temperature per cell hides (Part B). Rule: 0.4239 \textless{}= dT \textless{}= 0.6594 K (0.9 and 1.4 times 0.471) & held \\
+7 & P7 & Half a kelvin across a four-cell module (Part C). Rule: (a) share \textless{} 5 \% and median gap rise \textless{} 1 pp at both band medians; (b) \textgreater{} 1,000 pairs at both; (c) every band lever's rate change \textless{} 0.1 \% & held \\
+\midrule
+8 & P1 & The spread over the discharge in the unaged NMC tests with no added resistance. Rule: (a) S\_mean below 2.043, 1.063 and 0.584 K at 10, 25 and 40 C in M1\_NMC\_Unaged\_R0\_T10, \_T25, \_T40; (b) at 10 C below 0.947 K; (c) at 25 C S\_max above 0.471 C & held \\
+8 & P2 & The spread's order with the ambient, and the factor between 10 and 40 \textdegree{}C. Rule: (a) mean S\_mean largest at 10 C and smallest at 40 C over 18 tests each; (b) 1 \textless{} mean(10 C) / mean(40 C) \textless{} 2.65 & held \\
+8 & P3 & The spread's order with the interconnection resistance. Rule: (a) mean S\_mean smallest at 0 and largest at 3 mOhm over 18 tests each; (b) mean(3) \textgreater{}= 1.5 mean(0) & held \\
+8 & P4 & The rest floor against the spread. Rule: S\_mean \textgreater{} 3 F in at least 27 of the 54 tests & held \\
+8 & P5 & Whose heat: the cell with the largest heat, and the rise per kilojoule. Rule: (a) the cell with the largest heat has the largest mean rise over the cycle in at least the chance count of tests; (b) rise per kJ of own heat (position and test as factors) positive and below 0.89 K per kJ & held \\
+8 & P6 & Whether the two inner cells run warmer than the two outer ones. Rule: d = mean rise of cells 2 and 3 less cells 1 and 4: (a) mean d over 0 mOhm tests \textgreater{} 0; (b) mean d at 3 mOhm \textless{} mean d at 0 mOhm & held \\
+8 & P7 & How often the aged cell is the warmest. Rule: the aged cell in position 4 is the warmest in fewer than 9 of the 19 tests with one aged cell & held \\
+8 & P8 & Whether the cell with the largest share of the throughput is the warmest. Rule: the cell with the largest share of throughput is the warmest in at least the chance count of tests & held \\
+8 & P9 & The loss coefficient that the rest's cooling time implies. Rule: median loss coefficient over the LG M50T cells of the 18 NMC tests between 5 and 25 W/(m2 K) & held \\
+8 & P10 & The two ratios of Part B. Rule: (a) median ratio 1 below 1; (b) median ratio 2 between 0.95 and 1.10, over the NMC tests with heats & held \\
+8 & P11 & The verdicts of Part C at each ambient. Rule: in each of the nine NMC unaged modules at its band's median lever: (a) thermal share below 5 \%; (b) median gap raised by less than 1 point; (c) more than 1,000 pairs & held \\
+\bottomrule
+\end{longtable}
+\endgroup
