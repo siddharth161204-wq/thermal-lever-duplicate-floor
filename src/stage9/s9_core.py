@@ -93,8 +93,12 @@ def error_sd(F, scatter, n_eff_s, rest_readings=None):
     u^2 = (F / d2)^2 + mean(s_i^2) (T_IND / 600 s + T_IND / T_eff); without the rest correction, the sample variance of
     the four readings at rest is added. F: the test's rest floor; scatter: the four scatters at rest; n_eff_s: the
     window's effective length in seconds, (integral of the weight)^2 / (integral of its square)."""
-    s2 = float(np.mean(np.asarray(scatter, float) ** 2))
-    u2 = (F / D2_4) ** 2 + s2 * (T_IND / REST_S + T_IND / n_eff_s)
+    if np.ndim(n_eff_s):                                   # a weight of each cell's own: a length for each cell
+        s = np.asarray(scatter, float)
+        u2 = (F / D2_4) ** 2 + float(np.mean(s * s * (T_IND / REST_S + T_IND / np.asarray(n_eff_s, float))))
+    else:
+        s2 = float(np.mean(np.asarray(scatter, float) ** 2))
+        u2 = (F / D2_4) ** 2 + s2 * (T_IND / REST_S + T_IND / n_eff_s)
     if rest_readings is not None:
         u2 += float(np.var(np.asarray(rest_readings, float), ddof=1))
     return math.sqrt(u2)
