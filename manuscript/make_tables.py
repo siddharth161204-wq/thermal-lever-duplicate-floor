@@ -164,7 +164,7 @@ def t4():
         R = lab.split("_R")[1].split("_")[0]
         p = S[lab]
         L.append(r"%s\,\textdegree C & %s\,m$\Omega$ & %s & %s & %s & %s \\" % (
-            T, R, f(tn.offsets_sd(lab), 2), tn.fmt(p["share_pct"], "f", 3 if p["share_pct"] < 0.1 else 2),
+            T, R, f(tn.offsets_sd(lab), 3), tn.fmt(p["share_pct"], "f", 3 if p["share_pct"] < 0.1 else 2),
             f(p["median_rise_points"], 3), tn.fmt(p["pairs"], "int")))
     L += [r"\bottomrule", r"\end{tabular}", r"\end{table}"]
     return L
@@ -196,6 +196,9 @@ def t5():
         tot = [a + b for a, b in zip(tot, c)]
         L.append(r"%d & %s & \texttt{%s} & %d & %d & %d & %d \\" % (s, q, first_commit(path), *c))
     L += [r"\midrule", r"& All & & %d & %d & %d & %d \\" % tuple(tot), r"\bottomrule", r"\end{tabular}",
+          r"\par\smallskip\parbox{\linewidth}{\footnotesize Of the %s failures, %s, all of stage 1, were expected by "
+          r"its own predictions, whose central values already lay outside their rules; the other %s were not. "
+          r"No count is changed by this note.}" % (P("n_failed"), P("fail_expected"), P("fail_unexpected")),
           r"\end{table}"]
     return L
 

@@ -134,6 +134,16 @@
   "raw": 1.141267982275368,
   "source": "... M1_NMC_Unaged_R3_T10 largest_cold_lever/median_rise_points"
  },
+ "cal3_geslin": {
+  "printed": "4.95",
+  "raw": 4.9535,
+  "source": "manuscript/calibration_check.json stage4, Geslin, 3 pairs"
+ },
+ "cal3_kit": {
+  "printed": "5.58",
+  "raw": 5.576,
+  "source": "manuscript/calibration_check.json stage4, KIT, 3 pairs"
+ },
  "cal4_max": {
   "printed": "5.6",
   "raw": 0.05576,
@@ -199,6 +209,11 @@
   "raw": 28,
   "source": "results/stage8_results.json A/effect/S_mean/test32_aged/all/R3_0/df"
  },
+ "e_mail": {
+  "printed": "siddharth161204@gmail.com",
+  "raw": "siddharth161204@gmail.com",
+  "source": "the author's research page, https://siddharth161204-wq.github.io, first link under the name (read 22 December 2026)"
+ },
  "eff_R3": {
   "printed": "0.868",
   "raw": 0.8682234074735491,
@@ -248,6 +263,16 @@
   "printed": "0.238",
   "raw": 0.23774809309571274,
   "source": "results/stage8_results.json A/effect/S_mean/.../Mixed_NMC"
+ },
+ "eff_mixed_hi": {
+  "printed": "0.414",
+  "raw": 0.4140591497900087,
+  "source": "the same, hi"
+ },
+ "eff_mixed_lo": {
+  "printed": "0.061",
+  "raw": 0.06143703640141679,
+  "source": "results/stage8_results.json A/effect/S_mean/.../Mixed_NMC lo"
  },
  "exp_cold_2K": {
   "printed": "6",
@@ -304,6 +329,11 @@
   "raw": 15,
   "source": "results/stage8_results.json, tests with t/<label>/partB/ratio1 and every cell's inside_dT_K and mean_less_tc_K"
  },
+ "fail_expected": {
+  "printed": "3",
+  "raw": 3,
+  "source": "the first stage's failed predictions, expected by its own central values (results/prediction_scorecard.json)"
+ },
  "fail_floor": {
   "printed": "4",
   "raw": 4,
@@ -314,15 +344,40 @@
   "raw": 8,
   "source": "scorecards; FAIL_GROUPS"
  },
+ "fail_lever_exp": {
+  "printed": "2",
+  "raw": 2,
+  "source": "lever group's expected failures"
+ },
+ "fail_lever_unexp": {
+  "printed": "6",
+  "raw": 6,
+  "source": "lever group less its expected failures"
+ },
  "fail_module": {
   "printed": "4",
   "raw": 4,
   "source": "scorecards; FAIL_GROUPS"
  },
+ "fail_module_exp": {
+  "printed": "1",
+  "raw": 1,
+  "source": "module group's expected failures"
+ },
+ "fail_module_unexp": {
+  "printed": "3",
+  "raw": 3,
+  "source": "module group less its expected failures"
+ },
  "fail_replicate": {
   "printed": "4",
   "raw": 4,
   "source": "scorecards; FAIL_GROUPS"
+ },
+ "fail_unexpected": {
+  "printed": "17",
+  "raw": 17,
+  "source": "failed less expected"
  },
  "floorG_mean_hi": {
   "printed": "3.9",
@@ -384,6 +439,26 @@
   "raw": 47,
   "source": "results/stage2_lever.json floor/pairs"
  },
+ "floor_mu": {
+  "printed": "$-$3.908",
+  "raw": -3.907825821759782,
+  "source": "results/stage4_experiment.json shapes/Geslin/lognormal/mu"
+ },
+ "floor_shape_median": {
+  "printed": "2.0",
+  "raw": 0.020084120083597105,
+  "source": "results/stage4_experiment.json shapes/Geslin/lognormal/median"
+ },
+ "floor_sigma": {
+  "printed": "0.892",
+  "raw": 0.8924826121449437,
+  "source": "results/stage4_experiment.json shapes/Geslin/lognormal/sigma"
+ },
+ "gap_normal": {
+  "printed": "6.2",
+  "raw": 6.230587149461297,
+  "source": "results/stage7_partC.json levers/*/gap/normal_Geslin/without/median"
+ },
  "gap_without": {
   "printed": "4.8",
   "raw": 4.808239055888484,
@@ -393,6 +468,16 @@
   "printed": "47",
   "raw": 47,
   "source": "results/dataset_protocol_heat.csv, distinct protocols"
+ },
+ "h_cells_all": {
+  "printed": "72",
+  "raw": 72,
+  "source": "results/stage8_results.json B/h_P9_cells plus B/h_P9_none"
+ },
+ "h_cells_none": {
+  "printed": "9",
+  "raw": 9,
+  "source": "results/stage8_results.json B/h_P9_none"
  },
  "h_fits_disagree": {
   "printed": "50",
@@ -413,6 +498,11 @@
   "printed": "0.64",
   "raw": 0.6382542238073938,
   "source": "results/stage8_paper_numbers.json registered/inside_dT/median"
+ },
+ "kit_censored": {
+  "printed": "1",
+  "raw": 1,
+  "source": "results/stage2_cells.csv censored90, count"
  },
  "kit_ci_halfwidth": {
   "printed": "0.9",
@@ -439,6 +529,36 @@
   "raw": 0.06559944091124832,
   "source": "results/stage5_paper_numbers.json C1/0/detectable_s_per_K"
  },
+ "kit_near_cold_a": {
+  "printed": "$-$4.02",
+  "raw": -4.017971563017586,
+  "source": "results/stage2_lever.json lever_10_25 0-100 0.33/0.33C"
+ },
+ "kit_near_cold_b": {
+  "printed": "$-$3.10",
+  "raw": -3.1041391505208904,
+  "source": "results/stage2_lever.json lever_10_25 0-100 0.33/1.00C"
+ },
+ "kit_near_warm_a": {
+  "printed": "+1.30",
+  "raw": 1.302942364773262,
+  "source": "results/stage2_lever.json lever_25_40 0-100 0.33/0.33C"
+ },
+ "kit_near_warm_b": {
+  "printed": "$-$0.62",
+  "raw": -0.6236321842952978,
+  "source": "results/stage2_lever.json lever_25_40 0-100 0.33/1.00C"
+ },
+ "kit_pairs_missing": {
+  "printed": "2",
+  "raw": 2,
+  "source": "results/stage2_cells.csv pairs within sets less results/stage2_lever.json floor/all_pairs/pairs"
+ },
+ "kit_pairs_possible": {
+  "printed": "144",
+  "raw": 144,
+  "source": "results/stage2_cells.csv, pairs within the 48 sets"
+ },
  "kit_protocols": {
   "printed": "12",
   "raw": 12,
@@ -448,6 +568,11 @@
   "printed": "106",
   "raw": 106,
   "source": "results/stage5_paper_numbers.json beta/KIT/pairs"
+ },
+ "kit_sets": {
+  "printed": "48",
+  "raw": 48,
+  "source": "results/stage2_lever.json sets_entering"
  },
  "kit_v4_in": {
   "printed": "65",
@@ -533,6 +658,11 @@
   "printed": "13",
   "raw": 13,
   "source": "results/stage8_paper_numbers.json registered_constants/warm_levers"
+ },
+ "nmc_tests": {
+  "printed": "18",
+  "raw": 18,
+  "source": "results/stage8_tests.csv chemistry NMC, count"
  },
  "offsets_sd_max": {
   "printed": "0.125",
@@ -669,6 +799,11 @@
   "raw": 0.011361130497536355,
   "source": "results/stage8_summary.json registered/partC_p11/*/share_pct, smallest"
  },
+ "p11_share_min_no32": {
+  "printed": "0.064",
+  "raw": 0.06432253433930168,
+  "source": "results/stage8_summary.json registered/partC_p11 without test 32, smallest"
+ },
  "pack_dT_large": {
   "printed": "25",
   "raw": 25.0,
@@ -678,6 +813,11 @@
   "printed": "12.5",
   "raw": 12.499999999999996,
   "source": "results/stage7_paper_numbers.json held/packs P32.5/-12.5 T_warm less T_cool"
+ },
+ "pack_share_cold_max": {
+  "printed": "3.76",
+  "raw": 0.03761941591657558,
+  "source": "the same at 10 C, largest"
  },
  "pack_share_max": {
   "printed": "4.32",
@@ -689,6 +829,16 @@
   "raw": 0.001902867418413092,
   "source": "results/stage8_results.json t/<registered>/partC/3/share_analytic (the lever inside packs), smallest"
  },
+ "pack_share_warm_max": {
+  "printed": "4.32",
+  "raw": 0.0432169922518807,
+  "source": "results/stage8_results.json t/<warm registered>/partC/3/share_analytic, largest"
+ },
+ "pack_share_warm_min": {
+  "printed": "0.19",
+  "raw": 0.001902867418413092,
+  "source": "the same, smallest"
+ },
  "pos1_carrier_R3": {
   "printed": "18",
   "raw": 18,
@@ -698,6 +848,51 @@
   "printed": "16",
   "raw": 16,
   "source": "results/stage8_paper_numbers.json registered/warmest_by_R/3/1"
+ },
+ "proto_chg_A": {
+  "printed": "6.47",
+  "raw": 6.466373129,
+  "source": "results/stage8_a0_columns_check.json steps/2/current_mean_A, smallest"
+ },
+ "proto_chg_A_max": {
+  "printed": "6.47",
+  "raw": 6.467633756,
+  "source": "results/stage8_a0_columns_check.json steps/2/current_mean_A, largest"
+ },
+ "proto_cv_end_A": {
+  "printed": "1.0",
+  "raw": 0.9997433424,
+  "source": "results/stage8_a0_columns_check.json steps/3/current_last_A, smallest"
+ },
+ "proto_dis_A": {
+  "printed": "14.54",
+  "raw": -14.53883597,
+  "source": "results/stage8_a0_columns_check.json steps/5/current_mean_A, largest, magnitude"
+ },
+ "proto_dis_A_max": {
+  "printed": "14.57",
+  "raw": -14.56529989,
+  "source": "results/stage8_a0_columns_check.json steps/5/current_mean_A, smallest, magnitude"
+ },
+ "proto_dis_min": {
+  "printed": "75",
+  "raw": 75.43562250000001,
+  "source": "results/stage8_a0_columns_check.json steps/5/duration_s, median, in minutes"
+ },
+ "proto_first_rest_min": {
+  "printed": "240",
+  "raw": 239.983335,
+  "source": "results/stage8_a0_columns_check.json steps/1/duration_s, median, in minutes"
+ },
+ "proto_rest1_min": {
+  "printed": "30",
+  "raw": 29.983345000000007,
+  "source": "results/stage8_a0_columns_check.json steps/4/duration_s, median, in minutes"
+ },
+ "proto_rest2_min": {
+  "printed": "45",
+  "raw": 44.983346666666634,
+  "source": "results/stage8_a0_columns_check.json steps/6/duration_s, median, in minutes"
  },
  "r3_tests": {
   "printed": "18",
@@ -729,10 +924,75 @@
   "raw": 1.9834549857223216,
   "source": "results/stage8_paper_numbers.json registered_extra/ratio2_pct"
  },
+ "reuse_cells": {
+  "printed": "39",
+  "raw": 39,
+  "source": "the same, distinct cells"
+ },
+ "reuse_once": {
+  "printed": "2",
+  "raw": 2,
+  "source": "the same, cells in one test only"
+ },
+ "reuse_positions": {
+  "printed": "216",
+  "raw": 216,
+  "source": "results/stage8_tests.csv cell_1..4, count; checked against inputs/piombo2024/table5_test_matrix.csv"
+ },
+ "reuse_reg_cells": {
+  "printed": "18",
+  "raw": 18,
+  "source": "the same, distinct cells of the nine registered modules"
+ },
+ "reuse_reg_positions": {
+  "printed": "36",
+  "raw": 36,
+  "source": "the same, positions of the nine registered modules"
+ },
+ "reuse_top1": {
+  "printed": "19",
+  "raw": 19,
+  "source": "the same, tests of the most used cell"
+ },
+ "reuse_top1_cell": {
+  "printed": "Y1",
+  "raw": "Y1",
+  "source": "the same, the most used cell"
+ },
+ "reuse_top2": {
+  "printed": "18",
+  "raw": 18,
+  "source": "the same, tests of the second most used cell"
+ },
+ "reuse_top2_cell": {
+  "printed": "GS3",
+  "raw": "GS3",
+  "source": "the same, the second most used cell"
+ },
  "s1_spread_c2": {
   "printed": "0.39",
   "raw": 0.3912788825035136,
   "source": "results/stage4_paper_numbers.json spread/35 C C/2/h10_K"
+ },
+ "s2p6_abs_div": {
+  "printed": "4.5",
+  "raw": 4.535141731166465,
+  "source": "the same times P2/computed_K, in per cent"
+ },
+ "s2p6_abs_max": {
+  "printed": "11.59",
+  "raw": 11.590560937378827,
+  "source": "results/stage2_lever.json, largest |s| over both windows"
+ },
+ "s2p6_offer": {
+  "printed": "0.391",
+  "raw": 0.3912788825035136,
+  "source": "results/prediction_scorecard.json P2/computed_K (Stage 1's largest module offer)"
+ },
+ "s2p6_signed_max": {
+  "printed": "1.91",
+  "raw": 1.9097399938944624,
+  "source": "results/stage2_scorecard.json P6/max"
  },
  "s4_spread_1C_10": {
   "printed": "4.12",
@@ -743,6 +1003,16 @@
   "printed": "+9.70",
   "raw": 9.704200409547258,
   "source": "results/stage6_paper_numbers.json registered/pooled/s_b_pct_per_K/value"
+ },
+ "s6_sb_hi": {
+  "printed": "+17.63",
+  "raw": 17.62698552232065,
+  "source": "the same, ci95/1"
+ },
+ "s6_sb_lo": {
+  "printed": "+0.88",
+  "raw": 0.8797409526830757,
+  "source": "results/stage6_paper_numbers.json registered/pooled/s_b_pct_per_K/ci95/0"
  },
  "s6_sw": {
   "printed": "$-$2.55",
@@ -763,6 +1033,16 @@
   "printed": "0.6",
   "raw": 0.006415184533081674,
   "source": "results/stage6_paper_numbers.json registered/pooled/C3_share/value"
+ },
+ "s7B_dT": {
+  "printed": "0.524",
+  "raw": 0.5240066615301657,
+  "source": "results/stage7_partB.json registered/dT_cell_K"
+ },
+ "s7B_over": {
+  "printed": "1.11",
+  "raw": 1.1125406826542796,
+  "source": "results/stage7_partB.json registered/over_0.471"
  },
  "s7_LAh_max": {
   "printed": "0.55",
@@ -849,6 +1129,16 @@
   "raw": 1.9949323305635964,
   "source": "results/stage8_tests.csv M1_NMC_Unaged_R0_T25 S_max_K"
  },
+ "s8p6_d0": {
+  "printed": "0.032",
+  "raw": 0.03181571950947283,
+  "source": "results/stage8_results.json P/6/a/value"
+ },
+ "s8p6_d3": {
+  "printed": "$-$0.014",
+  "raw": -0.013705789122655018,
+  "source": "results/stage8_results.json P/6/b/value"
+ },
  "s_b": {
   "printed": "+5.15",
   "raw": 5.151909533995937,
@@ -909,6 +1199,21 @@
   "raw": 0.10412996462328801,
   "source": "results/stage4_experiment.json shapes/KIT/lognormal/sd_e"
  },
+ "sd_e_normal_geslin": {
+  "printed": "0.037",
+  "raw": 0.03748659552310122,
+  "source": "results/stage4_experiment.json shapes/Geslin/normal/sd_e"
+ },
+ "secS_defs": {
+  "printed": "1",
+  "raw": "1",
+  "source": "supplement section number of the definitions"
+ },
+ "secS_recomp": {
+  "printed": "5",
+  "raw": "5",
+  "source": "supplement section number of the independent recomputations"
+ },
  "secS_test32": {
   "printed": "6",
   "raw": "6",
@@ -954,10 +1259,40 @@
   "raw": "3",
   "source": "supplement.tex, table of the product in the nine registered modules"
  },
+ "tests_labelled_aged": {
+  "printed": "27",
+  "raw": 27,
+  "source": "results/stage8_tests.csv ageing_label Aged, count"
+ },
+ "tests_one_aged": {
+  "printed": "19",
+  "raw": 19,
+  "source": "results/stage8_tests.csv, tests holding exactly one of the aged cells Y1 and GS3"
+ },
+ "tests_two_aged": {
+  "printed": "9",
+  "raw": 9,
+  "source": "the same, tests holding both"
+ },
  "title": {
   "printed": "How much of the lifetime divergence between parallel lithium-ion cells can temperature explain? A registered analysis of six public datasets",
   "raw": "How much of the lifetime divergence between parallel lithium-ion cells can temperature explain? A registered analysis of six public datasets",
   "source": "manuscript/titles.md, first title"
+ },
+ "warm_excl": {
+  "printed": "9",
+  "raw": 9,
+  "source": "results/stage7_partC_levers.csv, warm band, 95 % interval excluding zero, count"
+ },
+ "warm_excl_neg": {
+  "printed": "5",
+  "raw": 5,
+  "source": "the same, below zero"
+ },
+ "warm_excl_pos": {
+  "printed": "4",
+  "raw": 4,
+  "source": "the same, above zero"
  },
  "warm_median": {
   "printed": "+1.30",

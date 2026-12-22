@@ -128,17 +128,20 @@ def f3():
               ("Sandia,\n15 to 25 °C", [29, 31, 33]),
               ("Fast charge\n(A123 LFP)", list(range(34, 40)))]
     fig, ax = plt.subplots(figsize=(190 * MM, 80 * MM))
-    x, ticks, labs, seps = 0, [], [], []
+    x, ticks, labs, seps, spans = 0, [], [], [], []
     for name, js in groups:
         start = x
         for j in js:
             r = L[j]
             s, lo, hi = float(r["s_pct_per_K"]), float(r["ci95_lo"]), float(r["ci95_hi"])
             col, mk = (ORANGE, "o") if j in WARM else (BLUE, "s") if j in COLD else (GREY, "^")
+            inside = j in (3, 4)                       # s_w and s_pf: inside packs, not independent of each other
             ax.plot([x, x], [lo, hi], color=col, lw=1.0)
-            ax.plot([x], [s], marker=mk, color=col, ms=4, ls="none")
+            ax.plot([x], [s], marker="v" if inside else mk, color=col, ms=4, ls="none",
+                    mfc="white" if inside else col)
             x += 1
         ticks.append((start + x - 1) / 2)
+        spans.append((start - 0.5, x - 0.5))
         labs.append(name)
         seps.append(x - 0.5)
         x += 1
@@ -146,19 +149,22 @@ def f3():
         ax.axvline(s + 0.5, color="#dddddd", lw=0.6)
     ax.axhline(0, color=INK2, lw=0.6)
     med = J("results/stage8_paper_numbers.json")["registered_constants"]
-    ax.axhline(med["warm_median_pct_per_K"], color=ORANGE, lw=0.8, ls="--")
-    ax.axhline(med["cold_median_pct_per_K"], color=BLUE, lw=0.8, ls="--")
+    for k in (1, 2):                                  # the warm band's groups
+        ax.hlines(med["warm_median_pct_per_K"], *spans[k], color=ORANGE, lw=0.8, ls="--")
+    for k in (3, 4):                                  # the cold band's groups
+        ax.hlines(med["cold_median_pct_per_K"], *spans[k], color=BLUE, lw=0.8, ls="--")
     kit_cold_start = sum(len(js) + 1 for _, js in groups[:3])
-    ax.text(kit_cold_start - 0.4, med["warm_median_pct_per_K"] + 0.4, "warm band: lever at median |s|", ha="left", fontsize=7)
-    ax.text(-0.6, med["cold_median_pct_per_K"] - 0.4, "cold band: lever at median |s|", ha="left", va="top", fontsize=7)
+    ax.text(spans[1][0] + 0.1, med["warm_median_pct_per_K"] + 2.6, "warm band: lever at median |s|", ha="left", fontsize=7)
+    ax.text(spans[3][0] + 0.1, med["cold_median_pct_per_K"] - 3.4, "cold band: lever at median |s|", ha="left", va="top", fontsize=7)
     ax.set_xticks(ticks)
     ax.set_xticklabels(labs)
     ax.set_xlim(-1, x - 0.5)
     ax.set_ylabel("Lever s (% per K), with 95 % interval\npositive: the warmer cell lives shorter")
     h = [plt.Line2D([], [], color=ORANGE, marker="o", ls="none", label="warm band"),
          plt.Line2D([], [], color=BLUE, marker="s", ls="none", label="cold band"),
-         plt.Line2D([], [], color=GREY, marker="^", ls="none", label="in neither band")]
-    ax.legend(handles=h, frameon=False, loc="upper right", ncol=3, bbox_to_anchor=(1, 1.08))
+         plt.Line2D([], [], color=GREY, marker="^", ls="none", label="in neither band, between packs"),
+         plt.Line2D([], [], color=GREY, marker="v", mfc="white", ls="none", label="in neither band, inside packs")]
+    ax.legend(handles=h, frameon=False, loc="upper right", ncol=4, bbox_to_anchor=(1, 1.08), fontsize=7)
     save(fig, "F3_levers")
 
 
@@ -196,18 +202,16 @@ def f4():
         uniform = rs[0]["role"] == "uniform"
         col = GREY if uniform else AQUA
         b.plot(T, L, marker=marks[name], color=col, ms=4, lw=0.0 if uniform else 1.0, ls="-")
-        if not uniform:
-            lab = {"P32.5/+25.0": "25 K apart, warmer cell at B2", "P32.5/-25.0": "25 K apart, warmer cell at B1",
-                   "P32.5/-12.5": "12.5 K apart"}[name]
-            b.text(T[-1] + 1.0, L[-1], lab, fontsize=7, va="center")
     b.set_yscale("log")
     b.set_xlabel("Set point of the cell's plates (°C)")
     b.set_ylabel("Cycles to 4 % capacity loss")
     b.set_title("Packs of two cells in parallel", loc="left")
     b.plot([], [], marker="o", color=GREY, ls="none", label="uniform packs")
-    b.plot([], [], marker="s", color=AQUA, ls="-", label="packs held apart")
-    b.legend(frameon=False, loc="upper right")
-    b.set_xlim(17, 68)
+    b.plot([], [], marker="s", color=AQUA, ls="-", label="held 25 K apart, warmer at B2")
+    b.plot([], [], marker="D", color=AQUA, ls="-", label="held 25 K apart, warmer at B1")
+    b.plot([], [], marker="^", color=AQUA, ls="-", label="held 12.5 K apart")
+    b.legend(frameon=False, loc="upper right", fontsize=7)
+    b.set_xlim(17, 60)
     panel(b, "b")
     fig.tight_layout(w_pad=2)
     save(fig, "F4_within")
@@ -232,7 +236,7 @@ def f5():
                     label="position %d" % (i + 1))
         ax.set_xlabel("Time from the start of charge (h)")
         if k == 0:
-            ax.set_ylabel("Rise above the ambient (K)")
+            ax.set_ylabel("Rise above the ambient,\nless its value at rest (K)")
         ax.set_title("%s °C ambient" % lab.rsplit("T", 1)[1], loc="left")
         if k == 0:
             ax.legend(frameon=False, loc="upper left", fontsize=7)
@@ -359,7 +363,8 @@ def f8():
     ax.set_xscale("log")
     ax.set_xlabel("Temperature difference held within each pair (K)")
     ax.set_ylabel("Duplicate pairs for 5 % and 80 % power")
-    ax.legend(frameon=False, loc="upper right")
+    ax.set_ylim(top=4e4)                              # room above the curves for the legend
+    ax.legend(frameon=False, loc="upper right", fontsize=7)
     save(fig, "F8_experiment")
 
 

@@ -12,18 +12,8 @@ main.tex,80,reaches 80 % power against the floor,results/stage8_paper_numbers.js
 main.tex,80,detect at 80 % power,results/stage8_paper_numbers.json,"""power_pct"": 80"
 main.tex,5,rejected at its nominal 5 %,manuscript/calibration_check.json,reject at their nominal 5 %
 main.tex,5,exact binomial counts at 5 %,results/stage8_paper_numbers.json,"""alpha_pct"": 5"
-main.tex,5,cannot reach the 5 % level,results/stage8_paper_numbers.json,"""alpha_pct"": 5"
 main.tex,5,past 5 % in those nine only,results/stage8_paper_numbers.json,"""p11_share_pct"": 5"
-main.tex,20;40,a 20 % difference in internal resistance cut the pair's usable cycle life by about 40 %,manuscript/prior_work.md,a 20 % difference in internal resistance cut the pair's usable cycle life by about 40 %
-main.tex,1,Stage 1,README.md,Stage 1 ended on one unmeasured number
-main.tex,2,Stage 2,README.md,## Stage 2
-main.tex,4,Stage 4,README.md,## Stage 4
-main.tex,8,Stage 8,README.md,## Stage 8
-main.tex,7,Stages 7 and 8,README.md,## Stage 7
-main.tex,8,Stages 7 and 8,README.md,## Stage 8
-main.tex,7,in Stage 7 the comparison,README.md,## Stage 7
-main.tex,8,in Stage 8 one number,README.md,## Stage 8
-main.tex,2,from Stage 2,README.md,## Stage 2
+main.tex,4.5;20;40,"charged and discharged at 4.5C, a 20 % difference in internal resistance between them cut the pair's usable cycle life by about 40 %",manuscript/prior_work.md,"in two cells cycled in parallel at 4.5C, a 20 % difference in internal resistance cut the pair's usable cycle life by about 40 %"
 main.tex,35,cells cycled at 35 ° C under,README.md,"47 protocols in duplicate, all at 35 C"
 main.tex,90,equivalent full cycles to 90 % state of health,README.md,lifetimes to 90 % state of health
 main.tex,0;10;25;40,"protocols at 0, 10, 25 and 40 ° C",README.md,"each on three cells at 0, 10, 25 and 40 C"
@@ -39,14 +29,13 @@ main.tex,21700,tests of four 21700 cells,inputs/piombo2024/SOURCES.md,21700
 main.tex,10;25;40,"ambient (10, 25 and 40 ° C)",results/stage8_paper_numbers.json,"""ambients_C"": [ 10, 25, 40 ]"
 main.tex,0;1;3,"cells (0, 1 and 3 m",results/stage8_paper_numbers.json,"""resistances_mohm"": [ 0, 1, 3 ]"
 main.tex,21700;21700;50,"LG INR21700-M50T NMC, Samsung INR21700-50E NCA",inputs/piombo2024/SOURCES.md,INR21700-50E
-main.tex,4,one aged cell in position 4,README.md,position 4
 main.tex,90;95;1;15;25;90,"to 90 % of the first check-up capacity (KIT and Sandia; 95 % for Sandia's LFP cells, whose 1C cells at 15 and 25 ° C never reached 90 %)",README.md,"The lifetime L is the equivalent full cycles to 90 % of each cell's first check (95 % for LFP, whose 1C cells at 15 and 25 C never reached 90 %)"
 main.tex,0.88,cycles to 0.88 Ah,README.md,"its cycle life, the cycles to 0.88 Ah"
 main.tex,25;40;25;35,KIT's twelve from 25 to 40 ° C and Sandia's NMC lever from 25 to 35 ° C,DECISIONS.md,is the twelve KIT 25 to 40 C levers and the Sandia NMC 25 to 35 C lever
 main.tex,25;40,applied at 25 and 40 ° C ambient,predictions_stage8.md,"the cold band at 10 °C, the warm band at 25 and 40 °C"
 main.tex,10;25;15,KIT's twelve from 10 to 25 ° C and Sandia's three from 15 to 25 ° C,DECISIONS.md,is the twelve KIT 10 to 25 C levers and the three Sandia 15 to 25 C levers
 main.tex,10,applied at 10 ° C. The band,predictions_stage8.md,"the cold band at 10 °C, the warm band at 25 and 40 °C"
-main.tex,1;2,cells 1 and 2 of each set,DECISIONS.md,In every parameter set whose cells 1 and 2
+main.tex,1;2,cells 1 and 2 of each of its,DECISIONS.md,In every parameter set whose cells 1 and 2
 main.tex,45,the 45-minute rest,README.md,the 45 minute rest that follows the discharge
 main.tex,3,exceeds $3F$,results/stage8_paper_numbers.json,"""three_F"": 3"
 main.tex,20,own C/20 curve,README.md,C/20
@@ -67,7 +56,6 @@ main.tex,25,held 25 K apart and the warmer cell,README.md,by 25 K with the warme
 main.tex,12.5,at 12.5 K. The lever within a pack,README.md,by 12.5 K
 main.tex,2;35;10,eight cells at C/2 in 35 ° C air at $h = 10$,manuscript/trace_numbers.py,"""spread"", ""35 C C/2"", ""h10_K"")"
 main.tex,1;10,"at 1C in 10 ° C air, where the resistance",manuscript/trace_numbers.py,"""spread"", ""10 C 1C"", ""h10_K"")"
-main.tex,4,(Stage 4; supplement),README.md,## Stage 4
 main.tex,3;0,3 against 0 m$\Omega$ adds,manuscript/trace_numbers.py,"""eff_R3"": (""results/stage8_results.json A/effect/S_mean/.../R3_0"""
 main.tex,40;10,40 against 10 ° C removes,manuscript/trace_numbers.py,"""eff_T40_abs"": (""results/stage8_results.json A/effect/S_mean/.../T40_10"""
 main.tex,3,At 3 m$\Omega$ the cell nearest,manuscript/trace_numbers.py,largest_carrier_by_R/3/1
@@ -79,8 +67,6 @@ main.tex,10;5;2;35,a 10 ° C chamber needs pairs held 5 K apart under the cold m
 main.tex,5;10,held 5 K apart in a 10 ° C chamber,DECISIONS.md,"the cold chamber (10 C, every lever of the cold band), at dT = 2 and 5 K"
 main.tex,35,the sign near 35 ° C set by the charge rate,README.md,"Near 35 C a cell's lifetime changes by at most about 3.5 % per kelvin in this dataset, and with a sign set by the protocol"
 main.tex,2,the number at 2 K runs from,manuscript/trace_numbers.py,"""exp_warm_band_min"": (""results/stage4_experiment.csv C2 warm 2 K Geslin, fewest"""
-main.tex,1;3,between 1 and 3 K for the dynamic-cycling floor,predictions.md,between 1 and 3 K for every law used
-main.tex,35,peaked near 35 ° C instead,README.md,peaks near 35 C
 main.tex,0.33,one KIT window at a 0.33C charge,results/stage2_scorecard.json,"""0-100 0.33/1.00C"": -0.006"
 main.tex,20;32.5,from 20 to 32.5 ° C was steeper,results/stage7_partC_levers.csv,uniform packs at 20.0 and 32.5 C
 main.tex,45;65,against a predicted 45 to 65 %,predictions_stage2.md,45 to 65 % of pairs
@@ -106,13 +92,10 @@ main.tex,5.2,raise the pack's rate by 5.2 %,manuscript/prior_work.md,thermal gra
 main.tex,2,between plates at 2C,README.md,"2,000 cycles at 2C"
 main.tex,18650,come from 18650 cells,README.md,86 commercial 18650 cells
 main.tex,20,own C/20 curve and on cell voltages,README.md,C/20
-main.tex,4,aged cell sits in position 4,README.md,position 4
-main.tex,4,written as none by one code and as 4 by the other,DECISIONS.md,the independent code searches to N + 1 and returns 4
 main.tex,21700,parallel 21700 cells,inputs/piombo2024/SOURCES.md,21700
 main.tex,25;40,Between 25 and 40 ° C,DECISIONS.md,the twelve KIT 25 to 40 C levers
 main.tex,25;40,between 25 and 40 ° C,DECISIONS.md,the twelve KIT 25 to 40 C levers
 main.tex,10;25,between 10 and 25 ° C,DECISIONS.md,the twelve KIT 10 to 25 C levers
-main.tex,4.5,in parallel at 4.5C,manuscript/prior_work.md,in two cells cycled in parallel at 4.5C
 main.tex,4,common loss of 4 %,README.md,so c = 4 % and every cell reaches it
 main.tex,0.1;20;125,0.1C capacity checked at 20 ° C every 125 cycles,README.md,each cell's 0.1C capacity checked at 20 C every 125 cycles
 main.tex,32,test 32,results/stage8_tests.csv,"32,M2_NMC_Unaged_R1_T25"
@@ -136,7 +119,7 @@ figures.tex,10;25;40,"at 10, 25 and 40 ° C",results/stage8_paper_numbers.json,"
 figures.tex,3,= 3F$,results/stage8_paper_numbers.json,"""three_F"": 3"
 figures.tex,5,"dashed, 5 %",results/stage8_paper_numbers.json,"""p11_share_pct"": 5"
 figures.tex,80;5,80 % power at the 5 % level,results/stage8_paper_numbers.json,"""power_pct"": 80, ""alpha_pct"": 5"
-figures.tex,10;25;40,"cold band at 10 ° C, warm band at 25 and 40 ° C",predictions_stage8.md,"the cold band at 10 °C, the warm band at 25 and 40 °C"
+figures.tex,10;25;40,"cold band at 10 ° C, blue; warm band at 25 and 40 ° C",predictions_stage8.md,"the cold band at 10 °C, the warm band at 25 and 40 °C"
 figures.tex,10;35,in a 10 ° C chamber under the cold band's median lever and a 35 ° C chamber,DECISIONS.md,"the warm chamber (35 C, every lever of the warm band) and the cold chamber (10 C, every lever of the cold band)"
 make_tables.py,35,two cells each; 35 ° C,README.md,"47 protocols in duplicate, all at 35 C"
 make_tables.py,0;10;25;40,"protocols at 0, 10, 25, 40 ° C",README.md,"each on three cells at 0, 10, 25 and 40 C"
@@ -173,8 +156,6 @@ make_figures.py,5;80,"(5 % level, 80 % power)",results/stage8_paper_numbers.json
 make_figures.py,5;80,Duplicate pairs for 5 % and 80 % power,results/stage8_paper_numbers.json,"""power_pct"": 80, ""alpha_pct"": 5"
 make_figures.py,10,cold band (10 °C),predictions_stage8.md,the cold band at 10 °C
 make_figures.py,25;40,"warm band (25, 40 °C)",predictions_stage8.md,the warm band at 25 and 40 °C
-make_figures.py,25,"25 K apart, warmer cell at B2",README.md,by 25 K with the warmer cell at position B2
-make_figures.py,25,"25 K apart, warmer cell at B1",README.md,by 25 K with it at B1
 make_figures.py,12.5,12.5 K apart,README.md,by 12.5 K
 make_figures.py,10,10 °C |,DECISIONS.md,the cold chamber (10 C
 make_figures.py,35,35 °C,DECISIONS.md,the warm chamber (35 C
@@ -202,3 +183,40 @@ supplement.tex,32,test 32,results/stage8_tests.csv,"32,M2_NMC_Unaged_R1_T25"
 supplement.tex,4,position 4,README.md,position 4
 supplement.tex,25;1,at 25 ° C and 1 m$\Omega$,results/stage8_tests.csv,"32,M2_NMC_Unaged_R1_T25"
 main.tex,18650,the levers of these 18650 cells carry over,README.md,86 commercial 18650 cells
+main.tex,256,their SHA-256 hashes are in the repository,inputs/sandia/MANIFEST.md,SHA-256
+main.tex,2;4,"and two, in positions 2 and 4, of a mixed module",inputs/piombo2024/SOURCES.md,the aged NCA cell GS3 in position 2 and the aged NMC cell Y1 in position 4
+main.tex,3;4.2,a charge at C/3 to 4.2 V held at that voltage,inputs/piombo2024/SOURCES.md,"a rest of 90 min, a charge at C/3 to 4.2 V held until 200 mA, a rest of 30 min, a discharge at 0.75C to 2.5 V, a rest of 60 min"
+main.tex,0.75;2.5,"a discharge at 0.75C to 2.5 V, a rest, and the same charge again",inputs/piombo2024/SOURCES.md,"a rest of 90 min, a charge at C/3 to 4.2 V held until 200 mA, a rest of 30 min, a discharge at 0.75C to 2.5 V, a rest of 60 min"
+main.tex,4.85,a third of four cells' nominal 4.85 Ah,inputs/piombo2024/SOURCES.md,nominal 4.85 Ah
+main.tex,90;200;60,"prints a first rest of 90 min, a hold until 200 mA and a rest of 60 min",inputs/piombo2024/SOURCES.md,"a rest of 90 min, a charge at C/3 to 4.2 V held until 200 mA, a rest of 30 min, a discharge at 0.75C to 2.5 V, a rest of 60 min"
+main.tex,5,checked against the data article's Table 5,DECISIONS.md,Table 5
+main.tex,3;0.75,a charge at C/3 and a discharge at 0.75C over the full window,inputs/piombo2024/SOURCES.md,"a rest of 90 min, a charge at C/3 to 4.2 V held until 200 mA, a rest of 30 min, a discharge at 0.75C to 2.5 V, a rest of 60 min"
+main.tex,0.33;0.33;1,charged at 0.33C and discharged at 0.33C or 1C,DECISIONS.md,0-100 0.33/1.00C
+main.tex,25;40;10;25,"% per K from 25 to 40 ° C, and % per K from 10 to 25 ° C. No lever",DECISIONS.md,25 to 40 and 10 to 25 C
+main.tex,0;40,the four pool temperatures from 0 to 40 ° C,README.md,"0, 10, 25 and 40"
+main.tex,90,cell never reached 90 % and its pairs,README.md,90 % of
+main.tex,2;0,/2 - z \sigma + \ln(q/m) = 0,DECISIONS.md,sigma^2 / 2 - z_0.95 sigma + ln(q / m) = 0
+main.tex,2,\ln m - \sigma /2,DECISIONS.md,mu = ln m - sigma^2 / 2
+main.tex,2,$S X/\sqrt{2}$,DECISIONS.md,S X / sqrt(2)
+main.tex,1,$S = \pm 1$,DECISIONS.md,S = ±1
+main.tex,2,\mathrm{sd}(e) /2,DECISIONS.md,sd(e)^2 / 2
+main.tex,1,a published model's 1C discharge,README.md,1C at 25 C ambient
+main.tex,3,(3 degrees of freedom),DECISIONS.md,3 degrees of freedom
+main.tex,25;40,levers from 25 to 40 ° C (KIT),DECISIONS.md,25 to 40 and 10 to 25 C
+main.tex,25;35,and 25 to 35 ° C (Sandia NMC),DECISIONS.md,25 to 35 and 15 to 25 C
+main.tex,10;25,levers from 10 to 25 ° C (KIT),DECISIONS.md,25 to 40 and 10 to 25 C
+main.tex,15;25,"and 15 to 25 ° C (Sandia), is negative",DECISIONS.md,25 to 35 and 15 to 25 C
+main.tex,10;100;1.67;1;10,"from 10 to 100 % charged at 1.67C and discharged at 1C, a fast charge into cells at 10",README.md,"KIT 10-100 % 1.67/1.00C, 10 to 25 C"
+main.tex,2;3,"the two inner cells, positions 2 and 3",results/stage8_scorecard.md,cells 2 and 3 less cells 1 and 4
+main.tex,3,"K at 3 m$\Omega$, where the outer cell",results/stage8_scorecard.md,(b) mean d at 3 mOhm
+main.tex,0.471,times the 0.471 K that model gives between four cells,README.md,0.471
+main.tex,7.7,no protocol's lever exceeds 7.7 % per K,README.md,7.7 % per K
+main.tex,35,from another cell at 35 ° C,README.md,at 35 C
+main.tex,2;4,the two aged cells sit in positions 2 and 4,inputs/piombo2024/SOURCES.md,the aged NCA cell GS3 in position 2 and the aged NMC cell Y1 in position 4
+figures.tex,25,in the two packs held 25 K apart,README.md,by 25 K with the warmer cell at position B2
+figures.tex,5,"(tests 5, 53",results/stage8_tests.csv,"5,M1_NMC_Unaged_R0_T10"
+figures.tex,53,"tests 5, 53 and 30",results/stage8_tests.csv,"53,M1_NMC_Unaged_R0_T25"
+figures.tex,30,53 and 30),results/stage8_tests.csv,"30,M1_NMC_Unaged_R0_T40"
+supplement.tex,1,D57 and D107 (1),DECISIONS.md,D107. Part C. (1)
+make_figures.py,25,"held 25 K apart, warmer at B2",README.md,by 25 K with the warmer cell at position B2
+make_figures.py,25,"held 25 K apart, warmer at B1",README.md,by 25 K with the warmer cell at position B2

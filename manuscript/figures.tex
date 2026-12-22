@@ -16,41 +16,41 @@
 \begin{figure}[p]
 \centering
 \includegraphics[width=\linewidth]{figures/F3_levers.pdf}
-\caption{The \val{n_levers} levers, each with its 95\,\% interval, by dataset and comparison, coloured by the band each enters in the module (warm, cold, or neither). Positive: the warmer cell lives shorter. Lines: the lever at the median magnitude of each band, \val{warm_median} \% per K in the warm band, whose levers take both signs, and \val{cold_median} \% per K in the cold band.}
+\caption{The \val{n_levers} levers, each with its 95\,\% interval, by dataset and comparison, coloured by the band each enters in the module (warm, cold, or neither). Positive: the warmer cell lives shorter. Dashed lines, drawn over the groups of each band only: the lever at the median magnitude of each band, \val{warm_median} \% per K in the warm band, whose levers take both signs, and \val{cold_median} \% per K in the cold band. In the packs held apart, filled triangles are the three levers between packs and open triangles the two inside packs, the second a position-free form of the first and so not independent of it.}
 \label{fig:levers}
 \end{figure}
 
 \begin{figure}[p]
 \centering
 \includegraphics[width=\linewidth]{figures/F4_within.pdf}
-\caption{The lever within sets and within packs. (a) KIT replicate sets: the observed log ratio of the warmer to the cooler cell's lifetime against the one the lever between sets predicts from their temperature difference, by band, with the identity and the fitted recovery coefficient $\beta$ = \val{beta_kit}. (b) Packs of two cells in parallel: the cycles each cell took to reach the common capacity loss against its plates' set point; grey, the uniform packs; lines join the two cells of one pack held apart.}
+\caption{The lever within sets and within packs. (a) KIT replicate sets: the observed log ratio of the warmer to the cooler cell's lifetime against the one the lever between sets predicts from their temperature difference, by band, with the identity and the fitted recovery coefficient $\beta$ = \val{beta_kit}. (b) Packs of two cells in parallel: the cycles each cell took to reach the common capacity loss against its plates' set point; grey, the uniform packs; lines join the two cells of one pack held apart. B1 and B2 are the two positions of a pack as the dataset names them; in the two packs held 25 K apart the warmer cell sat in one position in one pack and in the other in the second.}
 \label{fig:within}
 \end{figure}
 
 \begin{figure}[p]
 \centering
 \includegraphics[width=\linewidth]{figures/F5_spread.pdf}
-\caption{The measured spread. (a) to (c) The surface rise above the ambient of the four cells of one NMC module with no added interconnection resistance, through one cycle, at 10, 25 and 40\,\textdegree C. (d) All \val{n_tests} tests: the mean spread over the discharge, $S_\mathrm{mean}$, against three times the rest floor $F$, by interconnection resistance; dashed, $S_\mathrm{mean} = 3F$.}
+\caption{The measured spread. (a) to (c) The surface rise above the ambient of the four cells of one NMC module labelled unaged with no added interconnection resistance, through one cycle, at 10, 25 and 40\,\textdegree C (tests 5, 53 and 30); each rise is taken less its mean at rest before the charge. Features shared by all four positions at once, such as short spikes and values below zero, come from the ambient reading, which is subtracted from every cell; they cancel in the spread and in the offsets, which are differences between cells. (d) All \val{n_tests} tests: the mean spread over the discharge, $S_\mathrm{mean}$, against three times the rest floor $F$, by interconnection resistance; dashed, $S_\mathrm{mean} = 3F$.}
 \label{fig:spread}
 \end{figure}
 
 \begin{figure}[p]
 \centering
 \includegraphics[width=0.75\linewidth]{figures/F6_inside.pdf}
-\caption{Inside one cell against between cells, in the \val{f6_tests} tests where every cell has its resolved estimate. (a) The difference between the hottest and coolest point inside one cell, mean of the four cells, against the spread between cells. (b) The spread of the cells' mean temperatures against the spread of their surface rises; dashed, the identity.}
+\caption{Inside one cell against between cells, in the \val{f6_tests} of the \val{nmc_tests} NMC tests where every cell has its resolved estimate (in the others a cell has no positive time constant); some markers overlap. (a) The difference between the hottest and coolest point inside one cell, mean of the four cells, against the spread between cells. (b) The largest less the smallest of the four cells' mean temperatures over the discharge, from the model, against the same for their mean surface rises over the discharge; dashed, the identity. These are spreads of discharge means; the offsets that enter the product are means over the whole cycle, rests included, and are smaller.}
 \label{fig:inside}
 \end{figure}
 
 \begin{figure}[p]
 \centering
 \includegraphics[width=\linewidth]{figures/F7_product.pdf}
-\caption{The product in the nine registered modules (the NMC tests labelled unaged), at each ambient and interconnection resistance. (a) The thermal share of the variance of lifetime within a module; dashed, 5\,\%. (b) The rise of the median first-to-last gap. (c) The pairs of modules a paired comparison needs for 80\,\% power at the 5\,\% level. Dots, the band's median lever; dashes, each lever of the band (cold band at 10\,\textdegree C, warm band at 25 and 40\,\textdegree C).}
+\caption{The product in the nine registered modules (the NMC tests labelled unaged), at each ambient and interconnection resistance. (a) The thermal share of the variance of lifetime within a module; dashed, 5\,\%. (b) The rise of the median first-to-last gap. (c) The pairs of modules a paired comparison needs for 80\,\% power at the 5\,\% level. In each panel a dot marks the band's median lever and the short dashes each lever of the band (cold band at 10\,\textdegree C, blue; warm band at 25 and 40\,\textdegree C, orange). Every design in (c) needs more pairs of modules than the \val{n_tests} tests of the whole dataset.}
 \label{fig:product}
 \end{figure}
 
 \begin{figure}[p]
 \centering
 \includegraphics[width=0.75\linewidth]{figures/F8_experiment.pdf}
-\caption{The experiment that would measure the lever: the duplicate pairs needed for 80\,\% power at the 5\,\% level against the temperature difference held within each pair, in a 10\,\textdegree C chamber under the cold band's median lever and a 35\,\textdegree C chamber under the warm band's, against the dynamic-cycling and the KIT floors.}
+\caption{The experiment that would measure the lever: the duplicate pairs needed for 80\,\% power at the 5\,\% level against the temperature difference held within each pair, in a 10\,\textdegree C chamber under the cold band's median lever and a 35\,\textdegree C chamber under the warm band's, against the dynamic-cycling and the KIT floors. The flat part at large differences is set by the paired $t$-test's few degrees of freedom, not by the cells; the levers are secants between two chamber temperatures, so differences far beyond the offsets of a module extrapolate them.}
 \label{fig:experiment}
 \end{figure}

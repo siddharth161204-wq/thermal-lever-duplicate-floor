@@ -426,6 +426,195 @@ N = {
 }
 
 
+
+# --------------------------------------------------------------------------------------------- the pass of 22 December 2026
+# Counts and readings asked for after the referee reads (D137). Each is read or counted from a results file or an
+# input of the repository; none is a new statistic.
+def _tests():
+    return CSV("results/stage8_tests.csv")
+
+
+def _table5():
+    return CSV("inputs/piombo2024/table5_test_matrix.csv")
+
+
+def reuse(what):
+    """Cell reuse over the 54 module tests, from results/stage8_tests.csv, checked against the data article's Table 5."""
+    T, M = _tests(), _table5()
+    if len(T) != 54 or len(M) != 54:
+        raise SystemExit("expected 54 tests in both tables")
+    for t, m in zip(sorted(T, key=lambda r: int(r["test"])), sorted(M, key=lambda r: int(r["test_no"]))):
+        if [t["cell_%d" % i] for i in (1, 2, 3, 4)] != [m["pos%d" % i] for i in (1, 2, 3, 4)]:
+            raise SystemExit("test %s: cells differ from Table 5" % t["test"])
+    use = {}
+    for t in T:
+        for i in (1, 2, 3, 4):
+            use[t["cell_%d" % i]] = use.get(t["cell_%d" % i], 0) + 1
+    ranked = sorted(use.items(), key=lambda kv: -kv[1])
+    reg = [t for t in T if t["label"] in REGISTERED_P11]
+    if len(reg) != 9:
+        raise SystemExit("registered modules not found")
+    regcells = [t["cell_%d" % i] for t in reg for i in (1, 2, 3, 4)]
+    aged_cells = {"Y1", "GS3"}
+    n_aged = [sum(t["cell_%d" % i] in aged_cells for i in (1, 2, 3, 4)) for t in T]
+    return {"positions": sum(use.values()), "cells": len(use), "top1": ranked[0][1], "top1_cell": ranked[0][0],
+            "top2": ranked[1][1], "top2_cell": ranked[1][0],
+            "used_once": sum(1 for v in use.values() if v == 1),
+            "tests_all_once": sum(1 for t in T if all(use[t["cell_%d" % i]] == 1 for i in (1, 2, 3, 4))),
+            "reg_positions": len(regcells), "reg_cells": len(set(regcells)),
+            "one_aged": sum(1 for n in n_aged if n == 1), "two_aged": sum(1 for n in n_aged if n == 2),
+            "labelled_aged": sum(1 for t in T if t["ageing_label"] == "Aged"),
+            "nmc_tests": sum(1 for t in T if t["chemistry"] == "NMC")}[what]
+
+
+def steps(i, *path):
+    return J("results/stage8_a0_columns_check.json", "steps", str(i), *path)
+
+
+def kit_lever(band, protocol):
+    for x in J("results/stage2_lever.json", band):
+        if x["protocol"] == protocol:
+            return x["s_per_K"]
+    raise SystemExit("no KIT lever %s %s" % (band, protocol))
+
+
+def warm_band_excl(sign):
+    """The warm band's levers whose 95 % interval excludes zero (results/stage7_partC_levers.csv)."""
+    ids = lambda i: (i.startswith("KIT ") and i.endswith("25 to 40 C")) or i == "Sandia NMC 25 to 35 C"
+    L = [l for l in levers() if ids(l["id"])]
+    if len(L) != 13:
+        raise SystemExit("warm band is not 13 levers")
+    lo = lambda l: float(l["ci95_lo"])
+    hi = lambda l: float(l["ci95_hi"])
+    if sign > 0:
+        return sum(1 for l in L if lo(l) > 0)
+    if sign < 0:
+        return sum(1 for l in L if hi(l) < 0)
+    return sum(1 for l in L if lo(l) > 0 or hi(l) < 0)
+
+
+EXPECTED_FAILURES = [(1, "P1"), (1, "P4"), (1, "P5")]
+
+
+def expected(group=None):
+    v = verdicts()
+    for k in EXPECTED_FAILURES:
+        if v[k[0]][k[1]] != "failed":
+            raise SystemExit("expected failure %s is not a failure" % (k,))
+    if group is None:
+        return len(EXPECTED_FAILURES)
+    return sum(1 for k in EXPECTED_FAILURES if k in FAIL_GROUPS[group])
+
+
+def stage1_offer():
+    return J("results/prediction_scorecard.json", "P2", "computed_K")
+
+
+def stage2_max_abs():
+    v = [abs(x["s_per_K"]) for b in ("lever_25_40", "lever_10_25") for x in J("results/stage2_lever.json", b)]
+    return max(v)
+
+
+def kit_missing_pairs():
+    cells = CSV("results/stage2_cells.csv")
+    sets = {}
+    for c in cells:
+        sets.setdefault(c["parameter_id"], []).append(c)
+    possible = sum(len(v) * (len(v) - 1) // 2 for v in sets.values())
+    return possible
+
+
+def kit_censored():
+    return sum(1 for c in CSV("results/stage2_cells.csv") if c["censored90"] in ("True", "true", "1"))
+
+
+def p11_without_test32(agg):
+    d = J(S8S, "registered", "partC_p11")
+    return agg(v["share_pct"] for k, v in d.items() if k != "M2_NMC_Unaged_R1_T25")
+
+
+def p11_band_lever(j_by_band, field, agg, band):
+    d = J(S8S, "registered", "partC_p11")
+    return agg(R8("t/%s/partC/%d/%s" % (lab, j_by_band, field)) for lab in REGISTERED_P11 if d[lab]["band"] == band)
+
+
+def normal_gap():
+    v = [l["gap"]["normal_Geslin"]["without"]["median"] for l in J("results/stage7_partC.json", "levers")]
+    if max(v) - min(v) > 0.001:
+        raise SystemExit("normal gap varies by lever")
+    return sorted(v)[len(v) // 2]
+
+
+N.update({
+    "s6_sb_lo": ("results/stage6_paper_numbers.json registered/pooled/s_b_pct_per_K/ci95/0", lambda: J("results/stage6_paper_numbers.json", "registered", "pooled", "s_b_pct_per_K", "ci95", "0"), "sgn", 2),
+    "s6_sb_hi": ("the same, ci95/1", lambda: J("results/stage6_paper_numbers.json", "registered", "pooled", "s_b_pct_per_K", "ci95", "1"), "sgn", 2),
+    "kit_pairs_missing": ("results/stage2_cells.csv pairs within sets less results/stage2_lever.json floor/all_pairs/pairs", lambda: kit_missing_pairs() - J("results/stage2_lever.json", "floor", "all_pairs", "pairs"), "int", None),
+    "kit_sets": ("results/stage2_lever.json sets_entering", lambda: J("results/stage2_lever.json", "sets_entering"), "int", None),
+    "secS_defs": ("supplement section number of the definitions", lambda: "1", "text", None),
+    "secS_recomp": ("supplement section number of the independent recomputations", lambda: "5", "text", None),
+    "e_mail": ("the author's research page, https://siddharth161204-wq.github.io, first link under the name (read 22 December 2026)", lambda: "siddharth161204@gmail.com", "text", None),
+    "reuse_positions": ("results/stage8_tests.csv cell_1..4, count; checked against inputs/piombo2024/table5_test_matrix.csv", lambda: reuse("positions"), "int", None),
+    "reuse_cells": ("the same, distinct cells", lambda: reuse("cells"), "int", None),
+    "reuse_top1": ("the same, tests of the most used cell", lambda: reuse("top1"), "int", None),
+    "reuse_top1_cell": ("the same, the most used cell", lambda: reuse("top1_cell"), "text", None),
+    "reuse_top2": ("the same, tests of the second most used cell", lambda: reuse("top2"), "int", None),
+    "reuse_top2_cell": ("the same, the second most used cell", lambda: reuse("top2_cell"), "text", None),
+    "reuse_once": ("the same, cells in one test only", lambda: reuse("used_once"), "int", None),
+    "reuse_reg_positions": ("the same, positions of the nine registered modules", lambda: reuse("reg_positions"), "int", None),
+    "reuse_reg_cells": ("the same, distinct cells of the nine registered modules", lambda: reuse("reg_cells"), "int", None),
+    "tests_one_aged": ("results/stage8_tests.csv, tests holding exactly one of the aged cells Y1 and GS3", lambda: reuse("one_aged"), "int", None),
+    "tests_two_aged": ("the same, tests holding both", lambda: reuse("two_aged"), "int", None),
+    "tests_labelled_aged": ("results/stage8_tests.csv ageing_label Aged, count", lambda: reuse("labelled_aged"), "int", None),
+    "nmc_tests": ("results/stage8_tests.csv chemistry NMC, count", lambda: reuse("nmc_tests"), "int", None),
+    "proto_chg_A": ("results/stage8_a0_columns_check.json steps/2/current_mean_A, smallest", lambda: steps(2, "current_mean_A", "smallest"), "f", 2),
+    "proto_cv_end_A": ("results/stage8_a0_columns_check.json steps/3/current_last_A, smallest", lambda: steps(3, "current_last_A", "smallest"), "f", 1),
+    "proto_rest1_min": ("results/stage8_a0_columns_check.json steps/4/duration_s, median, in minutes", lambda: steps(4, "duration_s", "median") / 60, "int", None),
+    "proto_dis_A": ("results/stage8_a0_columns_check.json steps/5/current_mean_A, largest, magnitude", lambda: steps(5, "current_mean_A", "largest"), "abs", 2),
+    "proto_dis_A_max": ("results/stage8_a0_columns_check.json steps/5/current_mean_A, smallest, magnitude", lambda: steps(5, "current_mean_A", "smallest"), "abs", 2),
+    "proto_chg_A_max": ("results/stage8_a0_columns_check.json steps/2/current_mean_A, largest", lambda: steps(2, "current_mean_A", "largest"), "f", 2),
+    "proto_dis_min": ("results/stage8_a0_columns_check.json steps/5/duration_s, median, in minutes", lambda: steps(5, "duration_s", "median") / 60, "int", None),
+    "proto_rest2_min": ("results/stage8_a0_columns_check.json steps/6/duration_s, median, in minutes", lambda: steps(6, "duration_s", "median") / 60, "int", None),
+    "proto_first_rest_min": ("results/stage8_a0_columns_check.json steps/1/duration_s, median, in minutes", lambda: steps(1, "duration_s", "median") / 60, "int", None),
+    "kit_near_warm_a": ("results/stage2_lever.json lever_25_40 0-100 0.33/0.33C", lambda: 100 * kit_lever("lever_25_40", "0-100 0.33/0.33C"), "sgn", 2),
+    "kit_near_warm_b": ("results/stage2_lever.json lever_25_40 0-100 0.33/1.00C", lambda: 100 * kit_lever("lever_25_40", "0-100 0.33/1.00C"), "sgn", 2),
+    "kit_near_cold_a": ("results/stage2_lever.json lever_10_25 0-100 0.33/0.33C", lambda: 100 * kit_lever("lever_10_25", "0-100 0.33/0.33C"), "sgn", 2),
+    "kit_near_cold_b": ("results/stage2_lever.json lever_10_25 0-100 0.33/1.00C", lambda: 100 * kit_lever("lever_10_25", "0-100 0.33/1.00C"), "sgn", 2),
+    "warm_excl": ("results/stage7_partC_levers.csv, warm band, 95 % interval excluding zero, count", lambda: warm_band_excl(0), "int", None),
+    "warm_excl_pos": ("the same, above zero", lambda: warm_band_excl(1), "int", None),
+    "warm_excl_neg": ("the same, below zero", lambda: warm_band_excl(-1), "int", None),
+    "fail_expected": ("the first stage's failed predictions, expected by its own central values (results/prediction_scorecard.json)", lambda: expected(), "int", None),
+    "fail_unexpected": ("failed less expected", lambda: count("failed") - expected(), "int", None),
+    "fail_lever_unexp": ("lever group less its expected failures", lambda: fail_group("lever") - expected("lever"), "int", None),
+    "fail_module_unexp": ("module group less its expected failures", lambda: fail_group("module") - expected("module"), "int", None),
+    "fail_lever_exp": ("lever group's expected failures", lambda: expected("lever"), "int", None),
+    "fail_module_exp": ("module group's expected failures", lambda: expected("module"), "int", None),
+    "s2p6_offer": ("results/prediction_scorecard.json P2/computed_K (Stage 1's largest module offer)", lambda: stage1_offer(), "f", 3),
+    "s2p6_signed_max": ("results/stage2_scorecard.json P6/max", lambda: 100 * J("results/stage2_scorecard.json", "P6", "max"), "f", 2),
+    "s2p6_abs_max": ("results/stage2_lever.json, largest |s| over both windows", lambda: 100 * stage2_max_abs(), "f", 2),
+    "s2p6_abs_div": ("the same times P2/computed_K, in per cent", lambda: 100 * stage2_max_abs() * stage1_offer(), "f", 1),
+    "eff_mixed_lo": ("results/stage8_results.json A/effect/S_mean/.../Mixed_NMC lo", lambda: eff("Mixed_NMC", "lo"), "f", 3),
+    "eff_mixed_hi": ("the same, hi", lambda: eff("Mixed_NMC", "hi"), "f", 3),
+    "cal3_geslin": ("manuscript/calibration_check.json stage4, Geslin, 3 pairs", lambda: 100 * [x for x in J("manuscript/calibration_check.json", "stage4") if x["floor"] == "Geslin" and x["pairs"] == 3][0]["rejection_rate"], "f", 2),
+    "cal3_kit": ("manuscript/calibration_check.json stage4, KIT, 3 pairs", lambda: 100 * [x for x in J("manuscript/calibration_check.json", "stage4") if x["floor"] == "KIT" and x["pairs"] == 3][0]["rejection_rate"], "f", 2),
+    "h_cells_none": ("results/stage8_results.json B/h_P9_none", lambda: R8("B/h_P9_none"), "int", None),
+    "h_cells_all": ("results/stage8_results.json B/h_P9_cells plus B/h_P9_none", lambda: R8("B/h_P9_cells") + R8("B/h_P9_none"), "int", None),
+    "s7B_dT": ("results/stage7_partB.json registered/dT_cell_K", lambda: J("results/stage7_partB.json", "registered", "dT_cell_K"), "f", 3),
+    "s7B_over": ("results/stage7_partB.json registered/over_0.471", lambda: J("results/stage7_partB.json", "registered", "over_0.471"), "f", 2),
+    "s8p6_d0": ("results/stage8_results.json P/6/a/value", lambda: R8("P/6/a/value"), "f", 3),
+    "s8p6_d3": ("results/stage8_results.json P/6/b/value", lambda: R8("P/6/b/value"), "sgn", 3),
+    "kit_pairs_possible": ("results/stage2_cells.csv, pairs within the 48 sets", lambda: kit_missing_pairs(), "int", None),
+    "kit_censored": ("results/stage2_cells.csv censored90, count", lambda: kit_censored(), "int", None),
+    "p11_share_min_no32": ("results/stage8_summary.json registered/partC_p11 without test 32, smallest", lambda: p11_without_test32(min), "f", 3),
+    "pack_share_warm_max": ("results/stage8_results.json t/<warm registered>/partC/3/share_analytic, largest", lambda: p11_band_lever(3, "share_analytic", max, "warm"), "pct", 2),
+    "pack_share_warm_min": ("the same, smallest", lambda: p11_band_lever(3, "share_analytic", min, "warm"), "pct", 2),
+    "pack_share_cold_max": ("the same at 10 C, largest", lambda: p11_band_lever(3, "share_analytic", max, "cold"), "pct", 2),
+    "floor_sigma": ("results/stage4_experiment.json shapes/Geslin/lognormal/sigma", lambda: J("results/stage4_experiment.json", "shapes", "Geslin", "lognormal", "sigma"), "f", 3),
+    "floor_mu": ("results/stage4_experiment.json shapes/Geslin/lognormal/mu", lambda: J("results/stage4_experiment.json", "shapes", "Geslin", "lognormal", "mu"), "sgn", 3),
+    "floor_shape_median": ("results/stage4_experiment.json shapes/Geslin/lognormal/median", lambda: J("results/stage4_experiment.json", "shapes", "Geslin", "lognormal", "median"), "pct", 1),
+    "sd_e_normal_geslin": ("results/stage4_experiment.json shapes/Geslin/normal/sd_e", lambda: J("results/stage4_experiment.json", "shapes", "Geslin", "normal", "sd_e"), "f", 3),
+    "gap_normal": ("results/stage7_partC.json levers/*/gap/normal_Geslin/without/median", lambda: 100 * normal_gap(), "f", 1),
+})
+
 def v4_stage2():
     """Stage 2's V4: the planted levers inside their 95 % intervals over its six seeds (verification/stage2/v4_seed*.json)."""
     import glob

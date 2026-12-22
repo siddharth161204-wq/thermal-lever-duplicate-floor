@@ -326,3 +326,10 @@ band; m2 and m3 signs and windows in the abstract; m4 the factorial contrasts; m
 cell; m6 the share of test 32 under the other reading; m8, m9, m10, m11, m12 (one definition of the thermal share),
 m15, m16, m17 (panel tests, negative rises and spikes), m18, m19, m20, m21, m22 (the three marked gaps are the
 author's), m23.
+
+## After the author's answers of 22 December 2026
+
+The author set which of the second read's points to take up now, from existing results; which to leave to a registered
+Stage 9 (M2, the share's range over the bands and the floor, the floor recomputed, the within-module regression); which
+to state as limits (M1, M9's sensitivity, M13's recheck); and kept archiving v1.7.0 (M12 (a)) as his own decision. What
+was done with every point is listed in `STATE.md`, and the record is DECISIONS D137.

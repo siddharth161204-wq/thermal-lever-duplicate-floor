@@ -125,8 +125,16 @@ number set beside it.
 - Garg et al. 2019: a conference paper, not a journal comparator.
 - Preprints (not comparators): Ross et al. 2026 (arXiv 2601.08459); Zhong and Rogge 2026 (SSRN, pre-registered hypotheses
   on public cells, a different question); SSRN 10.2139/ssrn.7764219, "Cell Reuse and Fixture Noise Limit Capacity-Variation
-  Estimation in Parallel Lithium-Ion Modules" (title only, not read: it may overlap this topic and is for the author to
-  read before submission); arXiv 2602.02866 (not opened).
+  Estimation in Parallel Lithium-Ion Modules" (see the decision below); arXiv 2602.02866 (not opened).
+- Decision on SSRN 10.2139/ssrn.7764219 (the author, 22 December 2026). Its record page was read by the main chat on
+  22 December 2026; the file itself was not opened. It is S. Majumder, "Cell Reuse and Fixture Noise Limit
+  Capacity-Variation Estimation in Parallel Lithium-Ion Modules", posted 8 December 2026 and revised 18 December 2026,
+  a preprint that has not been peer reviewed. By its abstract it concerns methods that estimate capacity variation in
+  parallel modules and were developed on datasets in which the same cells are reused across module assemblies, and how
+  that reuse and the measurement setup bear on the accuracy such methods report. It is left out of the reference list
+  and out of the comparisons, because it is unreviewed and was read only by its abstract. The point it raises, that
+  the same cells recur across module tests, is stated in the manuscript on this study's own evidence (counts from
+  `results/stage8_tests.csv` and the data article's Table 5, by `manuscript/trace_numbers.py`; DECISIONS D137).
 - Theses (not comparators): Lacap 2021; Paarmann 2021; Frenander 2025.
 
 ## 4. What the manuscript may claim
