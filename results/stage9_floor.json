@@ -1,0 +1,102 @@
+{
+ "record": {
+  "repository": "https://github.com/siddharth161204-wq/geslin-floor-pilot",
+  "tag": "v1.0.1",
+  "commit": "103f7e7f9f19d267cfe0c2e5f4a4a702d80e410b",
+  "results_json_sha256": "be63577f328a2c49850b9ed6d9242459c89569e7b1a065ccce7880d3d825b8ac",
+  "pair_differences_csv_sha256": "82a18f597d5763a80defcc33ff09155e81b6673377af5b1f69c93982ebd37b19"
+ },
+ "n_pairs": 45,
+ "point": {
+  "mean": 0.029909975804944276,
+  "median": 0.017457049305555493,
+  "p95": 0.08717631863980334,
+  "rms": 0.04368428830913851
+ },
+ "rms_of_ln_differences": 0.04371993357512274,
+ "archived": {
+  "mean": 0.029909975804944276,
+  "median": 0.017457049305555493,
+  "p95": 0.08717631863980334
+ },
+ "archived_ci95": {
+  "mean": [
+   0.021306771569033787,
+   0.03924085959467895
+  ],
+  "p95": [
+   0.056536727866584216,
+   0.13941359756642235
+  ]
+ },
+ "largest_difference_from_archive": 0.0,
+ "bootstrap": {
+  "method": "resampling the 45 pairs with replacement, percentile interval, numpy default percentiles",
+  "resamples": 100000,
+  "seed": [
+   20261222,
+   101
+  ],
+  "ci95": {
+   "mean": [
+    0.021188416410403116,
+    0.03973204003426017
+   ],
+   "median": [
+    0.012714373823885254,
+    0.027664557670780802
+   ],
+   "p95": [
+    0.05921616134545741,
+    0.13941359756642235
+   ],
+   "rms": [
+    0.030586131666029203,
+    0.05627759149472365
+   ]
+  },
+  "rms_ci95_mcse": [
+   4.780786919750573e-05,
+   3.976146841122503e-05
+  ],
+  "rms_ci95_bca_beside": [
+   0.03329945936854115,
+   0.06045882906007518
+  ]
+ },
+ "shape_D61": {
+  "from": "the mean m and the 95th percentile q: sigma^2/2 - 1.6449 sigma + ln(q/m) = 0, the smaller root; mu = ln m - sigma^2/2; sd(e) = exp(mu + sigma^2)",
+  "ln_q_over_m": 1.0697406550872037,
+  "sigma": 0.8924826121449437,
+  "mu": -3.907825821759782,
+  "roots": [
+   0.8924826121449437,
+   2.3972246417580005
+  ],
+  "median": 0.020084120083597105,
+  "sd_e": 0.04454298465298393,
+  "sd_e_registered": 0.04454298465298393,
+  "sd_e_over_measured_rms": 1.0196568692562582
+ },
+ "four_cells_from_the_floor_alone": {
+  "modules": 1000000,
+  "seed": [
+   20261222,
+   102
+  ],
+  "log_normal_shape": {
+   "median_gap": 0.04800186573052838,
+   "mcse": 3.821677976407778e-05
+  },
+  "normal_same_mean_square": {
+   "median_gap": 0.06232300043538328,
+   "mcse": 3.469095965147853e-05
+  }
+ },
+ "band": {
+  "sd_e_point": 0.04454298465298393,
+  "sd_e_lo": 0.030586131666029203,
+  "sd_e_hi": 0.05627759149472365,
+  "sd_e_KIT": 0.10412996462328801
+ }
+}
