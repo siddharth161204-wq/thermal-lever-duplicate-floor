@@ -4,12 +4,12 @@
  "sections": {
   "Introduction": 830,
   "Methods": 2734,
-  "Results": 2220,
+  "Results": 2221,
   "Discussion": 1381,
-  "Conclusions": 306
+  "Conclusions": 311
  },
- "main_text": 7471,
- "main_text_white_space": 7598,
+ "main_text": 7477,
+ "main_text_white_space": 7604,
  "intro_last_paragraph": 223,
  "title": 19,
  "limits": {
