@@ -335,8 +335,8 @@
   "source": "the first stage's failed predictions, expected by its own central values (results/prediction_scorecard.json)"
  },
  "fail_floor": {
-  "printed": "4",
-  "raw": 4,
+  "printed": "5",
+  "raw": 5,
   "source": "scorecards; FAIL_GROUPS"
  },
  "fail_lever": {
@@ -375,9 +375,14 @@
   "source": "scorecards; FAIL_GROUPS"
  },
  "fail_unexpected": {
-  "printed": "17",
-  "raw": 17,
+  "printed": "18",
+  "raw": 18,
   "source": "failed less expected"
+ },
+ "figS_windows": {
+  "printed": "1",
+  "raw": "1",
+  "source": "supplement.tex, figure of the windows"
  },
  "floorG_mean_hi": {
   "printed": "3.9",
@@ -620,8 +625,8 @@
   "source": "results/stage8_paper_numbers.json registered_constants/cold_levers"
  },
  "n_failed": {
-  "printed": "20",
-  "raw": 20,
+  "printed": "21",
+  "raw": 21,
   "source": "every stage's scorecard"
  },
  "n_gap_modules": {
@@ -630,8 +635,8 @@
   "source": "results/stage8_paper_numbers.json registered_constants/n_gap_modules"
  },
  "n_held": {
-  "printed": "42",
-  "raw": 42,
+  "printed": "50",
+  "raw": 50,
   "source": "every stage's scorecard"
  },
  "n_levers": {
@@ -640,9 +645,14 @@
   "source": "results/stage7_partC_levers.csv rows"
  },
  "n_pred": {
-  "printed": "64",
-  "raw": 64,
+  "printed": "73",
+  "raw": 73,
   "source": "every stage's scorecard"
+ },
+ "n_stages": {
+  "printed": "9",
+  "raw": 9,
+  "source": "the stages of verdicts()"
  },
  "n_tests": {
   "printed": "54",
@@ -1139,6 +1149,351 @@
   "raw": -0.013705789122655018,
   "source": "results/stage8_results.json P/6/b/value"
  },
+ "s9_atl5_cyc": {
+  "printed": "1",
+  "raw": 1,
+  "source": "results/stage9_paper_numbers.json w/cycle/atleast5_54"
+ },
+ "s9_atl5_dis": {
+  "printed": "11",
+  "raw": 11,
+  "source": "results/stage9_paper_numbers.json w/discharge/atleast5_54"
+ },
+ "s9_atl5_own": {
+  "printed": "5",
+  "raw": 5,
+  "source": "results/stage9_paper_numbers.json w/throughput_own/atleast5_54"
+ },
+ "s9_atl5_rep": {
+  "printed": "2",
+  "raw": 2,
+  "source": "results/stage9_paper_numbers.json w/repeated/atleast5_54"
+ },
+ "s9_chg_share_max": {
+  "printed": "0.80",
+  "raw": 0.008017487389837966,
+  "source": "results/stage9_paper_numbers.json w/charges/share_max"
+ },
+ "s9_cmp_failed": {
+  "printed": "0",
+  "raw": 0,
+  "source": "results/stage9_paper_numbers.json compare/failed"
+ },
+ "s9_compared": {
+  "printed": "95,342",
+  "raw": 95342,
+  "source": "results/stage9_paper_numbers.json compare/total"
+ },
+ "s9_const": {
+  "printed": "1.3977",
+  "raw": 1.3977417414575537,
+  "source": "results/stage9_paper_numbers.json const_1_3977"
+ },
+ "s9_cyc_share_max": {
+  "printed": "1.73",
+  "raw": 0.017284438253647713,
+  "source": "results/stage9_paper_numbers.json w/cycle/share_max"
+ },
+ "s9_dis_N_max": {
+  "printed": "644",
+  "raw": 644,
+  "source": "results/stage9_paper_numbers.json w/discharge/median_/N_max"
+ },
+ "s9_dis_N_min": {
+  "printed": "6",
+  "raw": 6,
+  "source": "results/stage9_paper_numbers.json w/discharge/median_/N_min"
+ },
+ "s9_dis_l54": {
+  "printed": "49.55",
+  "raw": 0.49549131275415376,
+  "source": "results/stage9_paper_numbers.json w/discharge/largest54"
+ },
+ "s9_dis_pack": {
+  "printed": "47.25",
+  "raw": 0.47247956710221795,
+  "source": "results/stage9_paper_numbers.json w/discharge/pack_max"
+ },
+ "s9_dis_share_max": {
+  "printed": "28.72",
+  "raw": 0.28724206809047886,
+  "source": "results/stage9_paper_numbers.json w/discharge/share_max"
+ },
+ "s9_dis_share_min": {
+  "printed": "0.30",
+  "raw": 0.003045074606656115,
+  "source": "results/stage9_paper_numbers.json w/discharge/share_min"
+ },
+ "s9_floor_ratio": {
+  "printed": "1.02",
+  "raw": 1.0196568692562582,
+  "source": "results/stage9_paper_numbers.json floor/shape_D61/sd_e_over_measured_rms"
+ },
+ "s9_floor_rms": {
+  "printed": "4.37",
+  "raw": 0.04368428830913851,
+  "source": "results/stage9_paper_numbers.json floor/point/rms"
+ },
+ "s9_floor_rms_hi": {
+  "printed": "5.63",
+  "raw": 0.05627759149472365,
+  "source": "results/stage9_paper_numbers.json floor/bootstrap/ci95/rms/1"
+ },
+ "s9_floor_rms_lo": {
+  "printed": "3.06",
+  "raw": 0.030586131666029203,
+  "source": "results/stage9_paper_numbers.json floor/bootstrap/ci95/rms/0"
+ },
+ "s9_load_lo": {
+  "printed": "5.62",
+  "raw": 0.056190607638328435,
+  "source": "results/stage9_paper_numbers.json w/loaded/lo_max"
+ },
+ "s9_load_share_max": {
+  "printed": "2.73",
+  "raw": 0.02730527003343769,
+  "source": "results/stage9_paper_numbers.json w/loaded/share_max"
+ },
+ "s9_mod_share_max": {
+  "printed": "7.30",
+  "raw": 0.07301984032011101,
+  "source": "results/stage9_paper_numbers.json w/throughput_module/share_max"
+ },
+ "s9_mod_v": {
+  "printed": "2.25",
+  "raw": 2.2545354654519745,
+  "source": "results/stage9_paper_numbers.json w/throughput_module/v_over_cycle"
+ },
+ "s9_n_failed": {
+  "printed": "1",
+  "raw": 1,
+  "source": "the same, failed"
+ },
+ "s9_n_held": {
+  "printed": "8",
+  "raw": 8,
+  "source": "the same, held"
+ },
+ "s9_n_pred": {
+  "printed": "9",
+  "raw": 9,
+  "source": "results/stage9_scorecard.json registered, count"
+ },
+ "s9_n_windows": {
+  "printed": "7",
+  "raw": 7,
+  "source": "results/stage9_paper_numbers.json w, windows other than the module-weighted one"
+ },
+ "s9_not10": {
+  "printed": "0",
+  "raw": 0,
+  "source": "results/stage9_paper_numbers.json w/*/atleast5_54_not10C, summed over the windows"
+ },
+ "s9_own_share_max": {
+  "printed": "6.61",
+  "raw": 0.06612301419874984,
+  "source": "results/stage9_paper_numbers.json w/throughput_own/share_max"
+ },
+ "s9_p8_pow_6": {
+  "printed": "0.8504",
+  "raw": 0.8504,
+  "source": "results/stage9_paper_numbers.json P/8.a.M1_NMC_Unaged_R3_T10.discharge.value"
+ },
+ "s9_pow_max": {
+  "printed": "0.856",
+  "raw": 0.8556,
+  "source": "results/stage9_paper_numbers.json over/power_max"
+ },
+ "s9_pow_min": {
+  "printed": "0.791",
+  "raw": 0.7911,
+  "source": "results/stage9_paper_numbers.json over/power_min"
+ },
+ "s9_pow_n": {
+  "printed": "142",
+  "raw": 142,
+  "source": "results/stage9_paper_numbers.json over/power_n"
+ },
+ "s9_ratio_min": {
+  "printed": "248",
+  "raw": 248.26865671641792,
+  "source": "results/stage9_paper_numbers.json over/ratio_min_repeated"
+ },
+ "s9_rep_N_max": {
+  "printed": "8,997",
+  "raw": 8997,
+  "source": "results/stage9_paper_numbers.json w/repeated/median_/N_max"
+ },
+ "s9_rep_N_min": {
+  "printed": "67",
+  "raw": 67,
+  "source": "results/stage9_paper_numbers.json w/repeated/median_/N_min"
+ },
+ "s9_rep_hi": {
+  "printed": "1.83",
+  "raw": 0.01828357659013698,
+  "source": "results/stage9_paper_numbers.json w/repeated/hi_max"
+ },
+ "s9_rep_kit": {
+  "printed": "0.54",
+  "raw": 0.005410514017176524,
+  "source": "results/stage9_paper_numbers.json w/repeated/KIT_max"
+ },
+ "s9_rep_l54": {
+  "printed": "9.28",
+  "raw": 0.09281540601513705,
+  "source": "results/stage9_paper_numbers.json w/repeated/largest54"
+ },
+ "s9_rep_large": {
+  "printed": "23.76",
+  "raw": 0.2375813791158208,
+  "source": "results/stage9_paper_numbers.json w/repeated/large_max"
+ },
+ "s9_rep_lo": {
+  "printed": "5.93",
+  "raw": 0.0593120041223431,
+  "source": "results/stage9_paper_numbers.json w/repeated/lo_max"
+ },
+ "s9_rep_pack": {
+  "printed": "6.39",
+  "raw": 0.0639383258549879,
+  "source": "results/stage9_paper_numbers.json w/repeated/pack_max"
+ },
+ "s9_rep_pm_max": {
+  "printed": "221,640,638",
+  "raw": 221640638,
+  "source": "results/stage9_paper_numbers.json w/repeated/median_/pair_modules_max"
+ },
+ "s9_rep_pm_min": {
+  "printed": "16,634",
+  "raw": 16634,
+  "source": "results/stage9_paper_numbers.json w/repeated/median_/pair_modules_min"
+ },
+ "s9_rep_share_max": {
+  "printed": "2.89",
+  "raw": 0.02887116609249842,
+  "source": "results/stage9_paper_numbers.json w/repeated/share_max"
+ },
+ "s9_rep_share_min": {
+  "printed": "0.022",
+  "raw": 0.00021807530860709135,
+  "source": "results/stage9_paper_numbers.json w/repeated/share_min"
+ },
+ "s9_rep_small": {
+  "printed": "0.40",
+  "raw": 0.003995904793230618,
+  "source": "results/stage9_paper_numbers.json w/repeated/small_max"
+ },
+ "s9_res_cyc": {
+  "printed": "0",
+  "raw": 0,
+  "source": "results/stage9_paper_numbers.json w/cycle/resolved_nine"
+ },
+ "s9_res_cyc54": {
+  "printed": "3",
+  "raw": 3,
+  "source": "results/stage9_paper_numbers.json w/cycle/resolved_54"
+ },
+ "s9_res_dis": {
+  "printed": "6",
+  "raw": 6,
+  "source": "results/stage9_paper_numbers.json w/discharge/resolved_nine"
+ },
+ "s9_res_dis54": {
+  "printed": "40",
+  "raw": 40,
+  "source": "results/stage9_paper_numbers.json w/discharge/resolved_54"
+ },
+ "s9_res_load": {
+  "printed": "2",
+  "raw": 2,
+  "source": "results/stage9_paper_numbers.json w/loaded/resolved_nine"
+ },
+ "s9_res_own": {
+  "printed": "3",
+  "raw": 3,
+  "source": "results/stage9_paper_numbers.json w/throughput_own/resolved_nine"
+ },
+ "s9_res_rep": {
+  "printed": "2",
+  "raw": 2,
+  "source": "results/stage9_paper_numbers.json w/repeated/resolved_nine"
+ },
+ "s9_res_rep54": {
+  "printed": "10",
+  "raw": 10,
+  "source": "results/stage9_paper_numbers.json w/repeated/resolved_54"
+ },
+ "s9_same_warm": {
+  "printed": "47",
+  "raw": 47,
+  "source": "results/stage9_paper_numbers.json P/2.b.count"
+ },
+ "s9_tc5_rep": {
+  "printed": "2",
+  "raw": 2,
+  "source": "results/stage9_paper_numbers.json w/repeated/tc_reaches5_nine"
+ },
+ "s9_tc_dis_hi": {
+  "printed": "37.37",
+  "raw": 0.37366528106076585,
+  "source": "results/stage9_paper_numbers.json m/T10R3/discharge/tc_hi"
+ },
+ "s9_tc_dis_lo": {
+  "printed": "19.82",
+  "raw": 0.19824375952909387,
+  "source": "results/stage9_paper_numbers.json m/T10R3/discharge/tc_lo"
+ },
+ "s9_tc_hi": {
+  "printed": "8.71",
+  "raw": 0.0870566476415663,
+  "source": "results/stage9_paper_numbers.json m/T10R3/repeated/tc_hi"
+ },
+ "s9_tc_lo": {
+  "printed": "0.13",
+  "raw": 0.0012974546663970564,
+  "source": "results/stage9_paper_numbers.json m/T10R3/repeated/tc_lo"
+ },
+ "s9_u_max": {
+  "printed": "0.14",
+  "raw": 0.13963326974905793,
+  "source": "results/stage9_paper_numbers.json over/u_max"
+ },
+ "s9_u_min": {
+  "printed": "0.08",
+  "raw": 0.08192032242918669,
+  "source": "results/stage9_paper_numbers.json over/u_min"
+ },
+ "s9_uncorr_fail": {
+  "printed": "6",
+  "raw": 6,
+  "source": "results/stage9_scorecard.json beside/uncorrected, verdicts fails"
+ },
+ "s9_unres5": {
+  "printed": "0",
+  "raw": 0,
+  "source": "results/stage9_paper_numbers.json w/*/atleast5_54_unresolved, summed over the windows"
+ },
+ "s9_v_ca_dis": {
+  "printed": "0.058",
+  "raw": 0.05824838450634737,
+  "source": "results/stage9_paper_numbers.json P/2.a.value"
+ },
+ "s9_v_dis": {
+  "printed": "8.69",
+  "raw": 8.685323534010585,
+  "source": "results/stage9_paper_numbers.json w/discharge/v_over_cycle"
+ },
+ "s9_v_own": {
+  "printed": "2.31",
+  "raw": 2.3115332650190785,
+  "source": "results/stage9_paper_numbers.json w/throughput_own/v_over_cycle"
+ },
+ "s9_v_rep": {
+  "printed": "1.51",
+  "raw": 1.508328109642954,
+  "source": "results/stage9_paper_numbers.json w/repeated/v_over_cycle"
+ },
  "s_b": {
   "printed": "+5.15",
   "raw": 5.151909533995937,
@@ -1258,6 +1613,11 @@
   "printed": "3",
   "raw": "3",
   "source": "supplement.tex, table of the product in the nine registered modules"
+ },
+ "tabS_windows": {
+  "printed": "5",
+  "raw": "5",
+  "source": "supplement.tex, table of the windows in the nine registered modules"
  },
  "tests_labelled_aged": {
   "printed": "27",

@@ -34,16 +34,16 @@ reached at the address tried), and neither is cited.
 | SatteThis | Zenodo record and DataCite | 2026-12-21 | Concept record 10.5281/zenodo.23309130; its latest archived version is 1.6.0 (10.5281/zenodo.25112460). Version 1.7.0 (Stage 8) is on GitHub only, as the data statement says. doi.org resolves the concept DOI to an older version record. |
 | Gogoana2014 | the published PDF hosted by an author | 2026-12-21 | Volume 252, pages 8-13 confirmed; numbers read in the text (prior_work.md). |
 | Klein2017 | IOPscience (abstract and body as served) | 2026-12-21 | Volume 164, A1893-A1906 confirmed; numbers read in the text. |
-| Liu2019 | RePEc record and an open copy of the text; ScienceDirect refused | 2026-12-21 | Volume 248, 489-499 confirmed from RePEc and Crossref; the publisher page itself is not confirmed. |
+| Liu2019 | RePEc record and an open copy of the text; ScienceDirect refused; the authors' accepted manuscript, supplied by the author | 2026-12-21, 2026-12-23 | Volume 248, 489-499 confirmed from RePEc and Crossref. The PDF the author supplied on 23 December 2026 is the authors' accepted manuscript (a Word file, 23 pages): it holds the title, the authors and the 5.2 % (-7.71 to -8.11 mWh/cycle) cited, but prints no volume, pages or DOI, so it does not confirm "Applied Energy 248 (2019) 489-499". The entry is left as it is until the author reads the publisher's page; if he cannot, the paper can do without it. |
 | Devie2018 | MDPI (publisher, CC BY) | 2026-12-21 | Verified at the publisher. |
 | Baumhofer2014 | ScienceDirect abstract page | 2026-12-21 | Verified at the publisher; number read from the abstract. |
-| Dechent2021 | open published version (Oxford ORA); Wiley refused | 2026-12-21 | Volume 4, 1821-1829 confirmed on the published version; the publisher page itself is not confirmed. |
+| Dechent2021 | the publisher's PDF, supplied by the author | 2026-12-23 | Checked on the publisher's PDF supplied by the author, 23 December 2026: its pages print Batteries & Supercaps 2021, 4, 1821-1829 and doi 10.1002/batt.202100148, and the 9, 11 and 13 cells cited. (Earlier, 21 December: open published version at Oxford ORA; Wiley refused.) |
 | Ruwald2024 | ScienceDirect abstract and highlights | 2026-12-21 | Verified at the publisher; volume 104, Part A, 114427. |
 | Nikolov2024 | ScienceDirect (open access) | 2026-12-21 | Verified at the publisher; volume 623, 235334. |
 
 ## Not confirmed at the publisher's own page
 
-Dechent2021 (Oxford ORA) and Liu2019 (RePEc and an open copy). Their data are the published versions, so they are kept; the author can confirm them at the publishers' pages from a browser.
+Liu2019 only: its data come from RePEc, Crossref and the authors' accepted manuscript, none of which is the publisher's page. The author has been asked to read doi 10.1016/j.apenergy.2019.04.108 at the publisher. Dechent2021 is now checked on the publisher's PDF that the author supplied (23 December 2026).
 
 The five Nature-family references (Geslin2025, Severson2019, Attia2020, Luh2024, NaylorMarlow2024), which this
 workspace could read only through Crossref or PMC, were checked at the publishers' own pages by the main chat on

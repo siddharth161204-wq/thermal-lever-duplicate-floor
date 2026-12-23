@@ -1,5 +1,5 @@
-In nine modules temperature carries 0.011 to 1.73 % of the variance of lifetime
-Duplicate cells on one protocol differ in lifetime by 3.0 % of their mean on average
-Lifetime per kelvin: median 1.30 % of either sign at 25-40 °C, 3.58 % at 10-25 °C
-In two-cell packs held 12.5 or 25 K apart, the warmer cell aged first
-Four parallel cells sit 0.47 to 1.64 K apart, set mostly by resistance between them
+Over the repeated cycle temperature carries 0.022 to 2.89 % of lifetime variance
+The thermocouples' error alone puts the largest of those shares at 0.13 to 8.71 %
+Over the discharge alone, one cold module with resistive links reaches 28.72 %
+One band of lifetime-per-kelvin levers moves that largest share from 0.40 to 23.76 %
+With known offsets, a regression within modules would need 67 to 8,997 modules

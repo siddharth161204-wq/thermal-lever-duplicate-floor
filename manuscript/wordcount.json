@@ -1,14 +1,14 @@
 {
  "abstract": 199,
  "sections": {
-  "Introduction": 1029,
-  "Methods": 2445,
-  "Results": 1926,
-  "Discussion": 1739,
-  "Conclusions": 274
+  "Introduction": 876,
+  "Methods": 2734,
+  "Results": 2112,
+  "Discussion": 1464,
+  "Conclusions": 306
  },
- "main_text": 7413,
- "intro_last_paragraph": 412,
+ "main_text": 7492,
+ "intro_last_paragraph": 269,
  "title": 20,
  "limits": {
   "abstract": 200,

@@ -58,10 +58,12 @@ def levers():
 
 # ------------------------------------------------------------------------------------------------ Table S2
 FILES = {1: "predictions.md", 2: "predictions_stage2.md", 3: "predictions_stage3.md", 4: "predictions_stage4.md",
-         5: "predictions_stage5.md", 6: "predictions_stage6.md", 7: "predictions_stage7.md", 8: "predictions_stage8.md"}
+         5: "predictions_stage5.md", 6: "predictions_stage6.md", 7: "predictions_stage7.md", 8: "predictions_stage8.md",
+         9: "predictions_stage9.md"}
 SCORE = {1: "results/prediction_scorecard.json", 2: "results/stage2_scorecard.json", 3: "results/stage3_scorecard.json",
          4: "results/stage4_scorecard.json", 5: "results/stage5_scorecard.json", 6: "results/stage6_scorecard.json",
-         7: "results/stage7_scorecard.json", 8: "results/stage8_scorecard.json"}
+         7: "results/stage7_scorecard.json", 8: "results/stage8_scorecard.json",
+         9: "results/stage9_scorecard.json"}
 
 
 def statements(stage):
@@ -77,25 +79,27 @@ def rules(stage):
         return {r["id"]: r.get("rule", "") for r in tn.J(SCORE[7], "rows")}
     if stage == 8:
         return {r["prediction"]: r.get("rule", "") for r in tn.J(SCORE[8], "rows")}
+    if stage == 9:
+        return {k: v.get("rule", "") for k, v in tn.J(SCORE[9], "registered").items()}
     return {}
 
 
 def predictions():
     v = tn.verdicts()
     out = [r"\begingroup\small\setlength{\tabcolsep}{4pt}", r"\begin{longtable}{@{}rrp{0.66\linewidth}l@{}}",
-           r"\caption{Every registered prediction, as its stage's predictions file states it (for Stages 7 and 8 "
+           r"\caption{Every registered prediction, as its stage's predictions file states it (for Stages 7 to 9 "
            r"with the pass rule its scorecard records), and its verdict as the stage's scorecard gives it. The files "
            r"are in the repository; each stage's scorecard holds the values each verdict rests on.}"
            r"\label{tab:S-pred}\\", r"\toprule", r"Stage & No. & Prediction & Verdict \\", r"\midrule",
            r"\endfirsthead", r"\toprule Stage & No. & Prediction & Verdict \\ \midrule", r"\endhead"]
-    for s in range(1, 9):
+    for s in range(1, 10):
         st, ru = statements(s), rules(s)
         for p in sorted(v[s], key=lambda k: int(k[1:])):
             if p not in st:
                 raise SystemExit("no statement for stage %d %s in %s" % (s, p, FILES[s]))
             txt = st[p] + ((" Rule: " + ru[p]) if ru.get(p) else "")
             out.append(r"%d & %s & %s & %s \\" % (s, p, esc(txt), v[s][p]))
-        out.append(r"\midrule" if s < 8 else r"\bottomrule")
+        out.append(r"\midrule" if s < 9 else r"\bottomrule")
     out += [r"\end{longtable}", r"\endgroup"]
     return out
 
@@ -120,6 +124,33 @@ def tests():
     return out
 
 
+# ------------------------------------------------------------------------------------------------ Table S5
+def windows9():
+    M = tn.J("results/stage9_paper_numbers.json", "m")
+    rows = [("T10R0", "10", "0"), ("T10R1", "10", "1"), ("T10R3", "10", "3"), ("T25R0", "25", "0"), ("T25R1", "25", "1"),
+            ("T25R3", "25", "3"), ("T40R0", "40", "0"), ("T40R1", "40", "1"), ("T40R3", "40", "3")]
+    pc = lambda v: "0" if 100 * v < 0.0005 else f(100 * v, 3 if 100 * v < 0.1 else 2)
+    sh = lambda c: pc(c["share"]) + ("" if c["resolved"] else r"$^u$")
+    iv = lambda c: "%s to %s" % (pc(c["tc_lo"]), pc(c["tc_hi"]))
+    out = [r"\begingroup\small\setlength{\tabcolsep}{3pt}", r"\begin{longtable}{@{}rrllllrr@{}}",
+           r"\caption{The share in each of the nine registered modules (per cent) at the band's median lever and the "
+           r"registered floor, over the registered cycle, the repeated cycle and the discharge, from "
+           r"\texttt{results/stage9\_paper\_numbers.json}; $^u$: offsets not resolved, so the share is biased "
+           r"high. Beside them the repeated cycle's range from the thermocouples' error alone, its share at the "
+           r"lever measured inside packs, and the modules the design within modules needs over the repeated cycle "
+           r"and over the discharge. The discharge was computed before the predictions and is not blind.}"
+           r"\label{tab:S-windows}\\", r"\toprule",
+           r"Amb. & R & Cycle & Repeated & Discharge & Repeated, sensors & Rep., packs & $N$ rep., dis. \\",
+           r"\midrule", r"\endfirsthead", r"\endhead"]
+    for k, a, r in rows:
+        m = M[k]
+        out.append(r"%s & %s & %s & %s & %s & %s & %s & %s, %s \\" % (
+            a, r, sh(m["cycle"]), sh(m["repeated"]), sh(m["discharge"]), iv(m["repeated"]), pc(m["repeated"]["pack"]),
+            tn.fmt(m["repeated"]["median_"]["N"], "int", None), tn.fmt(m["discharge"]["median_"]["N"], "int", None)))
+    out += [r"\bottomrule", r"\end{longtable}", r"\endgroup"]
+    return out
+
+
 # ------------------------------------------------------------------------------------------------ Part 0
 def part0():
     p = os.path.join(ROOT, "results", "part0_test32.json")
@@ -140,6 +171,7 @@ def main():
     w("supp_predictions.tex", predictions())
     w("supp_tests.tex", tests())
     w("supp_part0.tex", part0())
+    w("supp_windows.tex", windows9())
     print("supplement tables written")
 
 

@@ -85,12 +85,14 @@ def verdicts():
     out[7] = {r["id"]: ("held" if r["verdict"] in ("Held", "held", "holds", True) else "failed") for r in d}
     d = J("results/stage8_scorecard.json")["rows"]
     out[8] = {r["prediction"]: ("held" if r["verdict"] == "holds" else "failed") for r in d}
+    d = J("results/stage9_scorecard.json")["registered"]
+    out[9] = {k: ("held" if v["verdict"] == "holds" else "failed") for k, v in d.items()}
     return out
 
 
 # The four groups of failures, as the Results name them (a reading of each failed prediction's subject).
 FAIL_GROUPS = {"lever": [(1, "P1"), (1, "P5"), (2, "P1"), (3, "P3"), (3, "P10"), (6, "P2"), (6, "P7"), (7, "P1")],
-               "floor": [(2, "P4"), (3, "P5"), (6, "P8"), (7, "P5")],
+               "floor": [(2, "P4"), (3, "P5"), (6, "P8"), (7, "P5"), (9, "P6")],
                "replicate": [(2, "P5"), (3, "P7"), (5, "P3"), (5, "P7")],
                "module": [(1, "P4"), (4, "P2"), (4, "P5"), (4, "P7")]}
 
@@ -422,6 +424,8 @@ N = {
     "p0_d_fresh": ("results/part0_test32.json test32/d_fresh", lambda: J(P0, "test32", "d_fresh"), "f", 4),
     "p0_verdict": ("results/part0_test32.json test32/verdict", lambda: J(P0, "test32", "verdict"), "text", None),
     "tabS_product": ("supplement.tex, table of the product in the nine registered modules", lambda: "3", "text", None),
+    "tabS_windows": ("supplement.tex, table of the windows in the nine registered modules", lambda: "5", "text", None),
+    "figS_windows": ("supplement.tex, figure of the windows", lambda: "1", "text", None),
     "secS_test32": ("supplement.tex, section on test 32", lambda: "6", "text", None),
 }
 
@@ -622,6 +626,86 @@ def v4_stage2():
     ds = [json.load(open(f)) for f in fs]
     return sum(d["levers_inside"] for d in ds), sum(d["levers"] for d in ds)
 
+
+S9P = "results/stage9_paper_numbers.json"
+
+
+def S9(*path):
+    return J(S9P, *path)
+
+
+N.update({
+    "s9_n_windows": ("results/stage9_paper_numbers.json w, windows other than the module-weighted one", lambda: len([k for k in S9("w") if not k.startswith("_") and k != "throughput_module"]), "int", None),
+    "s9_u_min": ("results/stage9_paper_numbers.json over/u_min", lambda: S9("over", "u_min"), "f", 2),
+    "s9_u_max": ("results/stage9_paper_numbers.json over/u_max", lambda: S9("over", "u_max"), "f", 2),
+    "s9_const": ("results/stage9_paper_numbers.json const_1_3977", lambda: S9("const_1_3977"), "f", 4),
+    "s9_rep_share_max": ("results/stage9_paper_numbers.json w/repeated/share_max", lambda: S9("w", "repeated", "share_max"), "pct", 2),
+    "s9_rep_share_min": ("results/stage9_paper_numbers.json w/repeated/share_min", lambda: S9("w", "repeated", "share_min"), "pct", 3),
+    "s9_dis_share_max": ("results/stage9_paper_numbers.json w/discharge/share_max", lambda: S9("w", "discharge", "share_max"), "pct", 2),
+    "s9_dis_share_min": ("results/stage9_paper_numbers.json w/discharge/share_min", lambda: S9("w", "discharge", "share_min"), "pct", 2),
+    "s9_chg_share_max": ("results/stage9_paper_numbers.json w/charges/share_max", lambda: S9("w", "charges", "share_max"), "pct", 2),
+    "s9_cyc_share_max": ("results/stage9_paper_numbers.json w/cycle/share_max", lambda: S9("w", "cycle", "share_max"), "pct", 2),
+    "s9_load_share_max": ("results/stage9_paper_numbers.json w/loaded/share_max", lambda: S9("w", "loaded", "share_max"), "pct", 2),
+    "s9_own_share_max": ("results/stage9_paper_numbers.json w/throughput_own/share_max", lambda: S9("w", "throughput_own", "share_max"), "pct", 2),
+    "s9_mod_share_max": ("results/stage9_paper_numbers.json w/throughput_module/share_max", lambda: S9("w", "throughput_module", "share_max"), "pct", 2),
+    "s9_mod_v": ("results/stage9_paper_numbers.json w/throughput_module/v_over_cycle", lambda: S9("w", "throughput_module", "v_over_cycle"), "f", 2),
+    "s9_res_cyc": ("results/stage9_paper_numbers.json w/cycle/resolved_nine", lambda: S9("w", "cycle", "resolved_nine"), "int", None),
+    "s9_res_rep": ("results/stage9_paper_numbers.json w/repeated/resolved_nine", lambda: S9("w", "repeated", "resolved_nine"), "int", None),
+    "s9_res_dis": ("results/stage9_paper_numbers.json w/discharge/resolved_nine", lambda: S9("w", "discharge", "resolved_nine"), "int", None),
+    "s9_res_load": ("results/stage9_paper_numbers.json w/loaded/resolved_nine", lambda: S9("w", "loaded", "resolved_nine"), "int", None),
+    "s9_res_own": ("results/stage9_paper_numbers.json w/throughput_own/resolved_nine", lambda: S9("w", "throughput_own", "resolved_nine"), "int", None),
+    "s9_v_rep": ("results/stage9_paper_numbers.json w/repeated/v_over_cycle", lambda: S9("w", "repeated", "v_over_cycle"), "f", 2),
+    "s9_v_own": ("results/stage9_paper_numbers.json w/throughput_own/v_over_cycle", lambda: S9("w", "throughput_own", "v_over_cycle"), "f", 2),
+    "s9_v_dis": ("results/stage9_paper_numbers.json w/discharge/v_over_cycle", lambda: S9("w", "discharge", "v_over_cycle"), "f", 2),
+    "s9_v_ca_dis": ("results/stage9_paper_numbers.json P/2.a.value", lambda: S9("P", "2.a.value"), "f", 3),
+    "s9_same_warm": ("results/stage9_paper_numbers.json P/2.b.count", lambda: S9("P", "2.b.count"), "int", None),
+    "s9_tc_lo": ("results/stage9_paper_numbers.json m/T10R3/repeated/tc_lo", lambda: S9("m", "T10R3", "repeated", "tc_lo"), "pct", 2),
+    "s9_tc_hi": ("results/stage9_paper_numbers.json m/T10R3/repeated/tc_hi", lambda: S9("m", "T10R3", "repeated", "tc_hi"), "pct", 2),
+    "s9_tc_dis_lo": ("results/stage9_paper_numbers.json m/T10R3/discharge/tc_lo", lambda: S9("m", "T10R3", "discharge", "tc_lo"), "pct", 2),
+    "s9_tc_dis_hi": ("results/stage9_paper_numbers.json m/T10R3/discharge/tc_hi", lambda: S9("m", "T10R3", "discharge", "tc_hi"), "pct", 2),
+    "s9_rep_lo": ("results/stage9_paper_numbers.json w/repeated/lo_max", lambda: S9("w", "repeated", "lo_max"), "pct", 2),
+    "s9_rep_hi": ("results/stage9_paper_numbers.json w/repeated/hi_max", lambda: S9("w", "repeated", "hi_max"), "pct", 2),
+    "s9_rep_kit": ("results/stage9_paper_numbers.json w/repeated/KIT_max", lambda: S9("w", "repeated", "KIT_max"), "pct", 2),
+    "s9_rep_small": ("results/stage9_paper_numbers.json w/repeated/small_max", lambda: S9("w", "repeated", "small_max"), "pct", 2),
+    "s9_rep_large": ("results/stage9_paper_numbers.json w/repeated/large_max", lambda: S9("w", "repeated", "large_max"), "pct", 2),
+    "s9_rep_pack": ("results/stage9_paper_numbers.json w/repeated/pack_max", lambda: S9("w", "repeated", "pack_max"), "pct", 2),
+    "s9_dis_pack": ("results/stage9_paper_numbers.json w/discharge/pack_max", lambda: S9("w", "discharge", "pack_max"), "pct", 2),
+    "s9_load_lo": ("results/stage9_paper_numbers.json w/loaded/lo_max", lambda: S9("w", "loaded", "lo_max"), "pct", 2),
+    "s9_rep_N_min": ("results/stage9_paper_numbers.json w/repeated/median_/N_min", lambda: S9("w", "repeated", "median_", "N_min"), "int", None),
+    "s9_rep_N_max": ("results/stage9_paper_numbers.json w/repeated/median_/N_max", lambda: S9("w", "repeated", "median_", "N_max"), "int", None),
+    "s9_dis_N_min": ("results/stage9_paper_numbers.json w/discharge/median_/N_min", lambda: S9("w", "discharge", "median_", "N_min"), "int", None),
+    "s9_dis_N_max": ("results/stage9_paper_numbers.json w/discharge/median_/N_max", lambda: S9("w", "discharge", "median_", "N_max"), "int", None),
+    "s9_rep_pm_min": ("results/stage9_paper_numbers.json w/repeated/median_/pair_modules_min", lambda: S9("w", "repeated", "median_", "pair_modules_min"), "int", None),
+    "s9_rep_pm_max": ("results/stage9_paper_numbers.json w/repeated/median_/pair_modules_max", lambda: S9("w", "repeated", "median_", "pair_modules_max"), "int", None),
+    "s9_ratio_min": ("results/stage9_paper_numbers.json over/ratio_min_repeated", lambda: S9("over", "ratio_min_repeated"), "int", None),
+    "s9_atl5_rep": ("results/stage9_paper_numbers.json w/repeated/atleast5_54", lambda: S9("w", "repeated", "atleast5_54"), "int", None),
+    "s9_atl5_dis": ("results/stage9_paper_numbers.json w/discharge/atleast5_54", lambda: S9("w", "discharge", "atleast5_54"), "int", None),
+    "s9_atl5_cyc": ("results/stage9_paper_numbers.json w/cycle/atleast5_54", lambda: S9("w", "cycle", "atleast5_54"), "int", None),
+    "s9_atl5_own": ("results/stage9_paper_numbers.json w/throughput_own/atleast5_54", lambda: S9("w", "throughput_own", "atleast5_54"), "int", None),
+    "s9_floor_rms": ("results/stage9_paper_numbers.json floor/point/rms", lambda: S9("floor", "point", "rms"), "pct", 2),
+    "s9_floor_rms_lo": ("results/stage9_paper_numbers.json floor/bootstrap/ci95/rms/0", lambda: S9("floor", "bootstrap", "ci95", "rms", "0"), "pct", 2),
+    "s9_floor_rms_hi": ("results/stage9_paper_numbers.json floor/bootstrap/ci95/rms/1", lambda: S9("floor", "bootstrap", "ci95", "rms", "1"), "pct", 2),
+    "s9_floor_ratio": ("results/stage9_paper_numbers.json floor/shape_D61/sd_e_over_measured_rms", lambda: S9("floor", "shape_D61", "sd_e_over_measured_rms"), "f", 2),
+    "s9_compared": ("results/stage9_paper_numbers.json compare/total", lambda: S9("compare", "total"), "int", None),
+    "s9_cmp_failed": ("results/stage9_paper_numbers.json compare/failed", lambda: S9("compare", "failed"), "int", None),
+    "s9_p8_pow_6": ("results/stage9_paper_numbers.json P/8.a.M1_NMC_Unaged_R3_T10.discharge.value", lambda: S9("P", "8.a.M1_NMC_Unaged_R3_T10.discharge.value"), "f", 4),
+    "s9_pow_min": ("results/stage9_paper_numbers.json over/power_min", lambda: S9("over", "power_min"), "f", 3),
+    "s9_pow_max": ("results/stage9_paper_numbers.json over/power_max", lambda: S9("over", "power_max"), "f", 3),
+    "s9_pow_n": ("results/stage9_paper_numbers.json over/power_n", lambda: S9("over", "power_n"), "int", None),
+    "s9_tc5_rep": ("results/stage9_paper_numbers.json w/repeated/tc_reaches5_nine", lambda: S9("w", "repeated", "tc_reaches5_nine"), "int", None),
+    "s9_res_rep54": ("results/stage9_paper_numbers.json w/repeated/resolved_54", lambda: S9("w", "repeated", "resolved_54"), "int", None),
+    "s9_res_cyc54": ("results/stage9_paper_numbers.json w/cycle/resolved_54", lambda: S9("w", "cycle", "resolved_54"), "int", None),
+    "s9_res_dis54": ("results/stage9_paper_numbers.json w/discharge/resolved_54", lambda: S9("w", "discharge", "resolved_54"), "int", None),
+    "s9_uncorr_fail": ("results/stage9_scorecard.json beside/uncorrected, verdicts fails", lambda: sum(1 for v in J("results/stage9_scorecard.json", "beside", "uncorrected").values() if isinstance(v, dict) and v.get("verdict") == "fails"), "int", None),
+    "s9_rep_l54": ("results/stage9_paper_numbers.json w/repeated/largest54", lambda: S9("w", "repeated", "largest54"), "pct", 2),
+    "s9_dis_l54": ("results/stage9_paper_numbers.json w/discharge/largest54", lambda: S9("w", "discharge", "largest54"), "pct", 2),
+    "s9_not10": ("results/stage9_paper_numbers.json w/*/atleast5_54_not10C, summed over the windows", lambda: sum(v["atleast5_54_not10C"] for k, v in S9("w").items() if not k.startswith("_")), "int", None),
+    "s9_unres5": ("results/stage9_paper_numbers.json w/*/atleast5_54_unresolved, summed over the windows", lambda: sum(v["atleast5_54_unresolved"] for k, v in S9("w").items() if not k.startswith("_")), "int", None),
+    "s9_n_pred": ("results/stage9_scorecard.json registered, count", lambda: len(verdicts()[9]), "int", None),
+    "s9_n_held": ("the same, held", lambda: sum(1 for x in verdicts()[9].values() if x == "held"), "int", None),
+    "s9_n_failed": ("the same, failed", lambda: sum(1 for x in verdicts()[9].values() if x == "failed"), "int", None),
+    "n_stages": ("the stages of verdicts()", lambda: len(verdicts()), "int", None),
+})
 
 def build():
     out, tex = {}, []

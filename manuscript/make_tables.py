@@ -57,7 +57,7 @@ def t1():
         (r"Parallel modules \cite{Piombo2024dib,Piombo2024est,PiomboData}",
          r"four 21700 cells in parallel (NMC, NCA or mixed); %s tests at 10, 25, 40\,\textdegree C and 0, 1, "
          r"3\,m$\Omega$" % P("n_tests"),
-         r"measured spread between and inside cells; no lifetime", r"CC BY 4.0"),
+         r"measured spread between cells, modelled inside a cell; no lifetime", r"CC BY 4.0"),
     ]
     L = [r"\begin{table}[p]", r"\centering\small",
          r"\caption{The six datasets: what each holds and what it gives. None is redistributed; every value derived "
@@ -178,7 +178,8 @@ STAGES = [(1, "predictions.md", r"Do published ageing laws need more than a modu
           (5, "predictions_stage5.md", r"The lever within replicate sets"),
           (6, "predictions_stage6.md", r"The lever within and between fast-charging policies"),
           (7, "predictions_stage7.md", r"The lever inside packs held apart"),
-          (8, "predictions_stage8.md", r"The spread measured in parallel modules, and what it does to lifetime")]
+          (8, "predictions_stage8.md", r"The spread measured in parallel modules, and what it does to lifetime"),
+          (9, "predictions_stage9.md", r"The share against the averaging window, the resolution, the floor and the lever, and a design within modules")]
 
 
 def t5():
@@ -203,11 +204,42 @@ def t5():
     return L
 
 
+WINDOWS = [("cycle", "The cycle (registered)"), ("charge_after", "The charge after the discharge"),
+           ("charges", "Both charges"), ("loaded", "The loaded part"), ("repeated", "The repeated cycle"),
+           ("throughput_own", "The cycle by the cell's own current"), ("discharge", "The discharge")]
+
+
+def t6():
+    """The share against the averaging window (results/stage9_paper_numbers.json, w)."""
+    W = tn.J("results/stage9_paper_numbers.json", "w")
+    f = lambda v, d: tn.fmt(v, "f", d)
+    pc = lambda v: tn.fmt(v, "pct", 3 if v < 0.001 else 2)
+    L = [r"\begin{table}[p]", r"\centering\small",
+         r"\caption{The share against the averaging window, in the nine registered modules and in all %s module tests, "
+         r"at each band's median lever and the dynamic-cycling floor. sd: the standard deviation of the four offsets; "
+         r"resolved: the offsets' standard deviation exceeds %s times its error; $v_T$ ratio: the median over the %s "
+         r"tests of the window's variance of the offsets over the registered cycle's; at or above 5\,\%%: modules "
+         r"whose share reaches 5\,\%%; last column: the largest share in the nine under the lever measured inside packs. "
+         r"The discharge was computed from committed tables before the predictions and is not blind.}"
+         % (P("n_tests"), P("s9_const"), P("n_tests")),
+         r"\label{tab:windows}", r"\setlength{\tabcolsep}{3pt}",
+         r"\begin{tabular}{@{}p{0.2\linewidth}>{\centering\arraybackslash}p{0.11\linewidth}>{\centering\arraybackslash}p{0.11\linewidth}>{\centering\arraybackslash}p{0.11\linewidth}>{\centering\arraybackslash}p{0.11\linewidth}>{\centering\arraybackslash}p{0.11\linewidth}>{\centering\arraybackslash}p{0.11\linewidth}@{}}", r"\toprule",
+         r"Window & sd in the nine (K) & Resolved, 9 / %s & $v_T$ ratio & Share in the nine (\%%) & $\geq$ 5\,\%%, 9 / %s & At the pack lever (\%%) \\"
+         % (P("n_tests"), P("n_tests")), r"\midrule"]
+    for k, name in WINDOWS:
+        w = W[k]
+        L.append(r"%s & %s to %s & %d / %d & %s & %s to %s & %d / %d & %s \\" % (
+            name, f(w["sd_min"], 3), f(w["sd_max"], 3), w["resolved_nine"], w["resolved_54"], f(w["v_over_cycle"], 2),
+            pc(w["share_min"]), pc(w["share_max"]), w["atleast5_nine"], w["atleast5_54"], pc(w["pack_max"])))
+    L += [r"\bottomrule", r"\end{tabular}", r"\end{table}"]
+    return L
+
+
 def main():
     PR.update(tn.build())
     head = ["% written by manuscript/make_tables.py; do not edit"]
     out = list(head)
-    for t in (t1, t2, t3, t5):
+    for t in (t1, t2, t3, t5, t6):
         out += t() + [""]
     open(os.path.join(HERE, "tables.tex"), "w", encoding="utf-8").write("\n".join(out) + "\n")
     sup = head + t4()
