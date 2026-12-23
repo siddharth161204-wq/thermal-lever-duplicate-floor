@@ -13,9 +13,9 @@ the new front before any push.
 
 Why the first stays preferred: the answer now has a window, a sensor range and a lever band attached, and a title cannot carry all three; the question with "how much" lets the abstract give the answer first. The second states the answer for the repeated cycle at the band's median lever (0.022 to 2.89 % in the nine registered modules) and says the window matters; it would read as too strong for the discharge (28.72 % in one module) and under the band's steepest lever (23.76 %). The earlier second title, "Temperature explains little of the lifetime divergence between parallel lithium-ion cells at the spreads measured in four-cell modules", is dropped, because over the discharge one registered module passes 5 % and "little" no longer holds for every window.
 
-## Abstract (199 words by manuscript/wordcount.py)
+## Abstract (199 words counted by white space, as a word processor counts, 193 by the brief's rule; manuscript/wordcount.py gives both)
 
-How much of the lifetime divergence between parallel lithium-ion cells can their temperature differences carry? On six public datasets, under 73 predictions committed before analysis, the answer is a small share that varies with the window over which a cell's temperature is averaged. In nine registered four-cell modules at the median lever (lifetime change per kelvin), the largest share of the variance of log-lifetime within a module is 2.89 % over the repeated cycle of discharge, rest and charge, named beforehand (0.13 to 8.71 % within the thermocouples' error), 1.73 % over the whole test and 28.72 % over the discharge alone, at 10 ° C with high resistance between cells. Most shares are biased high by sensor error, and one band of levers moves the repeated cycle's largest share from 0.40 to 23.76 %. Behind them, duplicate cells differ in lifetime by 3.0 % on average; levers take both signs between 25 and 40 ° C and mostly shorten colder cells' lives between 10 and 25 ° C; and inside two-cell packs held apart in temperature the warmer cell aged first. Each condition ran once, on surface temperatures, with levers from other cells. Of the 73 predictions, 50 held, 21 failed and 2 could not be scored.
+How much of the lifetime divergence between parallel lithium-ion cells can their temperature differences carry? On six public datasets, under 73 predictions committed before analysis, the answer is a small share that varies with the window over which a cell's temperature is averaged. In nine registered four-cell modules at the median lever (lifetime change per kelvin), the largest share of the variance of log-lifetime within a module is 2.89 % over the repeated cycle of discharge, rest and charge, named beforehand (0.13 to 8.71 % within the thermocouples' error), 1.73 % over the whole test and 28.72 % over the discharge alone, at 10 ° C with high resistance between cells. Most shares are biased high by sensor error, and one band of levers moves the repeated cycle's largest share from 0.40 to 23.76 %. Duplicate cells differ in lifetime by 3.0 % on average; levers take both signs between 25 and 40 ° C and mostly shorten colder cells' lives between 10 and 25 ° C; inside two-cell packs held apart in temperature the warmer cell aged first. Each condition ran once, on surface temperatures, with levers from other cells. Of the 73, 50 held, 21 failed and 2 were unscored.
 
 ## Highlights (each at most 85 characters)
 
@@ -39,7 +39,7 @@ Dear Editor,
 
 Please consider the enclosed manuscript, "How much of the lifetime divergence between parallel lithium-ion cells can temperature explain? A registered analysis of six public datasets", as a research article.
 
-Cells connected in parallel drift apart in lifetime, and temperature differences between them are often blamed. We find that temperature carries a small share of it, which depends on the window over which a cell's temperature is averaged. In nine registered four-cell modules at the median lever, temperature carries at most 2.89 % of the variance of lifetime over the repeated cycle, the window named beforehand, and 28.72 % over the discharge alone in one cold, resistive module; most shares are upper estimates, as most offsets lie below what the thermocouples resolve. The answer rests on the lifetime scatter between identical cells, the lifetime change per kelvin and the temperature spread between parallel cells, all measured on public data.
+Cells connected in parallel drift apart in lifetime, and temperature differences between them are often blamed. We find that temperature carries a small share of it, which depends on the window over which a cell's temperature is averaged. In nine registered four-cell modules at the median lever, temperature carries at most 2.89 % of the variance of lifetime over the repeated cycle, the window named beforehand, and 28.72 % over the discharge alone in one cold, resistive module; most shares are biased high, as most offsets lie below what the thermocouples resolve. The answer rests on the lifetime scatter between identical cells, the lifetime change per kelvin and the temperature spread between parallel cells, all measured on public data.
 
 Every prediction was committed to a public repository before its analysis, and those that failed are reported beside those that held. All code, results and records are open.
 
@@ -54,10 +54,10 @@ siddharth161204@gmail.com
 
 ## Size
 
-Main text 7,492 words by manuscript/wordcount.py against the 7,500 limit (cut in the brief's order: the Stage 6
+Main text 7,492 words by manuscript/wordcount.py's rule (a word holds a letter or digit) against the 7,500 limit, and 7,615 counted by white space as a word processor counts, each per cent sign a word; not cut further, as the coordinator asked (cut in the brief's order: the Stage 6
 interval detail, the Sandia check spacing, the Stage 1 network's brackets, then shorter Limits, literature and
-calibration paragraphs, and two side results moved to Section S4); abstract 199 of 200. Eight main figures; five main
-tables (Table 5, the share against the window, is new). Main PDF 31 pages, supplement 19 (Table S5 and Fig. S1 new).
+calibration paragraphs, and two side results moved to Section S4); abstract 199 of 200 by white space (193 by the brief's rule). Eight main figures; five main
+tables (Table 5, the share against the window, is new). Main PDF 31 pages, supplement 20 (Table S5 and Fig. S1 new).
 manuscript/numbers_check.log is empty.
 
 ## Stage 9 in the paper

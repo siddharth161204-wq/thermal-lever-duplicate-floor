@@ -1,5 +1,6 @@
 {
- "abstract": 199,
+ "abstract": 193,
+ "abstract_white_space": 199,
  "sections": {
   "Introduction": 876,
   "Methods": 2734,
@@ -8,6 +9,7 @@
   "Conclusions": 306
  },
  "main_text": 7492,
+ "main_text_white_space": 7615,
  "intro_last_paragraph": 269,
  "title": 20,
  "limits": {
