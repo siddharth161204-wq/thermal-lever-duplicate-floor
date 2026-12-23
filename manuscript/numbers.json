@@ -1289,6 +1289,16 @@
   "raw": 0,
   "source": "results/stage9_paper_numbers.json w/*/atleast5_54_not10C, summed over the windows"
  },
+ "s9_other8_max": {
+  "printed": "2.85",
+  "raw": 0.028546394457861234,
+  "source": "stage9_paper_numbers m, the eight registered modules other than T10R3, largest share over the seven windows"
+ },
+ "s9_other8_tchi": {
+  "printed": "11.58",
+  "raw": 0.11584666664343209,
+  "source": "the same, largest upper end of the thermocouples' range"
+ },
  "s9_own_share_max": {
   "printed": "6.61",
   "raw": 0.06612301419874984,
@@ -1313,6 +1323,31 @@
   "printed": "142",
   "raw": 142,
   "source": "results/stage9_paper_numbers.json over/power_n"
+ },
+ "s9_r3_dis_pm": {
+  "printed": "130",
+  "raw": 130,
+  "source": "stage9_paper_numbers m/T10R3/discharge/median_/pair_modules"
+ },
+ "s9_r3_max_1": {
+  "printed": "28.7",
+  "raw": 0.28724206809047886,
+  "source": "stage9_paper_numbers m/T10R3/discharge/share, to one decimal"
+ },
+ "s9_r3_min": {
+  "printed": "0.80",
+  "raw": 0.008017487389837966,
+  "source": "stage9_paper_numbers m/T10R3, smallest share over the seven windows"
+ },
+ "s9_r3_min_1": {
+  "printed": "0.8",
+  "raw": 0.008017487389837966,
+  "source": "the same, to one decimal"
+ },
+ "s9_r3_pack": {
+  "printed": "6.20",
+  "raw": 0.06197809403222563,
+  "source": "stage9_paper_numbers m/T10R3/repeated/pack"
  },
  "s9_ratio_min": {
   "printed": "248",
@@ -1429,6 +1464,11 @@
   "raw": 47,
   "source": "results/stage9_paper_numbers.json P/2.b.count"
  },
+ "s9_t25r3_dis_N": {
+  "printed": "68",
+  "raw": 68,
+  "source": "stage9_paper_numbers m/T25R3/discharge/median_/N"
+ },
  "s9_tc5_rep": {
   "printed": "2",
   "raw": 2,
@@ -1493,6 +1533,16 @@
   "printed": "1.51",
   "raw": 1.508328109642954,
   "source": "results/stage9_paper_numbers.json w/repeated/v_over_cycle"
+ },
+ "s9_warm_rep_N_max": {
+  "printed": "8,997",
+  "raw": 8997,
+  "source": "the same, largest N"
+ },
+ "s9_warm_rep_N_min": {
+  "printed": "483",
+  "raw": 483,
+  "source": "stage9_paper_numbers m, modules at 25 and 40 C, repeated cycle, smallest N"
  },
  "s_b": {
   "printed": "+5.15",
@@ -1635,8 +1685,8 @@
   "source": "the same, tests holding both"
  },
  "title": {
-  "printed": "How much of the lifetime divergence between parallel lithium-ion cells can temperature explain? A registered analysis of six public datasets",
-  "raw": "How much of the lifetime divergence between parallel lithium-ion cells can temperature explain? A registered analysis of six public datasets",
+  "printed": "How much of the lifetime divergence between parallel lithium-ion cells can temperature explain? An estimate from six public datasets",
+  "raw": "How much of the lifetime divergence between parallel lithium-ion cells can temperature explain? An estimate from six public datasets",
   "source": "manuscript/titles.md, first title"
  },
  "warm_excl": {

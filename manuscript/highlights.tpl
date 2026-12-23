@@ -1,5 +1,5 @@
-Over the repeated cycle temperature carries {s9_rep_share_min} to {s9_rep_share_max} % of lifetime variance
-The thermocouples' error alone puts the largest of those shares at {s9_tc_lo} to {s9_tc_hi} %
-Over the discharge alone, one cold module with resistive links reaches {s9_dis_share_max} %
-One band of lifetime-per-kelvin levers moves that largest share from {s9_rep_small} to {s9_rep_large} %
-With known offsets, a regression within modules would need {s9_rep_N_min} to {s9_rep_N_max} modules
+In eight of nine modules temperature carries under 3 % of lifetime variance
+In a cold, resistive module it runs from {s9_r3_min_1} to {s9_r3_max_1} % with the averaging window
+Nothing in this analysis of six public datasets says which window ageing follows
+A regression within modules could detect that share with {s9_dis_N_min} to {s9_rep_N_min} such modules
+Duplicate cells on one protocol differ in lifetime by {floorG_mean_pct} % on average

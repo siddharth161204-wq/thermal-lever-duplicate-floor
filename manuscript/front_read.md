@@ -145,3 +145,11 @@ A fresh agent that had seen no drafting read only the title, the highlights, the
 5. Suggestions: verdict in highlight 1; define the lever; move the lever band into the abstract; make the pack statement agree; fix the verb and round the shares.
 
 Changed: the abstract defines the lever and the repeated cycle, gives the lever band and drops the module count; "upper estimates" is replaced by "biased high"; the floor highlight is replaced by the lever band; the missing verb is fixed; the 3 mOhm is named as the resistance between cells. Not changed: the shares keep the digits their results files print, because every number is traced to the printed value; the order of the three defining quantities stays in the paragraph before.
+
+## Cold reader of the author's front, 23 December 2026 (D140)
+
+A separate agent that had seen nothing else read only the title, the abstract and the highlights and answered in three lines, word for word; nothing was changed on their account:
+
+1. The paper estimates, using six public datasets and 73 pre-registered predictions, that measured temperature differences explain only a small part of the lifetime divergence between parallel lithium-ion cells.
+2. The share is under 3 % in eight of nine four-cell modules, whatever the averaging window, but in the ninth, a cold, resistive module, it ranges from 0.8 % to 28.7 % depending on the window, and the authors cannot say which window ageing actually follows.
+3. Yes: the question matters for pack design, and the pre-registration and plain reporting of failed predictions are good reasons to review it, although the single runs per condition and the borrowed levers will draw hard questions from referees.

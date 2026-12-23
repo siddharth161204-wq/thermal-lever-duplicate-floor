@@ -634,6 +634,13 @@ def S9(*path):
     return J(S9P, *path)
 
 
+S9W = ("cycle", "charge_after", "charges", "loaded", "repeated", "throughput_own", "discharge")
+
+
+def S9M():
+    return [k for k in S9("m") if not k.startswith("_")]
+
+
 N.update({
     "s9_n_windows": ("results/stage9_paper_numbers.json w, windows other than the module-weighted one", lambda: len([k for k in S9("w") if not k.startswith("_") and k != "throughput_module"]), "int", None),
     "s9_u_min": ("results/stage9_paper_numbers.json over/u_min", lambda: S9("over", "u_min"), "f", 2),
@@ -701,6 +708,16 @@ N.update({
     "s9_dis_l54": ("results/stage9_paper_numbers.json w/discharge/largest54", lambda: S9("w", "discharge", "largest54"), "pct", 2),
     "s9_not10": ("results/stage9_paper_numbers.json w/*/atleast5_54_not10C, summed over the windows", lambda: sum(v["atleast5_54_not10C"] for k, v in S9("w").items() if not k.startswith("_")), "int", None),
     "s9_unres5": ("results/stage9_paper_numbers.json w/*/atleast5_54_unresolved, summed over the windows", lambda: sum(v["atleast5_54_unresolved"] for k, v in S9("w").items() if not k.startswith("_")), "int", None),
+    "s9_other8_max": ("stage9_paper_numbers m, the eight registered modules other than T10R3, largest share over the seven windows", lambda: max(S9("m", k, w, "share") for k in S9M() if k != "T10R3" for w in S9W), "pct", 2),
+    "s9_other8_tchi": ("the same, largest upper end of the thermocouples' range", lambda: max(S9("m", k, w, "tc_hi") for k in S9M() if k != "T10R3" for w in S9W), "pct", 2),
+    "s9_r3_min": ("stage9_paper_numbers m/T10R3, smallest share over the seven windows", lambda: min(S9("m", "T10R3", w, "share") for w in S9W), "pct", 2),
+    "s9_r3_min_1": ("the same, to one decimal", lambda: min(S9("m", "T10R3", w, "share") for w in S9W), "pct", 1),
+    "s9_r3_max_1": ("stage9_paper_numbers m/T10R3/discharge/share, to one decimal", lambda: S9("m", "T10R3", "discharge", "share"), "pct", 1),
+    "s9_r3_pack": ("stage9_paper_numbers m/T10R3/repeated/pack", lambda: S9("m", "T10R3", "repeated", "pack"), "pct", 2),
+    "s9_r3_dis_pm": ("stage9_paper_numbers m/T10R3/discharge/median_/pair_modules", lambda: S9("m", "T10R3", "discharge", "median_", "pair_modules"), "int", None),
+    "s9_warm_rep_N_min": ("stage9_paper_numbers m, modules at 25 and 40 C, repeated cycle, smallest N", lambda: min(S9("m", k, "repeated", "median_", "N") for k in S9M() if k[1:3] in ("25", "40")), "int", None),
+    "s9_warm_rep_N_max": ("the same, largest N", lambda: max(S9("m", k, "repeated", "median_", "N") for k in S9M() if k[1:3] in ("25", "40")), "int", None),
+    "s9_t25r3_dis_N": ("stage9_paper_numbers m/T25R3/discharge/median_/N", lambda: S9("m", "T25R3", "discharge", "median_", "N"), "int", None),
     "s9_n_pred": ("results/stage9_scorecard.json registered, count", lambda: len(verdicts()[9]), "int", None),
     "s9_n_held": ("the same, held", lambda: sum(1 for x in verdicts()[9].values() if x == "held"), "int", None),
     "s9_n_failed": ("the same, failed", lambda: sum(1 for x in verdicts()[9].values() if x == "failed"), "int", None),

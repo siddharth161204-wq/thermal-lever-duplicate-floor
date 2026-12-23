@@ -1,17 +1,17 @@
 {
- "abstract": 193,
- "abstract_white_space": 199,
+ "abstract": 194,
+ "abstract_white_space": 200,
  "sections": {
-  "Introduction": 876,
+  "Introduction": 830,
   "Methods": 2734,
-  "Results": 2112,
-  "Discussion": 1464,
+  "Results": 2220,
+  "Discussion": 1381,
   "Conclusions": 306
  },
- "main_text": 7492,
- "main_text_white_space": 7615,
- "intro_last_paragraph": 269,
- "title": 20,
+ "main_text": 7471,
+ "main_text_white_space": 7598,
+ "intro_last_paragraph": 223,
+ "title": 19,
  "limits": {
   "abstract": 200,
   "main_text": 7500,

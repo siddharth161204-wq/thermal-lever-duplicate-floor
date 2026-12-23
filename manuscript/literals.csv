@@ -64,7 +64,6 @@ main.tex,2,divergences at 2C,predictions_stage4.md,"At 35 C ambient and 2C, the 
 main.tex,1,KIT floor at 1C in 10 ° C air,results/stage4_scorecard.json,"""1C h 5"": true"
 main.tex,10,KIT floor at 1C in 10 ° C air,predictions_stage4.md,at 10 C ambient only 2C does
 main.tex,10,pairs at 10 ° C; against the KIT floor,DECISIONS.md,"the cold chamber (10 C, every lever of the cold band)"
-main.tex,35;2,"design at 35 ° C, pairs at 2 K",DECISIONS.md,"the warm chamber (35 C, every lever of the warm band) and the cold chamber (10 C, every lever of the cold band), at dT = 2 and 5 K"
 main.tex,48,the worst of 48 cells,manuscript/prior_work.md,| 48 cells;
 main.tex,9;13,found 9 to 13 cells,manuscript/prior_work.md,"9, 11 and 13 cells"
 main.tex,0.7;11,0.7 K that Gogoana et al.\ measured between two parallel cells of another type under a current imbalance of 11 %,manuscript/prior_work.md,an 11 % difference in current led to a 0.7 C difference in temperature
@@ -182,23 +181,15 @@ figures.tex,30,53 and 30),results/stage8_tests.csv,"30,M1_NMC_Unaged_R0_T40"
 supplement.tex,1,D57 and D107 (1),DECISIONS.md,D107. Part C. (1)
 make_figures.py,25,"held 25 K apart, warmer at B2",README.md,by 25 K with the warmer cell at position B2
 make_figures.py,25,"held 25 K apart, warmer at B1",README.md,by 25 K with the warmer cell at position B2
-main.tex,10;3,in one module at 10 ° C and 3 m$\Omega$. Most offsets lie,stage9_state.md,"10 C, 3 mOhm"
 main.tex,25;40;10;25,"% per K from 25 to 40 ° C, and % per K from 10 to 25 ° C.",DECISIONS.md,25 to 40 and 10 to 25 C
 main.tex,95,(95 % bootstrap interval to %),DECISIONS.md,"percentile interval, 95 %"
 main.tex,3;1;5;80;1.96;1,"tested by $t$ with $3N-1$ degrees of freedom, two-sided at 5 %, and $N$ is the smallest number whose power reaches 80 %. For large $N$ it is about $1.96(1-",DECISIONS.md,"tested by t with 3N - 1 degrees of freedom, two-sided at 5 %. N is the smallest whose noncentral t power reaches 0.80. For large N it is 1.96 (1 - share)"
 main.tex,1;1.67,all six charged at 1C or 1.67C.,README.md,1.67/1.00C
-main.tex,0.471;1,Offsets spread evenly over the 0.471 K that a published model simulated between four LG M50T cells at 1C,manuscript/prior_work.md,0.471 C at 25 C
-main.tex,10;3,each in the module at 10 ° C and 3 m$\Omega$; over the repeated,stage9_state.md,"10 C, 3 mOhm"
-main.tex,10;3,In the module at 10 ° C and 3 m$\Omega$ the repeated cycle's,stage9_state.md,"10 C, 3 mOhm"
 main.tex,5,test reaches 5 % over the registered cycle,stage9_state.md,at or above 5 %
 main.tex,10,all at 10 ° C and all with resolved offsets,stage9_state.md,all at 10 C
-main.tex,25;0,then in the module at 25 ° C and 0 m$\Omega$,stage9_state.md,25 C and 0 mOhm
 main.tex,5,share passed 5 % in one module,stage9_state.md,passes 5 % in one module (5.62 %)
 main.tex,0.80;0.90;0.75;0.85,0.80 to 0.90 in place of 0.75 to 0.85,DECISIONS.md,"between 0.75 and 0.85 in the three cases that need 113, 17,270 and 644 modules, and between 0.80 and 0.90"
 main.tex,0.834,power there is already 0.834,DECISIONS.md,the formula's power is already 0.834
-main.tex,25;40,in 25 and 40 ° C air the measured offsets,README.md,"0, 10, 25 and 40"
-main.tex,5,no test there reaches 5 % in any window,stage9_state.md,at or above 5 %
-main.tex,10;3,coincide in the module at 10 ° C and 3 m$\Omega$:,stage9_state.md,"10 C, 3 mOhm"
 main.tex,"15;18650;25;2.8;1,000","15 LG C2 18650 cells cycled together at 25 ° C to spread with a standard deviation of 2.8 % after 1,000 cycles",manuscript/prior_work.md,"15 LG C2 18650 cells cycled together at 25 C; C/5 capacity standard deviation 2.8 % after 1,000 cycles"
 main.tex,48;25;55,between 48 NCA/Gr-SiO$ $ cells to depend on temperature from 25 to 55 ° C,manuscript/prior_work.md,"48 NCA/Gr-SiOx cells at six temperatures, 25 to 55 C"
 main.tex,2,pouch cells at 2C at the plates',DECISIONS.md,2C cycling
@@ -224,17 +215,33 @@ make_tables.py,5,"$\geq$ 5 %%, 9 / %s",stage9_state.md,at or above 5 %
 supplement.tex,5;10;25,"convection coefficients of 5, 10 and 25 W",README.md,"h = 5, 10 and 25"
 supplement.tex,90;200;60,"prints a first rest of 90 min, a hold until 200 mA and a rest of 60 min",inputs/piombo2024/SOURCES.md,"a rest of 90 min, a charge at C/3 to 4.2 V held until 200 mA, a rest of 30 min, a discharge at 0.75C to 2.5 V, a rest of 60 min"
 main.tex,0.05,changes by less than 0.05 K over those ten minutes,DECISIONS.md,The tolerance is 0.05 K over the ten minutes
-main.tex,10,at 10 ° C with high resistance between cells,stage9_state.md,"10 C, 3 mOhm"
 supplement.tex,35,"in air at 35, 25 and 10 ° C",results/stage4_paper_numbers.json,35 C C/4
 supplement.tex,25,"in air at 35, 25 and 10 ° C",results/stage4_paper_numbers.json,25 C C/4
 supplement.tex,10,"in air at 35, 25 and 10 ° C",results/stage4_paper_numbers.json,10 C C/4
 main.tex,95,within the 95 % region of the errors,DECISIONS.md,within the 95 % ball of the errors
 main.tex,1,"terminals, position 1, carries",DECISIONS.md,position 1
 main.tex,25,the 25 ° C modules take the warm band,DECISIONS.md,for 25 and 40 °C
-main.tex,10;3,in a module at 10 ° C and 3 m$\Omega$. Over all,stage9_state.md,"10 C, 3 mOhm"
-main.tex,5;10,"reach 5 % over the discharge, all at 10 ° C.",stage9_state.md,"at or above 5 % over the registered cycle, over the repeated cycle, by own current and over the discharge, all at 10 C"
 supplement.tex,0.471;1,"the heat of the published model's 1C discharge, the resolved cell holds K between its hottest and coolest points, times the 0.471 K",manuscript/prior_work.md,0.471 C at 25 C
 supplement.tex,7,between four cells (Stage 7),README.md,## Stage 7
 supplement.tex,2;3,"the two inner cells, positions 2 and 3,",results/stage8_scorecard.md,cells 2 and 3 less cells 1 and 4
 supplement.tex,3,K at 3 m$\Omega$ (Stage 8),results/stage8_scorecard.md,(b) mean d at 3 mOhm
 supplement.tex,8,K at 3 m$\Omega$ (Stage 8),README.md,## Stage 8
+main.tex,3,measured temperature offsets carry under 3 %,DECISIONS.md,the share stays under 3 % at the band's median lever in every one of the seven windows (the largest of the eight is 2.85 %
+main.tex,3,temperature carries under 3 % of the variance of lifetime within a,DECISIONS.md,the share stays under 3 % at the band's median lever in every one of the seven windows (the largest of the eight is 2.85 %
+main.tex,10;3,"cell's temperature is averaged; in the ninth, at 10 ° C and 3 m$\Omega$, it carries",stage9_state.md,"10 C, 3 mOhm"
+main.tex,3,the share stays below 3 % in eight,DECISIONS.md,the share stays under 3 % at the band's median lever in every one of the seven windows (the largest of the eight is 2.85 %
+main.tex,25;3,over the discharge at 25 ° C and 3 m$\Omega$. That is,stage9_state.md,"25 C, 3 mOhm"
+main.tex,10;1,over the discharge at 10 ° C and 1 m$\Omega$. In the ninth,stage9_state.md,"10 C, 1 mOhm"
+main.tex,10;3,"In the ninth, at 10 ° C with 3 m$\Omega$ between the cells",stage9_state.md,"10 C, 3 mOhm"
+main.tex,25;0,in the module at 25 ° C and 0 m$\Omega$ (,stage9_state.md,25 C and 0 mOhm
+main.tex,10;3,% at 10 ° C and 3 m$\Omega$). Under that lever,stage9_state.md,"10 C, 3 mOhm"
+main.tex,10;3,In the module at 10 ° C and 3 m$\Omega$ it needs,stage9_state.md,"10 C, 3 mOhm"
+main.tex,25;40,the modules at 25 and 40 ° C are where it is neither,README.md,"0, 10, 25 and 40"
+main.tex,25;3,the module at 25 ° C and 3 m$\Omega$ is resolved,stage9_state.md,"25 C, 3 mOhm"
+main.tex,3,registered modules temperature carries under 3 % of the variance of lifetime at the,DECISIONS.md,the share stays under 3 % at the band's median lever in every one of the seven windows (the largest of the eight is 2.85 %
+main.tex,10;3,"as estimated; in the ninth, at 10 ° C and 3 m$\Omega$, it carries",stage9_state.md,"10 C, 3 mOhm"
+main.tex,25;40,In 25 and 40 ° C air no test reaches,README.md,"0, 10, 25 and 40"
+main.tex,5,no test reaches 5 % in any window,stage9_state.md,at or above 5 %
+main.tex,3,it stays under 3 % at the median levers,DECISIONS.md,the share stays under 3 % at the band's median lever in every one of the seven windows (the largest of the eight is 2.85 %
+main.tex,10;3,"In the ninth, at 10 ° C and 3 m$\Omega$, it runs from",stage9_state.md,"10 C, 3 mOhm"
+highlights.tpl,3,temperature carries under 3 % of lifetime variance,DECISIONS.md,the share stays under 3 % at the band's median lever in every one of the seven windows (the largest of the eight is 2.85 %

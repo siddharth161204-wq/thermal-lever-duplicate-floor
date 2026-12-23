@@ -1,5 +1,5 @@
-Over the repeated cycle temperature carries 0.022 to 2.89 % of lifetime variance
-The thermocouples' error alone puts the largest of those shares at 0.13 to 8.71 %
-Over the discharge alone, one cold module with resistive links reaches 28.72 %
-One band of lifetime-per-kelvin levers moves that largest share from 0.40 to 23.76 %
-With known offsets, a regression within modules would need 67 to 8,997 modules
+In eight of nine modules temperature carries under 3 % of lifetime variance
+In a cold, resistive module it runs from 0.8 to 28.7 % with the averaging window
+Nothing in this analysis of six public datasets says which window ageing follows
+A regression within modules could detect that share with 6 to 67 such modules
+Duplicate cells on one protocol differ in lifetime by 3.0 % on average

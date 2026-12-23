@@ -1,9 +1,9 @@
-# Three titles (Brief 39, Part M1, recast with Stage 9), the preferred first
+# Three titles (Brief 39, Part M1, recast with Stage 9), the author's first
 
-Each names the question or the finding, at most 20 words. The choice is the author's; `main.tex` prints the first.
+Each names the question or the finding, at most 20 words. The author set the first on 23 December 2026; `main.tex` prints it.
 
-1. How much of the lifetime divergence between parallel lithium-ion cells can temperature explain? A registered analysis of six public datasets
-2. Temperature carries a few per cent of lifetime divergence between parallel lithium-ion cells, depending on the averaging window
+1. How much of the lifetime divergence between parallel lithium-ion cells can temperature explain? An estimate from six public datasets
+2. How much of the lifetime divergence between parallel lithium-ion cells can temperature explain? A registered analysis of six public datasets
 3. The thermal share of lifetime divergence in parallel lithium-ion modules against the averaging window, the floor and the lever
 
-Why the first stays preferred: the answer now has a window, a sensor range and a lever band attached, and a title cannot carry all three; the question with "how much" lets the abstract give the answer first. The second states the answer for the repeated cycle at the band's median lever (0.022 to 2.89 % in the nine registered modules) and says the window matters; it would read as too strong for the discharge (28.72 % in one module) and under the band's steepest lever (23.76 %). The earlier second title, "Temperature explains little of the lifetime divergence between parallel lithium-ion cells at the spreads measured in four-cell modules", is dropped, because over the discharge one registered module passes 5 % and "little" no longer holds for every window.
+Why the first: the abstract carries the registration, and the title does not claim it, because the registration is a commit history and not a registry, the discharge column was known before Stage 9's predictions, the resolution rule was fixed after the values over the cycle and the discharge had been seen, and one rule was changed before the push; "an estimate" is what the paper delivers (the author's brief of 23 December 2026). The second was the title until then.
