@@ -1,0 +1,16 @@
+{
+ "archive_bytes": 758227888,
+ "archive_sha256": "1a2b578859bc83bf71a32f5ad0df8841001ec8cb5c2b2c810818cbe746c20fa1",
+ "calibration_sha256": "ce7dba94714d6c85d1c4f5523f03cfcc32e09cc9c00f410e63521160a303d5f7",
+ "code_sha256": "f18006c5d2597e07bdae8d1a2ec108a80383dbced28ee1eb94857a70f6409091",
+ "files_read": 54,
+ "ind8_laptop_sha256": "9db51552a145398e15f671d945768080cb49395544ce380de328ec047600231f",
+ "manifest_sha256": "22e80d919602b963e300c07d8a9be99e78892a40ef07999c9332700f0e87596a",
+ "numpy": "2.5.3",
+ "python": "3.13.16",
+ "scipy": "1.18.1",
+ "seconds": 3.799,
+ "spec": "verification/stage9/SPEC.md",
+ "table5_sha256": "d53302da5822c9bb2b15d1b57b957fa76576b6bdae1eb95c650106cd8d7231cd",
+ "workers": 1
+}
