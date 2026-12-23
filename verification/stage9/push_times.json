@@ -1,0 +1,56 @@
+{
+ "what": "Stage 9: commit times (git) and the times at which each push to origin's branch stage9 started and returned (D160 (1), D161 (1)); each push after the first was a fast-forward",
+ "commits": {
+  "part_A0": {
+   "short": "f076fea",
+   "sha": "f076fead293b46720befc49d6b4bc0b11e1d96be",
+   "committed_utc": "2026-12-22T05:11:10Z",
+   "push_started_utc": "2026-12-22T05:16:01Z",
+   "pushed_utc": "2026-12-22T05:16:02Z"
+  },
+  "predictions": {
+   "short": "e5dfc79",
+   "sha": "e5dfc7962a84bcb33f29e40876af6273bbc513c8",
+   "committed_utc": "2026-12-22T05:14:44Z",
+   "push_started_utc": "2026-12-22T05:16:08Z",
+   "pushed_utc": "2026-12-22T05:16:10Z"
+  },
+  "freeze": {
+   "short": "381b5c4",
+   "sha": "381b5c4d70241a84934bbc0174cb88d739e7c168",
+   "committed_utc": "2026-12-22T06:06:01Z",
+   "push_started_utc": "2026-12-22T06:07:17Z",
+   "pushed_utc": "2026-12-22T06:07:19Z"
+  },
+  "report_code": {
+   "short": "9c039f9",
+   "sha": "9c039f9fdecb6eb3169c06770b944c2d30184403",
+   "committed_utc": "2026-12-22T06:09:50Z",
+   "push_started_utc": "2026-12-22T06:10:31Z",
+   "pushed_utc": "2026-12-22T06:10:33Z"
+  },
+  "base": {
+   "short": "8e1a9e8",
+   "sha": "8e1a9e899a5d24d3fcbaef91b7830ed0f7bcb23e",
+   "what": "main, version v1.7.0, from which stage9 was made"
+  }
+ },
+ "predictions_sha256_at_commit": "09c1f02791924998d8bde3632c84db8fb71f8d9be6c4ca81cd0cfd65e769365e",
+ "predictions_sha256_now": "09c1f02791924998d8bde3632c84db8fb71f8d9be6c4ca81cd0cfd65e769365e",
+ "laptop_run": {
+  "start_utc": "2026-12-23T03:24:22Z",
+  "end_utc": "2026-12-23T03:24:32Z",
+  "from_commit": "381b5c4d70241a84934bbc0174cb88d739e7c168",
+  "exit_codes": [
+   0,
+   0
+  ]
+ },
+ "workspace_run": {
+  "start_utc": "2026-12-23T03:35:34Z",
+  "independent_end_utc": "2026-12-23T03:41:39Z",
+  "study_end_utc": "2026-12-23T03:42:49Z",
+  "independent_keys": 95354,
+  "study_keys": 95382
+ }
+}

@@ -1,0 +1,15 @@
+Stage 9 laptop run: the ten outputs in this folder, with the size and SHA-256 that the laptop reported for each.
+Scripts and inputs: fourteen files of commit 381b5c4d70241a84934bbc0174cb88d739e7c168, each checked against the commit's size and SHA-256 before the run.
+Run: 2026-12-23 03:24:22 UTC to 2026-12-23 03:24:32 UTC. Exit codes: s9_laptop.py 0, ind9_laptop.py 0.
+Every file below equals, in size and SHA-256, the copy committed beside this manifest.
+path	bytes	sha256
+main.log	2113	c356a535ae09b3a9d7dd6e16f853cd0747d66d9cd1c5b502cb406bb9e3c9e914
+main/cells.csv	26983	3756093adbb00dc528371bc3cbdb8ba1670683d8c15b9aa3a2f82ce77c62ebe5
+main/run.json	210	bc060873b830a90d864c9eb595f285ae0e70ba9c80a2d45b15b5a717cb9b43f3
+main/tests.csv	6329	e75cbefa4fe937ff4234b8567d3e99fbbbca2ac13f72099fededd84f36f1e2cc
+main/windows.csv	196390	6e7536316871537382a41b9f7d9d1555d1cc23e675f28fa1e35852af306a2edb
+independent.log	33	72df97b43b82d07645caf0941972cda77d259b8cded78dda9107574b2e3a59d8
+independent/ind9_cells.csv	18033	b4612258f38c1656d972883c70b552717d39a9a48fd998727c6ce9f79e192e8c
+independent/ind9_run.json	727	7323d180ea4d01db92669b004c684acc3cdd82db5bf8dc3fbad0b3b46dc3533f
+independent/ind9_tests.csv	13611	85146c010ace362c45fa0bf70abc02ba36ecb02265cf60fd51d5506ab704d499
+independent/ind9_windows.csv	161942	279803c5703fe145b2a006250601ba282d9f8b2adaecb25ce488d84769806bb2

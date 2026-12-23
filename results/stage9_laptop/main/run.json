@@ -1,0 +1,8 @@
+{
+ "archive_bytes": 758227888,
+ "tests": 54,
+ "python": "3.13.16 (main, Oct 20 2026, 22:25:31) [MSC v.1944 64 bit (AMD64)]",
+ "numpy": "2.5.3",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "seconds": 4.0
+}

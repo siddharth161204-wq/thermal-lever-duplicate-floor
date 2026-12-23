@@ -1,0 +1,1164 @@
+text,line_in_section,as_printed,kind,key in results/stage9_paper_numbers.json,"file, or the place that fixes the constant"
+README.md,1,Stage 9,name: stage,,
+README.md,3,Stage 8,name: stage,,
+README.md,3,Stage 9,name: stage,,
+README.md,3,Stage 8's,name: stage,,
+README.md,3,D131 (5),name: entry,,
+README.md,3,(e),name: subitem,,
+README.md,3,^2,name: power2,,
+README.md,3,^2,name: power2,,
+README.md,3,^2,name: power2,,
+README.md,3,2,constant,,"D131, D156 (the share's form and the design)"
+README.md,3,0.011,result,w/cycle/share_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,3,1.73,result,w/cycle/share_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,5,`e5dfc79`,name: code,,a commit in push_times.json
+README.md,5,`f076fea`,name: code,,a commit in push_times.json
+README.md,5,`381b5c4`,name: code,,a commit in push_times.json
+README.md,5,`9c039f9`,name: code,,a commit in push_times.json
+README.md,5,](predictions_stage9.md),name: link,,
+README.md,5,22 December 2026,name: date,,
+README.md,5,23 December 2026,name: date,,
+README.md,5,Stage 8's,name: stage,,
+README.md,5,D150,name: entry,,
+README.md,5,D158,name: entry,,
+README.md,5,D161,name: entry,,
+README.md,5,predictions_stage9,name: identifier,,
+README.md,5,A0,name: identifier,,
+README.md,5,05:16:10,result,push/commits/predictions/pushed_utc,verification/stage9/push_times.json
+README.md,5,05:16:02,result,push/commits/part_A0/pushed_utc,verification/stage9/push_times.json
+README.md,5,06:07:19,result,push/commits/freeze/pushed_utc,verification/stage9/push_times.json
+README.md,5,06:10:33,result,push/commits/report_code/pushed_utc,verification/stage9/push_times.json
+README.md,5,03:24:22,result,push/laptop_run/start_utc,verification/stage9/push_times.json
+README.md,5,03:24:32,result,push/laptop_run/end_utc,verification/stage9/push_times.json
+README.md,7,54,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,7,216,result,cells/positions,results/stage9_share_all.csv (the cells of results/stage8_tests.csv)
+README.md,7,39,result,cells/cells,results/stage9_share_all.csv (the cells of results/stage8_tests.csv)
+README.md,9,`results/stage9_windows.csv`,name: code,,
+README.md,9,Stage 8's,name: stage,,
+README.md,9,D151,name: entry,,
+README.md,9,D152,name: entry,,
+README.md,9,1.3977,result,const_1_3977,D152 (3): the root of a quarter of 7.8147
+README.md,9,0.08,result,over/u_min,"results/stage9_share_nine.csv, stage9_windows.csv and stage9_design.csv; share over (1 - share) is s^2 v_T / (sd(e)^2 / 2), a product of the window's, the lever's and the floor's parts"
+README.md,9,0.14,result,over/u_max,"results/stage9_share_nine.csv, stage9_windows.csv and stage9_design.csv; share over (1 - share) is s^2 v_T / (sd(e)^2 / 2), a product of the window's, the lever's and the floor's parts"
+README.md,11,"31,065",result,w/cycle/length_s,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.026,result,w/cycle/sd_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.125,result,w/cycle/sd_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0,result,w/cycle/resolved_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,3,result,w/cycle/resolved_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,1.00,result,w/cycle/v_over_cycle,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.011,result,w/cycle/share_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,1.73,result,w/cycle/share_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0,result,w/cycle/atleast5_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,1,result,w/cycle/atleast5_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,4.32,result,w/cycle/pack_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,"12,063",result,w/charge_after/length_s,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.015,result,w/charge_after/sd_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.102,result,w/charge_after/sd_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0,result,w/charge_after/resolved_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,1,result,w/charge_after/resolved_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.55,result,w/charge_after/v_over_cycle,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.0041,result,w/charge_after/share_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.90,result,w/charge_after/share_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0,result,w/charge_after/atleast5_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0,result,w/charge_after/atleast5_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,2.92,result,w/charge_after/pack_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,"21,791",result,w/charges/length_s,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.017,result,w/charges/sd_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.098,result,w/charges/sd_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0,result,w/charges/resolved_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,1,result,w/charges/resolved_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.55,result,w/charges/v_over_cycle,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.0048,result,w/charges/share_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.80,result,w/charges/share_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0,result,w/charges/atleast5_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0,result,w/charges/atleast5_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,2.70,result,w/charges/pack_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,"26,562",result,w/loaded/length_s,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.035,result,w/loaded/sd_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.147,result,w/loaded/sd_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,2,result,w/loaded/resolved_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,9,result,w/loaded/resolved_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,1.18,result,w/loaded/v_over_cycle,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.021,result,w/loaded/share_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,2.73,result,w/loaded/share_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0,result,w/loaded/atleast5_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,1,result,w/loaded/atleast5_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,5.87,result,w/loaded/pack_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,"19,446",result,w/repeated/length_s,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.036,result,w/repeated/sd_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.154,result,w/repeated/sd_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,2,result,w/repeated/resolved_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,10,result,w/repeated/resolved_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,1.51,result,w/repeated/v_over_cycle,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.022,result,w/repeated/share_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,2.89,result,w/repeated/share_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0,result,w/repeated/atleast5_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,2,result,w/repeated/atleast5_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,6.39,result,w/repeated/pack_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,"31,065",result,w/throughput_own/length_s,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.049,result,w/throughput_own/sd_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.234,result,w/throughput_own/sd_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,3,result,w/throughput_own/resolved_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,23,result,w/throughput_own/resolved_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,2.31,result,w/throughput_own/v_over_cycle,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.041,result,w/throughput_own/share_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,6.61,result,w/throughput_own/share_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,1,result,w/throughput_own/atleast5_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,5,result,w/throughput_own/atleast5_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,13.60,result,w/throughput_own/pack_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,"4,526",result,w/discharge/length_s,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.134,result,w/discharge/sd_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.559,result,w/discharge/sd_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,6,result,w/discharge/resolved_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,40,result,w/discharge/resolved_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,8.69,result,w/discharge/v_over_cycle,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,0.30,result,w/discharge/share_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,28.72,result,w/discharge/share_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,1,result,w/discharge/atleast5_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,11,result,w/discharge/atleast5_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,11,47.25,result,w/discharge/pack_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,21,54,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,21,54,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,21,0.058,result,P/2.a.value,results/stage9_results.json
+README.md,21,0.55,result,w/charge_after/v_over_cycle,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,21,1.18,result,w/loaded/v_over_cycle,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,21,1.51,result,w/repeated/v_over_cycle,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,21,2.31,result,w/throughput_own/v_over_cycle,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,21,0.42,result,forecast/charge_after,"results/stage9_a0_forecast.json (D157 (3)), medians over the 54 tests"
+README.md,21,1.09,result,forecast/loaded,"results/stage9_a0_forecast.json (D157 (3)), medians over the 54 tests"
+README.md,21,1.56,result,forecast/repeated,"results/stage9_a0_forecast.json (D157 (3)), medians over the 54 tests"
+README.md,21,2.21,result,forecast/throughput,"results/stage9_a0_forecast.json (D157 (3)), medians over the 54 tests"
+README.md,21,47,result,P/2.b.count,results/stage9_results.json
+README.md,22,D151 (8),name: entry,,
+README.md,22,3,constant,,"D131, D156 (the share's form and the design)"
+README.md,22,18,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,22,2.25,result,w/throughput_module/v_over_cycle,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,22,7.30,result,w/throughput_module/share_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,22,17,result,over/own_below_module_R3,"results/stage9_share_nine.csv, stage9_windows.csv and stage9_design.csv; share over (1 - share) is s^2 v_T / (sd(e)^2 / 2), a product of the window's, the lever's and the floor's parts"
+README.md,22,2.1,result,over/own_rest_part_max,"results/stage9_share_nine.csv, stage9_windows.csv and stage9_design.csv; share over (1 - share) is s^2 v_T / (sd(e)^2 / 2), a product of the window's, the lever's and the floor's parts"
+README.md,23,Stage 8's,name: stage,,
+README.md,23,10,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,23,3,constant,,"D131, D156 (the share's form and the design)"
+README.md,23,5,constant,,"D131, D156 (the share's form and the design)"
+README.md,23,54,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,23,0,result,m/T10R3/cycle/tc_lo,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,23,6.74,result,m/T10R3/cycle/tc_hi,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,23,0.13,result,m/T10R3/repeated/tc_lo,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,23,8.71,result,m/T10R3/repeated/tc_hi,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,23,19.82,result,m/T10R3/discharge/tc_lo,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,23,37.37,result,m/T10R3/discharge/tc_hi,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,23,2,result,w/cycle/tc_reaches5_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,23,2,result,w/repeated/tc_reaches5_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,23,4,result,w/discharge/tc_reaches5_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,23,21,result,w/cycle/above_error_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,23,26,result,w/repeated/above_error_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,23,48,result,w/discharge/above_error_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,25,INR18650HG2,name: cell_type,,
+README.md,25,D154,name: entry,,
+README.md,25,D156,name: entry,,
+README.md,25,10,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,25,25,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,25,40,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,25,-3.58,result,lever/cold_median,results/stage7_partC_levers.csv and results/stage9_curve.csv
+README.md,25,+1.30,result,lever/warm_median,results/stage7_partC_levers.csv and results/stage9_curve.csv
+README.md,27,0.47,result,m/T10R0/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.47,result,m/T10R0/cycle/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.31,result,m/T10R0/charge_after/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.29,result,m/T10R0/charges/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.55,result,m/T10R0/loaded/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.69,result,m/T10R0/repeated/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.85,result,m/T10R0/throughput_own/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,2.53,result,m/T10R0/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.90,result,m/T10R1/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.90,result,m/T10R1/cycle/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.59,result,m/T10R1/charge_after/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.59,result,m/T10R1/charges/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.81,result,m/T10R1/loaded/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,1.25,result,m/T10R1/repeated/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,1.51,result,m/T10R1/throughput_own/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,2.63,result,m/T10R1/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,1.73,result,m/T10R3/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,1.73,result,m/T10R3/cycle/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.90,result,m/T10R3/charge_after/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.80,result,m/T10R3/charges/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,2.73,result,m/T10R3/loaded/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,2.89,result,m/T10R3/repeated/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,6.61,result,m/T10R3/throughput_own/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,28.72,result,m/T10R3/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.27,result,m/T25R0/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.27,result,m/T25R0/cycle/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.18,result,m/T25R0/charge_after/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.16,result,m/T25R0/charges/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.32,result,m/T25R0/loaded/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.41,result,m/T25R0/repeated/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.50,result,m/T25R0/throughput_own/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,1.48,result,m/T25R0/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.011,result,m/T25R1/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.011,result,m/T25R1/cycle/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.0041,result,m/T25R1/charge_after/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.0048,result,m/T25R1/charges/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.021,result,m/T25R1/loaded/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.022,result,m/T25R1/repeated/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.041,result,m/T25R1/throughput_own/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.31,result,m/T25R1/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.13,result,m/T25R3/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.13,result,m/T25R3/cycle/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.038,result,m/T25R3/charge_after/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.044,result,m/T25R3/charges/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.24,result,m/T25R3/loaded/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.19,result,m/T25R3/repeated/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.55,result,m/T25R3/throughput_own/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,2.85,result,m/T25R3/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.079,result,m/T40R0/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.079,result,m/T40R0/cycle/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.042,result,m/T40R0/charge_after/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.044,result,m/T40R0/charges/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.092,result,m/T40R0/loaded/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.12,result,m/T40R0/repeated/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.17,result,m/T40R0/throughput_own/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.59,result,m/T40R0/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.10,result,m/T40R1/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.10,result,m/T40R1/cycle/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.059,result,m/T40R1/charge_after/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.088,result,m/T40R1/charges/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.10,result,m/T40R1/loaded/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.10,result,m/T40R1/repeated/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.14,result,m/T40R1/throughput_own/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.30,result,m/T40R1/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.064,result,m/T40R3/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.064,result,m/T40R3/cycle/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.049,result,m/T40R3/charge_after/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.044,result,m/T40R3/charges/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.099,result,m/T40R3/loaded/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.093,result,m/T40R3/repeated/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.17,result,m/T40R3/throughput_own/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,27,0.53,result,m/T40R3/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,39,2C,name: rate,,
+README.md,39,Stage 7,name: stage,,
+README.md,39,Stage 8's,name: stage,,
+README.md,39,32.5,constant,,"D154 (3), Stage 7: the mean of the packs' set points"
+README.md,39,+5.34,result,lever/pack,results/stage7_partC_levers.csv and results/stage9_curve.csv
+README.md,41,0.47,result,m/T10R0/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,1.03,result,m/T10R0/cycle/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,0.70,result,m/T10R0/charge_after/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,0.64,result,m/T10R0/charges/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,1.22,result,m/T10R0/loaded/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,1.52,result,m/T10R0/repeated/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,1.88,result,m/T10R0/throughput_own/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,5.45,result,m/T10R0/discharge/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,0.90,result,m/T10R1/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,1.98,result,m/T10R1/cycle/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,1.30,result,m/T10R1/charge_after/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,1.30,result,m/T10R1/charges/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,1.78,result,m/T10R1/loaded/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,2.73,result,m/T10R1/repeated/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,3.30,result,m/T10R1/throughput_own/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,5.66,result,m/T10R1/discharge/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,1.73,result,m/T10R3/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,3.76,result,m/T10R3/cycle/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,1.97,result,m/T10R3/charge_after/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,1.76,result,m/T10R3/charges/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,5.87,result,m/T10R3/loaded/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,6.20,result,m/T10R3/repeated/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,13.60,result,m/T10R3/throughput_own/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,47.25,result,m/T10R3/discharge/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,0.27,result,m/T25R0/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,4.32,result,m/T25R0/cycle/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,2.92,result,m/T25R0/charge_after/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,2.70,result,m/T25R0/charges/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,5.14,result,m/T25R0/loaded/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,6.39,result,m/T25R0/repeated/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,7.71,result,m/T25R0/throughput_own/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,20.08,result,m/T25R0/discharge/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,0.011,result,m/T25R1/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,0.19,result,m/T25R1/cycle/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,0.068,result,m/T25R1/charge_after/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,0.081,result,m/T25R1/charges/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,0.35,result,m/T25R1/loaded/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,0.36,result,m/T25R1/repeated/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,0.69,result,m/T25R1/throughput_own/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,5.02,result,m/T25R1/discharge/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,0.13,result,m/T25R3/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,2.17,result,m/T25R3/cycle/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,0.63,result,m/T25R3/charge_after/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,0.74,result,m/T25R3/charges/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,3.84,result,m/T25R3/loaded/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,3.13,result,m/T25R3/repeated/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,8.55,result,m/T25R3/throughput_own/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,33.02,result,m/T25R3/discharge/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,0.079,result,m/T40R0/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,1.31,result,m/T40R0/cycle/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,0.69,result,m/T40R0/charge_after/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,0.73,result,m/T40R0/charges/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,1.53,result,m/T40R0/loaded/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,1.94,result,m/T40R0/repeated/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,2.78,result,m/T40R0/throughput_own/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,9.03,result,m/T40R0/discharge/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,0.10,result,m/T40R1/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,1.71,result,m/T40R1/cycle/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,0.98,result,m/T40R1/charge_after/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,1.46,result,m/T40R1/charges/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,1.64,result,m/T40R1/loaded/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,1.72,result,m/T40R1/repeated/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,2.34,result,m/T40R1/throughput_own/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,4.88,result,m/T40R1/discharge/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,0.064,result,m/T40R3/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,1.07,result,m/T40R3/cycle/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,0.82,result,m/T40R3/charge_after/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,0.73,result,m/T40R3/charges/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,1.64,result,m/T40R3/loaded/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,1.54,result,m/T40R3/repeated/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,2.81,result,m/T40R3/throughput_own/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,41,8.24,result,m/T40R3/discharge/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,53,5,constant,,"D131, D156 (the share's form and the design)"
+README.md,55,1.73,result,w/cycle/share_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,3.60,result,w/cycle/lo_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,1.09,result,w/cycle/hi_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,0.32,result,w/cycle/KIT_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,0.24,result,w/cycle/small_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,15.57,result,w/cycle/large_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,4.32,result,w/cycle/pack_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,9,result,w/cycle/below5_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,9,result,w/cycle/below5_lo,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,9,result,w/cycle/below5_hi,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,9,result,w/cycle/below5_KIT,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,0.90,result,w/charge_after/share_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,1.88,result,w/charge_after/lo_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,0.56,result,w/charge_after/hi_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,0.17,result,w/charge_after/KIT_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,0.12,result,w/charge_after/small_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,8.65,result,w/charge_after/large_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,2.92,result,w/charge_after/pack_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,9,result,w/charge_after/below5_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,9,result,w/charge_after/below5_lo,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,9,result,w/charge_after/below5_hi,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,9,result,w/charge_after/below5_KIT,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,0.80,result,w/charges/share_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,1.69,result,w/charges/lo_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,0.50,result,w/charges/hi_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,0.15,result,w/charges/KIT_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,0.11,result,w/charges/small_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,7.81,result,w/charges/large_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,2.70,result,w/charges/pack_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,9,result,w/charges/below5_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,9,result,w/charges/below5_lo,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,9,result,w/charges/below5_hi,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,9,result,w/charges/below5_KIT,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,2.73,result,w/loaded/share_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,5.62,result,w/loaded/lo_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,1.73,result,w/loaded/hi_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,0.51,result,w/loaded/KIT_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,0.38,result,w/loaded/small_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,22.73,result,w/loaded/large_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,5.87,result,w/loaded/pack_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,9,result,w/loaded/below5_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,8,result,w/loaded/below5_lo,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,9,result,w/loaded/below5_hi,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,9,result,w/loaded/below5_KIT,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,2.89,result,w/repeated/share_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,5.93,result,w/repeated/lo_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,1.83,result,w/repeated/hi_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,0.54,result,w/repeated/KIT_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,0.40,result,w/repeated/small_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,23.76,result,w/repeated/large_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,6.39,result,w/repeated/pack_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,9,result,w/repeated/below5_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,8,result,w/repeated/below5_lo,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,9,result,w/repeated/below5_hi,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,9,result,w/repeated/below5_KIT,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,6.61,result,w/throughput_own/share_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,13.06,result,w/throughput_own/lo_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,4.25,result,w/throughput_own/hi_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,1.28,result,w/throughput_own/KIT_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,0.95,result,w/throughput_own/small_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,42.60,result,w/throughput_own/large_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,13.60,result,w/throughput_own/pack_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,8,result,w/throughput_own/below5_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,8,result,w/throughput_own/below5_lo,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,9,result,w/throughput_own/below5_hi,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,9,result,w/throughput_own/below5_KIT,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,28.72,result,w/discharge/share_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,46.08,result,w/discharge/lo_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,20.16,result,w/discharge/hi_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,6.87,result,w/discharge/KIT_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,5.16,result,w/discharge/small_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,80.86,result,w/discharge/large_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,47.25,result,w/discharge/pack_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,8,result,w/discharge/below5_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,5,result,w/discharge/below5_lo,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,8,result,w/discharge/below5_hi,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,55,8,result,w/discharge/below5_KIT,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,65,`M2_Mixed_Unaged_R3_T10`,name: code,,
+README.md,65,`results/stage9_share_all.csv`,name: code,,
+README.md,65,5,constant,,"D131, D156 (the share's form and the design)"
+README.md,65,10,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,65,3,constant,,"D131, D156 (the share's form and the design)"
+README.md,65,54,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,65,5,constant,,"D131, D156 (the share's form and the design)"
+README.md,65,10,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,65,54,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,65,28.72,result,m/T10R3/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,65,6.61,result,m/T10R3/throughput_own/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,65,1,result,w/cycle/atleast5_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,65,2,result,w/repeated/atleast5_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,65,5,result,w/throughput_own/atleast5_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,65,11,result,w/discharge/atleast5_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,65,49.55,result,w/discharge/largest54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,65,9.28,result,w/repeated/largest54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,66,(e),name: subitem,,
+README.md,66,1,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,66,10,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,66,3,constant,,"D131, D156 (the share's form and the design)"
+README.md,66,5,constant,,"D131, D156 (the share's form and the design)"
+README.md,66,0.0306,result,floor/band/sd_e_lo,results/stage9_floor.json
+README.md,66,0.0563,result,floor/band/sd_e_hi,results/stage9_floor.json
+README.md,66,3.4,result,fold/floor_interval,"as `over`; the largest over the smallest share/(1 - share), one input moved at a time"
+README.md,66,0.1041,result,floor/band/sd_e_KIT,results/stage9_floor.json
+README.md,66,11.6,result,fold/floor_all,"as `over`; the largest over the smallest share/(1 - share), one input moved at a time"
+README.md,66,5.62,result,m/T10R3/loaded/lo,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,66,5.93,result,m/T10R3/repeated/lo,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,67,D162,name: entry,,
+README.md,67,10,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,67,25,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,67,40,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,67,5,constant,,"D131, D156 (the share's form and the design)"
+README.md,67,78,result,fold/lever_cold,"as `over`; the largest over the smallest share/(1 - share), one input moved at a time"
+README.md,67,319,result,fold/lever_warm,"as `over`; the largest over the smallest share/(1 - share), one input moved at a time"
+README.md,67,4.6,result,fold/window_min,"as `over`; the largest over the smallest share/(1 - share), one input moved at a time"
+README.md,67,77.5,result,fold/window_max,"as `over`; the largest over the smallest share/(1 - share), one input moved at a time"
+README.md,67,2,result,w/repeated/atleast5_nine_pack,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,67,8,result,w/discharge/atleast5_nine_pack,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,69,`results/stage9_gap_pairs.csv`,name: code,,
+README.md,69,Stage 8's,name: stage,,
+README.md,69,Stage 8's,name: stage,,
+README.md,69,D156 (1),name: entry,,
+README.md,69,5,constant,,"D131, D156 (the share's form and the design)"
+README.md,69,0.80,constant,,"D131, D156 (the share's form and the design)"
+README.md,69,"100,000",constant,,Brief 42 and D156: simulated modules and experiments
+README.md,69,"1,000,000",constant,,Brief 42 and D156: simulated modules and experiments
+README.md,71,0.116,result,w/cycle/median_/gap,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.006,result,w/cycle/median_/gap_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"22,784",result,w/cycle/median_/pairs_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,286,result,w/cycle/median_/pairs_min_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"574,692,947",result,w/cycle/median_/pairs_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"95,559,697",result,w/cycle/median_/pairs_max_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.308,result,w/cycle/pack_/gap,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.009,result,w/cycle/pack_/gap_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"3,671",result,w/cycle/pack_/pairs_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,29,result,w/cycle/pack_/pairs_min_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"1,784,292",result,w/cycle/pack_/pairs_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"67,035",result,w/cycle/pack_/pairs_max_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.060,result,w/charge_after/median_/gap,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.005,result,w/charge_after/median_/gap_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"81,587",result,w/charge_after/median_/pairs_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"1,404",result,w/charge_after/median_/pairs_min_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"3,737,515,050",result,w/charge_after/median_/pairs_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"954,595,506",result,w/charge_after/median_/pairs_max_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.201,result,w/charge_after/pack_/gap,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.007,result,w/charge_after/pack_/gap_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"8,179",result,w/charge_after/pack_/pairs_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,79,result,w/charge_after/pack_/pairs_min_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"14,312,049",result,w/charge_after/pack_/pairs_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"920,103",result,w/charge_after/pack_/pairs_max_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.054,result,w/charges/median_/gap,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.005,result,w/charges/median_/gap_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"101,116",result,w/charges/median_/pairs_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"1,841",result,w/charges/median_/pairs_min_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"2,498,443,519",result,w/charges/median_/pairs_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"564,179,526",result,w/charges/median_/pairs_max_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.187,result,w/charges/pack_/gap,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.007,result,w/charges/pack_/gap_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"9,557",result,w/charges/pack_/pairs_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,96,result,w/charges/pack_/pairs_min_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"9,383,242",result,w/charges/pack_/pairs_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"527,121",result,w/charges/pack_/pairs_max_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.186,result,w/loaded/median_/gap,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.007,result,w/loaded/median_/gap_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"9,127",result,w/loaded/median_/pairs_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,91,result,w/loaded/median_/pairs_min_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"135,191,314",result,w/loaded/median_/pairs_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"14,759,178",result,w/loaded/median_/pairs_max_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.422,result,w/loaded/pack_/gap,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.008,result,w/loaded/pack_/gap_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"1,973",result,w/loaded/pack_/pairs_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,13,result,w/loaded/pack_/pairs_min_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"522,535",result,w/loaded/pack_/pairs_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"14,343",result,w/loaded/pack_/pairs_max_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.198,result,w/repeated/median_/gap,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.006,result,w/repeated/median_/gap_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"8,317",result,w/repeated/median_/pairs_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,81,result,w/repeated/median_/pairs_min_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"110,820,319",result,w/repeated/median_/pairs_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"11,215,666",result,w/repeated/median_/pairs_max_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.438,result,w/repeated/pack_/gap,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.009,result,w/repeated/pack_/gap_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"1,673",result,w/repeated/pack_/pairs_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,11,result,w/repeated/pack_/pairs_min_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"469,613",result,w/repeated/pack_/pairs_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"12,476",result,w/repeated/pack_/pairs_max_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.477,result,w/throughput_own/median_/gap,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.009,result,w/throughput_own/median_/gap_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"1,552",result,w/throughput_own/median_/pairs_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,10,result,w/throughput_own/median_/pairs_min_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"38,557,532",result,w/throughput_own/median_/pairs_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"3,159,293",result,w/throughput_own/median_/pairs_max_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.969,result,w/throughput_own/pack_/gap,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.010,result,w/throughput_own/pack_/gap_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,350,result,w/throughput_own/pack_/pairs_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,1.5,result,w/throughput_own/pack_/pairs_min_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"137,277",result,w/throughput_own/pack_/pairs_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"2,695",result,w/throughput_own/pack_/pairs_max_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,2.297,result,w/discharge/median_/gap,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.013,result,w/discharge/median_/gap_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,65,result,w/discharge/median_/pairs_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.17,result,w/discharge/median_/pairs_min_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"687,035",result,w/discharge/median_/pairs_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"20,200",result,w/discharge/median_/pairs_max_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,4.296,result,w/discharge/pack_/gap,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.015,result,w/discharge/pack_/gap_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,19,result,w/discharge/pack_/pairs_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,0.03,result,w/discharge/pack_/pairs_min_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,"2,900",result,w/discharge/pack_/pairs_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,71,21,result,w/discharge/pack_/pairs_max_se,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,81,D156,name: entry,,
+README.md,81,5,constant,,"D131, D156 (the share's form and the design)"
+README.md,81,0.80,constant,,"D131, D156 (the share's form and the design)"
+README.md,83,418,result,m/T10R0/cycle/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"566,226",result,m/T10R0/cycle/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,680,result,m/T10R0/charges/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"1,464,998",result,m/T10R0/charges/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,284,result,m/T10R0/repeated/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"270,724",result,m/T10R0/repeated/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,229,result,m/T10R0/throughput_own/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"177,828",result,m/T10R0/throughput_own/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,77,result,m/T10R0/discharge/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"21,362",result,m/T10R0/discharge/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,217,result,m/T10R1/cycle/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"165,912",result,m/T10R1/cycle/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,333,result,m/T10R1/charges/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"409,884",result,m/T10R1/charges/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,157,result,m/T10R1/repeated/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"88,826",result,m/T10R1/repeated/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,129,result,m/T10R1/throughput_own/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"59,726",result,m/T10R1/throughput_own/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,74,result,m/T10R1/discharge/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"20,506",result,m/T10R1/discharge/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,113,result,m/T10R3/cycle/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"45,568",result,m/T10R3/cycle/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,244,result,m/T10R3/charges/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"202,232",result,m/T10R3/charges/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,67,result,m/T10R3/repeated/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"16,634",result,m/T10R3/repeated/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,29,result,m/T10R3/throughput_own/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"3,104",result,m/T10R3/throughput_own/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,6,result,m/T10R3/discharge/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,130,result,m/T10R3/discharge/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,730,result,m/T25R0/cycle/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"1,749,708",result,m/T25R0/cycle/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"1,190",result,m/T25R0/charges/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"4,531,680",result,m/T25R0/charges/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,483,result,m/T25R0/repeated/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"755,964",result,m/T25R0/repeated/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,395,result,m/T25R0/throughput_own/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"525,988",result,m/T25R0/throughput_own/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,132,result,m/T25R0/discharge/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"61,254",result,m/T25R0/discharge/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"17,270",result,m/T25R1/cycle/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"1,149,385,894",result,m/T25R1/cycle/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"40,834",result,m/T25R1/charges/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"4,996,887,038",result,m/T25R1/charges/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"8,997",result,m/T25R1/repeated/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"221,640,638",result,m/T25R1/repeated/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"4,735",result,m/T25R1/throughput_own/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"77,115,064",result,m/T25R1/throughput_own/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,624,result,m/T25R1/discharge/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"1,220,078",result,m/T25R1/discharge/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"1,483",result,m/T25R3/cycle/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"7,233,472",result,m/T25R3/cycle/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"4,437",result,m/T25R3/charges/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"58,252,770",result,m/T25R3/charges/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"1,021",result,m/T25R3/repeated/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"3,491,072",result,m/T25R3/repeated/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,353,result,m/T25R3/throughput_own/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"415,080",result,m/T25R3/throughput_own/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,68,result,m/T25R3/discharge/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"17,110",result,m/T25R3/discharge/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"2,476",result,m/T40R0/cycle/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"24,043,330",result,m/T40R0/cycle/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"4,501",result,m/T40R0/charges/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"69,504,482",result,m/T40R0/charges/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"1,663",result,m/T40R0/repeated/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"8,296,928",result,m/T40R0/repeated/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"1,153",result,m/T40R0/throughput_own/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"4,177,190",result,m/T40R0/throughput_own/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,333,result,m/T40R0/discharge/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"372,508",result,m/T40R0/discharge/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"1,890",result,m/T40R1/cycle/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"10,802,128",result,m/T40R1/cycle/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"2,220",result,m/T40R1/charges/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"16,263,970",result,m/T40R1/charges/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"1,878",result,m/T40R1/repeated/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"11,655,272",result,m/T40R1/repeated/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"1,377",result,m/T40R1/throughput_own/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"6,547,858",result,m/T40R1/throughput_own/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,644,result,m/T40R1/discharge/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"1,374,070",result,m/T40R1/discharge/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"3,050",result,m/T40R3/cycle/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"26,692,378",result,m/T40R3/cycle/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"4,483",result,m/T40R3/charges/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"72,006,008",result,m/T40R3/charges/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"2,103",result,m/T40R3/repeated/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"14,301,196",result,m/T40R3/repeated/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"1,138",result,m/T40R3/throughput_own/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"4,439,728",result,m/T40R3/throughput_own/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,368,result,m/T40R3/discharge/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,83,"466,594",result,m/T40R3/discharge/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,95,10,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,95,3,constant,,"D131, D156 (the share's form and the design)"
+README.md,95,25,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,95,1,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,95,10,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,95,3,constant,,"D131, D156 (the share's form and the design)"
+README.md,95,67,result,w/repeated/median_/N_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,95,"8,997",result,w/repeated/median_/N_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,95,6,result,w/discharge/median_/N_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,95,644,result,w/discharge/median_/N_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,95,21.7,result,over/ratio_min_median,"results/stage9_share_nine.csv, stage9_windows.csv and stage9_design.csv; share over (1 - share) is s^2 v_T / (sd(e)^2 / 2), a product of the window's, the lever's and the floor's parts"
+README.md,95,248,result,over/ratio_min_repeated,"results/stage9_share_nine.csv, stage9_windows.csv and stage9_design.csv; share over (1 - share) is s^2 v_T / (sd(e)^2 / 2), a product of the window's, the lever's and the floor's parts"
+README.md,95,30,result,w/repeated/pack_/N_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,95,537,result,w/repeated/pack_/N_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,95,3,result,w/discharge/pack_/N_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,95,39,result,w/discharge/pack_/N_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,95,32,result,m/T10R3/repeated/N_lo,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,95,107,result,m/T10R3/repeated/N_hi,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,95,362,result,m/T10R3/repeated/N_KIT,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,96,"10,000",constant,,Brief 42 and D156: simulated modules and experiments
+README.md,96,0.791,result,over/power_min,"results/stage9_share_nine.csv, stage9_windows.csv and stage9_design.csv; share over (1 - share) is s^2 v_T / (sd(e)^2 / 2), a product of the window's, the lever's and the floor's parts"
+README.md,96,0.856,result,over/power_max,"results/stage9_share_nine.csv, stage9_windows.csv and stage9_design.csv; share over (1 - share) is s^2 v_T / (sd(e)^2 / 2), a product of the window's, the lever's and the floor's parts"
+README.md,96,142,result,over/power_n,"results/stage9_share_nine.csv, stage9_windows.csv and stage9_design.csv; share over (1 - share) is s^2 v_T / (sd(e)^2 / 2), a product of the window's, the lever's and the floor's parts"
+README.md,96,"17,270",result,over/power_max_N,"results/stage9_share_nine.csv, stage9_windows.csv and stage9_design.csv; share over (1 - share) is s^2 v_T / (sd(e)^2 / 2), a product of the window's, the lever's and the floor's parts"
+README.md,99,`inputs/floor.json`,name: code,,
+README.md,99,D153,name: entry,,
+README.md,99,45,constant,,"D153: the pairs, their resamples and percentile"
+README.md,101,2.9910,result,floor/point/mean,results/stage9_floor.json
+README.md,101,2.119,result,floor/bootstrap/ci95/mean/0,results/stage9_floor.json
+README.md,101,3.973,result,floor/bootstrap/ci95/mean/1,results/stage9_floor.json
+README.md,101,2.9910,result,floor/archived/mean,results/stage9_floor.json
+README.md,101,1.7457,result,floor/point/median,results/stage9_floor.json
+README.md,101,1.271,result,floor/bootstrap/ci95/median/0,results/stage9_floor.json
+README.md,101,2.766,result,floor/bootstrap/ci95/median/1,results/stage9_floor.json
+README.md,101,1.7457,result,floor/archived/median,results/stage9_floor.json
+README.md,101,8.7176,result,floor/point/p95,results/stage9_floor.json
+README.md,101,5.922,result,floor/bootstrap/ci95/p95/0,results/stage9_floor.json
+README.md,101,13.941,result,floor/bootstrap/ci95/p95/1,results/stage9_floor.json
+README.md,101,8.7176,result,floor/archived/p95,results/stage9_floor.json
+README.md,101,4.3684,result,floor/point/rms,results/stage9_floor.json
+README.md,101,3.059,result,floor/bootstrap/ci95/rms/0,results/stage9_floor.json
+README.md,101,5.628,result,floor/bootstrap/ci95/rms/1,results/stage9_floor.json
+README.md,101,0.044543,result,floor/shape_D61/sd_e,results/stage9_floor.json
+README.md,101,0.030586,result,floor/band/sd_e_lo,results/stage9_floor.json
+README.md,101,0.056278,result,floor/band/sd_e_hi,results/stage9_floor.json
+README.md,101,0.044543,result,floor/shape_D61/sd_e_registered,results/stage9_floor.json
+README.md,101,4.800,result,floor/four_cells_from_the_floor_alone/log_normal_shape/median_gap,results/stage9_floor.json
+README.md,101,0.004,result,floor/four_cells_from_the_floor_alone/log_normal_shape/mcse,results/stage9_floor.json
+README.md,101,6.232,result,floor/four_cells_from_the_floor_alone/normal_same_mean_square/median_gap,results/stage9_floor.json
+README.md,101,0.003,result,floor/four_cells_from_the_floor_alone/normal_same_mean_square/mcse,results/stage9_floor.json
+README.md,111,`results/stage9_floor_pairs.csv`,name: code,,
+README.md,111,45,constant,,"D153: the pairs, their resamples and percentile"
+README.md,111,0.023,result,pairs45/d/0,results/stage9_floor_pairs.csv
+README.md,111,3.049,result,pairs45/d/1,results/stage9_floor_pairs.csv
+README.md,111,0.866,result,pairs45/d/2,results/stage9_floor_pairs.csv
+README.md,111,1.746,result,pairs45/d/3,results/stage9_floor_pairs.csv
+README.md,111,0.331,result,pairs45/d/4,results/stage9_floor_pairs.csv
+README.md,111,0.351,result,pairs45/d/5,results/stage9_floor_pairs.csv
+README.md,111,0.886,result,pairs45/d/6,results/stage9_floor_pairs.csv
+README.md,111,4.856,result,pairs45/d/7,results/stage9_floor_pairs.csv
+README.md,111,0.263,result,pairs45/d/8,results/stage9_floor_pairs.csv
+README.md,111,0.219,result,pairs45/d/9,results/stage9_floor_pairs.csv
+README.md,111,1.301,result,pairs45/d/10,results/stage9_floor_pairs.csv
+README.md,111,3.748,result,pairs45/d/11,results/stage9_floor_pairs.csv
+README.md,111,3.908,result,pairs45/d/12,results/stage9_floor_pairs.csv
+README.md,111,2.766,result,pairs45/d/13,results/stage9_floor_pairs.csv
+README.md,111,8.383,result,pairs45/d/14,results/stage9_floor_pairs.csv
+README.md,111,2.040,result,pairs45/d/15,results/stage9_floor_pairs.csv
+README.md,111,4.784,result,pairs45/d/16,results/stage9_floor_pairs.csv
+README.md,111,5.654,result,pairs45/d/17,results/stage9_floor_pairs.csv
+README.md,111,1.054,result,pairs45/d/18,results/stage9_floor_pairs.csv
+README.md,111,0.393,result,pairs45/d/19,results/stage9_floor_pairs.csv
+README.md,111,0.343,result,pairs45/d/20,results/stage9_floor_pairs.csv
+README.md,111,1.800,result,pairs45/d/21,results/stage9_floor_pairs.csv
+README.md,111,5.105,result,pairs45/d/22,results/stage9_floor_pairs.csv
+README.md,111,0.734,result,pairs45/d/23,results/stage9_floor_pairs.csv
+README.md,111,1.458,result,pairs45/d/24,results/stage9_floor_pairs.csv
+README.md,111,0.071,result,pairs45/d/25,results/stage9_floor_pairs.csv
+README.md,111,7.747,result,pairs45/d/26,results/stage9_floor_pairs.csv
+README.md,111,2.844,result,pairs45/d/27,results/stage9_floor_pairs.csv
+README.md,111,1.719,result,pairs45/d/28,results/stage9_floor_pairs.csv
+README.md,111,14.724,result,pairs45/d/29,results/stage9_floor_pairs.csv
+README.md,111,1.567,result,pairs45/d/30,results/stage9_floor_pairs.csv
+README.md,111,7.610,result,pairs45/d/31,results/stage9_floor_pairs.csv
+README.md,111,0.506,result,pairs45/d/32,results/stage9_floor_pairs.csv
+README.md,111,4.261,result,pairs45/d/33,results/stage9_floor_pairs.csv
+README.md,111,6.126,result,pairs45/d/34,results/stage9_floor_pairs.csv
+README.md,111,1.681,result,pairs45/d/35,results/stage9_floor_pairs.csv
+README.md,111,0.483,result,pairs45/d/36,results/stage9_floor_pairs.csv
+README.md,111,1.271,result,pairs45/d/37,results/stage9_floor_pairs.csv
+README.md,111,8.801,result,pairs45/d/38,results/stage9_floor_pairs.csv
+README.md,111,10.811,result,pairs45/d/39,results/stage9_floor_pairs.csv
+README.md,111,1.240,result,pairs45/d/40,results/stage9_floor_pairs.csv
+README.md,111,2.112,result,pairs45/d/41,results/stage9_floor_pairs.csv
+README.md,111,2.545,result,pairs45/d/42,results/stage9_floor_pairs.csv
+README.md,111,0.482,result,pairs45/d/43,results/stage9_floor_pairs.csv
+README.md,111,1.931,result,pairs45/d/44,results/stage9_floor_pairs.csv
+README.md,113,D159,name: entry,,
+README.md,115,P1,name: entry,,
+README.md,115,6,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,115,36,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,115,54,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,115,8,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,115,45,constant,,"D153: the pairs, their resamples and percentile"
+README.md,115,Held,result,verdict/P1,results/stage9_scorecard.json
+README.md,115,7,result,P/1.a_nine.count,results/stage9_results.json
+README.md,115,48,result,P/1.a_54.count,results/stage9_results.json
+README.md,115,9,result,P/1.b_nine.count,results/stage9_results.json
+README.md,115,52,result,P/1.b_54.count,results/stage9_results.json
+README.md,116,P2,name: entry,,
+README.md,116,0.15,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,116,27,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,116,54,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,116,Held,result,verdict/P2,results/stage9_scorecard.json
+README.md,116,0.058,result,P/2.a.value,results/stage9_results.json
+README.md,116,47,result,P/2.b.count,results/stage9_results.json
+README.md,117,P3,name: entry,,
+README.md,117,1.3,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,117,3.5,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,117,7,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,117,Held,result,verdict/P3,results/stage9_scorecard.json
+README.md,117,2.31,result,P/3.a.value,results/stage9_results.json
+README.md,117,9,result,P/3.b.count,results/stage9_results.json
+README.md,118,Stage 8's,name: stage,,
+README.md,118,P4,name: entry,,
+README.md,118,5,constant,,"D131, D156 (the share's form and the design)"
+README.md,118,8,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,118,Held,result,verdict/P4,results/stage9_scorecard.json
+README.md,118,9,result,P/4.a.charge_after.count,results/stage9_results.json
+README.md,118,9,result,P/4.a.charges.count,results/stage9_results.json
+README.md,118,9,result,P/4.a.loaded.count,results/stage9_results.json
+README.md,118,9,result,P/4.a.repeated.count,results/stage9_results.json
+README.md,118,8,result,P/4.a.throughput_own.count,results/stage9_results.json
+README.md,118,9,result,P/4.b.charge_after.count,results/stage9_results.json
+README.md,118,9,result,P/4.b.charges.count,results/stage9_results.json
+README.md,118,9,result,P/4.b.loaded.count,results/stage9_results.json
+README.md,118,9,result,P/4.b.repeated.count,results/stage9_results.json
+README.md,119,P5,name: entry,,
+README.md,119,1,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,119,1,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,119,2,constant,,"D131, D156 (the share's form and the design)"
+README.md,119,1,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,119,4,constant,,"D131, D156 (the share's form and the design)"
+README.md,119,2,constant,,"D131, D156 (the share's form and the design)"
+README.md,119,5,constant,,"D131, D156 (the share's form and the design)"
+README.md,119,Held,result,verdict/P5,results/stage9_scorecard.json
+README.md,119,0,result,P/5.charge_after.count,results/stage9_results.json
+README.md,119,0,result,P/5.charges.count,results/stage9_results.json
+README.md,119,2,result,P/5.loaded.count,results/stage9_results.json
+README.md,119,2,result,P/5.repeated.count,results/stage9_results.json
+README.md,119,3,result,P/5.throughput_own.count,results/stage9_results.json
+README.md,120,P6,name: entry,,
+README.md,120,5,constant,,"D131, D156 (the share's form and the design)"
+README.md,120,Failed,result,verdict/P6,results/stage9_scorecard.json
+README.md,120,8,result,P/6.lo.loaded.count,results/stage9_results.json
+README.md,120,8,result,P/6.lo.repeated.count,results/stage9_results.json
+README.md,121,P7,name: entry,,
+README.md,121,5,constant,,"D131, D156 (the share's form and the design)"
+README.md,121,2.5,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,121,8,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,121,4,constant,,"D131, D156 (the share's form and the design)"
+README.md,121,14,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,121,5,constant,,"D131, D156 (the share's form and the design)"
+README.md,121,18,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,121,Held,result,verdict/P7,results/stage9_scorecard.json
+README.md,121,2.92,result,P/7.charge_after.value,results/stage9_results.json
+README.md,121,2.70,result,P/7.charges.value,results/stage9_results.json
+README.md,121,5.87,result,P/7.loaded.value,results/stage9_results.json
+README.md,121,6.39,result,P/7.repeated.value,results/stage9_results.json
+README.md,121,13.60,result,P/7.throughput_own.value,results/stage9_results.json
+README.md,122,P8,name: entry,,
+README.md,122,0.75,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,122,0.85,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,122,0.80,constant,,"D131, D156 (the share's form and the design)"
+README.md,122,0.90,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,122,6,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,122,15,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,122,120,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,122,10,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,122,3,constant,,"D131, D156 (the share's form and the design)"
+README.md,122,50,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,122,113,result,P/8.a.M1_NMC_Unaged_R3_T10.cycle.N,results/stage9_results.json
+README.md,122,"17,270",result,P/8.a.M2_NMC_Unaged_R1_T25.cycle.N,results/stage9_results.json
+README.md,122,644,result,P/8.a.M2_NMC_Unaged_R1_T40.discharge.N,results/stage9_results.json
+README.md,122,Held,result,verdict/P8,results/stage9_scorecard.json
+README.md,122,0.805,result,P/8.a.M1_NMC_Unaged_R3_T10.cycle.value,results/stage9_results.json
+README.md,122,0.795,result,P/8.a.M2_NMC_Unaged_R1_T25.cycle.value,results/stage9_results.json
+README.md,122,0.802,result,P/8.a.M2_NMC_Unaged_R1_T40.discharge.value,results/stage9_results.json
+README.md,122,0.850,result,P/8.a.M1_NMC_Unaged_R3_T10.discharge.value,results/stage9_results.json
+README.md,122,67,result,P/8.b.N.value,results/stage9_results.json
+README.md,122,248,result,P/8.b.smallest_ratio.value,results/stage9_results.json
+README.md,123,P9,name: entry,,
+README.md,123,3,constant,,"D131, D156 (the share's form and the design)"
+README.md,123,12,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,123,0.02,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,123,25,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,123,1,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,123,40,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,123,25,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,123,1,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,123,28.72,result,m/T10R3/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,123,Held,result,verdict/P9,results/stage9_scorecard.json
+README.md,123,28.72,result,P/9.widest.value,results/stage9_results.json
+README.md,123,6.61,result,P/9.widest_unseen.value,results/stage9_results.json
+README.md,123,0.0041,result,P/9.narrowest.value,results/stage9_results.json
+README.md,125,P6,name: entry,,
+README.md,125,P8,name: entry,,
+README.md,125,D159,name: entry,,
+README.md,125,P8,name: entry,,
+README.md,125,5,constant,,"D131, D156 (the share's form and the design)"
+README.md,125,5,constant,,"D131, D156 (the share's form and the design)"
+README.md,125,6,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,125,0.75,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,125,0.85,constant,,"D159, the pass rules of predictions_stage9.md"
+README.md,125,Eight,result,P/held,results/stage9_results.json
+README.md,125,one,result,P/failed,results/stage9_results.json
+README.md,125,2.73,result,m/T10R3/loaded/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,125,1.75,result,forecast/loaded_T10R3,"results/stage9_a0_forecast.json (D157 (3)), medians over the 54 tests"
+README.md,125,0.8504,result,P/8.a.M1_NMC_Unaged_R3_T10.discharge.value,results/stage9_results.json
+README.md,127,`results/stage9_scorecard.md`,name: code,,
+README.md,127,P2,name: entry,,
+README.md,127,P5,name: entry,,
+README.md,127,P6,name: entry,,
+README.md,127,P7,name: entry,,
+README.md,127,P8,name: entry,,
+README.md,127,P9,name: entry,,
+README.md,127,D129,name: entry,,
+README.md,127,54,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,127,10,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,127,3,constant,,"D131, D156 (the share's form and the design)"
+README.md,127,10,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,127,0,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,127,14.86,result,w/discharge/uncorrected_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,127,3.79,result,w/repeated/uncorrected_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,127,24,result,settled/tests,results/stage9_results.json
+README.md,127,3,result,settled/nine,results/stage9_results.json
+README.md,127,2.53,result,m/T10R0/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,129,`verification/stage9/`,name: code,,
+README.md,129,Stage 8's,name: stage,,
+README.md,129,D160,name: entry,,
+README.md,129,D161,name: entry,,
+README.md,129,SPEC 8,name: section,,
+README.md,129,"95,342",result,compare/total,verification/stage9/v_compare9_report.json
+README.md,129,"12,960",result,compare/same draws,verification/stage9/v_compare9_report.json
+README.md,129,148,result,compare/own draws,verification/stage9/v_compare9_report.json
+README.md,131,D129 (4),name: entry,,
+README.md,131,D152 (7),name: entry,,
+README.md,131,35,constant,,inputs/floor.json: the floor's temperature
+README.md,133,10,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+README.md,133,3,constant,,"D131, D156 (the share's form and the design)"
+README.md,133,5,constant,,"D131, D156 (the share's form and the design)"
+README.md,133,0.80,result,m/T10R3/charges/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,133,1.73,result,m/T10R3/cycle/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,133,2.89,result,m/T10R3/repeated/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,133,28.72,result,m/T10R3/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,133,67,result,w/repeated/median_/N_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,133,"8,997",result,w/repeated/median_/N_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,133,"16,634",result,w/repeated/median_/pair_modules_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,133,"221,640,638",result,w/repeated/median_/pair_modules_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+README.md,135,`results/stage9_figure.png`,name: code,,
+README.md,135,`results/stage9_results.json`,name: code,,
+README.md,135,`src/stage9/s9_paper.py`,name: code,,
+README.md,135,`results/stage9_paper_numbers.json`,name: code,,
+README.md,135,`verification/stage9/text_trace.csv`,name: code,,
+README.md,135,`results/stage9_laptop/`,name: code,,
+README.md,135,doi:10.17632/zh58byr53c.2,name: doi,,
+README.md,135,"Data in Brief 53, 110227, 2024",name: citation,,
+README.md,135,CC BY 4.0,name: licence,,
+README.md,135,Stage 9,name: stage,,
+note/thermal_lever_note.md,1,Stage 9,name: stage,,
+note/thermal_lever_note.md,3,doi:10.17632/zh58byr53c.2,name: doi,,
+note/thermal_lever_note.md,3,"Data in Brief 53, 110227, 2024",name: citation,,
+note/thermal_lever_note.md,3,CC BY 4.0,name: licence,,
+note/thermal_lever_note.md,3,Stage 8's,name: stage,,
+note/thermal_lever_note.md,3,Stage 8's,name: stage,,
+note/thermal_lever_note.md,3,P6,name: entry,,
+note/thermal_lever_note.md,3,D161,name: entry,,
+note/thermal_lever_note.md,3,e5dfc79,name: identifier,,
+note/thermal_lever_note.md,3,54,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+note/thermal_lever_note.md,3,10,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+note/thermal_lever_note.md,3,3,constant,,"D131, D156 (the share's form and the design)"
+note/thermal_lever_note.md,3,5,constant,,"D131, D156 (the share's form and the design)"
+note/thermal_lever_note.md,3,95,constant,,D152: the interval's level
+note/thermal_lever_note.md,3,25,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+note/thermal_lever_note.md,3,0,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+note/thermal_lever_note.md,3,5,constant,,"D131, D156 (the share's form and the design)"
+note/thermal_lever_note.md,3,0.058,result,P/2.a.value,results/stage9_results.json
+note/thermal_lever_note.md,3,1.51,result,w/repeated/v_over_cycle,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,0.80,result,m/T10R3/charges/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,1.73,result,m/T10R3/cycle/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,2.73,result,m/T10R3/loaded/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,2.89,result,m/T10R3/repeated/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,6.61,result,m/T10R3/throughput_own/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,28.72,result,m/T10R3/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,0.08,result,over/u_min,"results/stage9_share_nine.csv, stage9_windows.csv and stage9_design.csv; share over (1 - share) is s^2 v_T / (sd(e)^2 / 2), a product of the window's, the lever's and the floor's parts"
+note/thermal_lever_note.md,3,0.14,result,over/u_max,"results/stage9_share_nine.csv, stage9_windows.csv and stage9_design.csv; share over (1 - share) is s^2 v_T / (sd(e)^2 / 2), a product of the window's, the lever's and the floor's parts"
+note/thermal_lever_note.md,3,2,result,w/repeated/resolved_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,6,result,w/discharge/resolved_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,2.89,result,w/repeated/share_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,5.93,result,w/repeated/lo_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,1.83,result,w/repeated/hi_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,0.54,result,w/repeated/KIT_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,0.40,result,w/repeated/small_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,23.76,result,w/repeated/large_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,6.39,result,w/repeated/pack_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,67,result,w/repeated/median_/N_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,"8,997",result,w/repeated/median_/N_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,6,result,w/discharge/median_/N_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,644,result,w/discharge/median_/N_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,"16,634",result,w/repeated/median_/pair_modules_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,"221,640,638",result,w/repeated/median_/pair_modules_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,130,result,w/discharge/median_/pair_modules_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,"1,374,070",result,w/discharge/median_/pair_modules_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+note/thermal_lever_note.md,3,39,result,cells/cells,results/stage9_share_all.csv (the cells of results/stage8_tests.csv)
+note/thermal_lever_note.md,3,Eight,result,P/held,results/stage9_results.json
+note/thermal_lever_note.md,3,one,result,P/failed,results/stage9_results.json
+note/thermal_lever_note.md,3,"95,342",result,compare/total,verification/stage9/v_compare9_report.json
+note/thermal_lever_note.md,5,"![](../results/stage9_figure.png){style=""width:100%;margin:2pt 0 0 0""}",name: markup,,
+note/thermal_lever_note.md,7,Stage 9,name: stage,,
+note/thermal_lever_note.md,7,Figure 8,name: figure,,
+note/thermal_lever_note.md,7,"(a, b)",name: subitem,,
+note/thermal_lever_note.md,7,(c),name: subitem,,
+note/thermal_lever_note.md,7,(d),name: subitem,,
+note/thermal_lever_note.md,7,"(e, f)",name: subitem,,
+stage9_state.md,1,Stage 9,name: stage,,
+stage9_state.md,3,`stage9`,name: code,,
+stage9_state.md,3,`main`,name: code,,
+stage9_state.md,3,`8e1a9e8`,name: code,,a commit in push_times.json
+stage9_state.md,3,`e5dfc79`,name: code,,a commit in push_times.json
+stage9_state.md,3,`381b5c4`,name: code,,a commit in push_times.json
+stage9_state.md,3,22 December 2026,name: date,,
+stage9_state.md,3,23 December 2026,name: date,,
+stage9_state.md,3,v1,name: identifier,,
+stage9_state.md,3,05:16:10,result,push/commits/predictions/pushed_utc,verification/stage9/push_times.json
+stage9_state.md,3,06:07:19,result,push/commits/freeze/pushed_utc,verification/stage9/push_times.json
+stage9_state.md,3,"95,342",result,compare/total,verification/stage9/v_compare9_report.json
+stage9_state.md,9,0.47,result,m/T10R0/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.29,result,m/T10R0/charges/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,2.53,result,m/T10R0/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.69,result,m/T10R0/repeated/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,2.53,result,m/T10R0/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,1.52,result,m/T10R0/repeated/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,284,result,m/T10R0/repeated/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,77,result,m/T10R0/discharge/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,"270,724",result,m/T10R0/repeated/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,"21,362",result,m/T10R0/discharge/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.90,result,m/T10R1/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.59,result,m/T10R1/charges/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,2.63,result,m/T10R1/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,1.25,result,m/T10R1/repeated/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,2.63,result,m/T10R1/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,2.73,result,m/T10R1/repeated/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,157,result,m/T10R1/repeated/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,74,result,m/T10R1/discharge/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,"88,826",result,m/T10R1/repeated/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,"20,506",result,m/T10R1/discharge/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,1.73,result,m/T10R3/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.80,result,m/T10R3/charges/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,28.72,result,m/T10R3/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,2.89,result,m/T10R3/repeated/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,28.72,result,m/T10R3/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,6.20,result,m/T10R3/repeated/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,67,result,m/T10R3/repeated/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,6,result,m/T10R3/discharge/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,"16,634",result,m/T10R3/repeated/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,130,result,m/T10R3/discharge/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.27,result,m/T25R0/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.16,result,m/T25R0/charges/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,1.48,result,m/T25R0/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.41,result,m/T25R0/repeated/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,1.48,result,m/T25R0/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,6.39,result,m/T25R0/repeated/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,483,result,m/T25R0/repeated/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,132,result,m/T25R0/discharge/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,"755,964",result,m/T25R0/repeated/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,"61,254",result,m/T25R0/discharge/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.011,result,m/T25R1/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.0041,result,m/T25R1/charge_after/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.31,result,m/T25R1/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.022,result,m/T25R1/repeated/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.31,result,m/T25R1/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.36,result,m/T25R1/repeated/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,"8,997",result,m/T25R1/repeated/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,624,result,m/T25R1/discharge/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,"221,640,638",result,m/T25R1/repeated/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,"1,220,078",result,m/T25R1/discharge/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.13,result,m/T25R3/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.038,result,m/T25R3/charge_after/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,2.85,result,m/T25R3/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.19,result,m/T25R3/repeated/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,2.85,result,m/T25R3/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,3.13,result,m/T25R3/repeated/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,"1,021",result,m/T25R3/repeated/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,68,result,m/T25R3/discharge/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,"3,491,072",result,m/T25R3/repeated/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,"17,110",result,m/T25R3/discharge/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.079,result,m/T40R0/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.042,result,m/T40R0/charge_after/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.59,result,m/T40R0/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.12,result,m/T40R0/repeated/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.59,result,m/T40R0/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,1.94,result,m/T40R0/repeated/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,"1,663",result,m/T40R0/repeated/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,333,result,m/T40R0/discharge/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,"8,296,928",result,m/T40R0/repeated/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,"372,508",result,m/T40R0/discharge/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.10,result,m/T40R1/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.059,result,m/T40R1/charge_after/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.30,result,m/T40R1/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.10,result,m/T40R1/repeated/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.30,result,m/T40R1/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,1.72,result,m/T40R1/repeated/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,"1,878",result,m/T40R1/repeated/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,644,result,m/T40R1/discharge/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,"11,655,272",result,m/T40R1/repeated/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,"1,374,070",result,m/T40R1/discharge/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.064,result,m/T40R3/cycle/registered,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.044,result,m/T40R3/charges/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.53,result,m/T40R3/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.093,result,m/T40R3/repeated/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,0.53,result,m/T40R3/discharge/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,1.54,result,m/T40R3/repeated/pack,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,"2,103",result,m/T40R3/repeated/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,368,result,m/T40R3/discharge/median_/N,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,"14,301,196",result,m/T40R3/repeated/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,9,"466,594",result,m/T40R3/discharge/median_/pair_modules,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,21,Stage 8's,name: stage,,
+stage9_state.md,21,10,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+stage9_state.md,21,3,constant,,"D131, D156 (the share's form and the design)"
+stage9_state.md,21,54,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+stage9_state.md,21,5,constant,,"D131, D156 (the share's form and the design)"
+stage9_state.md,21,10,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+stage9_state.md,21,0.90,result,m/T10R3/charge_after/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,21,0.80,result,m/T10R3/charges/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,21,2.73,result,m/T10R3/loaded/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,21,6.61,result,m/T10R3/throughput_own/share,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,21,1,result,w/cycle/atleast5_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,21,2,result,w/repeated/atleast5_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,21,5,result,w/throughput_own/atleast5_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,21,11,result,w/discharge/atleast5_54,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,21,4.37,result,floor/point/rms,results/stage9_floor.json
+stage9_state.md,21,3.06,result,floor/bootstrap/ci95/rms/0,results/stage9_floor.json
+stage9_state.md,21,5.63,result,floor/bootstrap/ci95/rms/1,results/stage9_floor.json
+stage9_state.md,27,P1,name: entry,,
+stage9_state.md,27,9,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+stage9_state.md,27,54,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+stage9_state.md,27,Held,result,verdict/P1,results/stage9_scorecard.json
+stage9_state.md,27,7,result,P/1.a_nine.count,results/stage9_results.json
+stage9_state.md,27,48,result,P/1.a_54.count,results/stage9_results.json
+stage9_state.md,27,9,result,P/1.b_nine.count,results/stage9_results.json
+stage9_state.md,27,52,result,P/1.b_54.count,results/stage9_results.json
+stage9_state.md,28,P2,name: entry,,
+stage9_state.md,28,54,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+stage9_state.md,28,Held,result,verdict/P2,results/stage9_scorecard.json
+stage9_state.md,28,0.058,result,P/2.a.value,results/stage9_results.json
+stage9_state.md,28,47,result,P/2.b.count,results/stage9_results.json
+stage9_state.md,29,P3,name: entry,,
+stage9_state.md,29,9,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+stage9_state.md,29,Held,result,verdict/P3,results/stage9_scorecard.json
+stage9_state.md,29,2.31,result,P/3.a.value,results/stage9_results.json
+stage9_state.md,29,9,result,P/3.b.count,results/stage9_results.json
+stage9_state.md,30,P4,name: entry,,
+stage9_state.md,30,5,constant,,"D131, D156 (the share's form and the design)"
+stage9_state.md,30,Held,result,verdict/P4,results/stage9_scorecard.json
+stage9_state.md,30,9,result,P/4.a.repeated.count,results/stage9_results.json
+stage9_state.md,30,8,result,P/4.a.throughput_own.count,results/stage9_results.json
+stage9_state.md,31,P5,name: entry,,
+stage9_state.md,31,9,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+stage9_state.md,31,Held,result,verdict/P5,results/stage9_scorecard.json
+stage9_state.md,31,0,result,P/5.charge_after.count,results/stage9_results.json
+stage9_state.md,31,0,result,P/5.charges.count,results/stage9_results.json
+stage9_state.md,31,2,result,P/5.loaded.count,results/stage9_results.json
+stage9_state.md,31,2,result,P/5.repeated.count,results/stage9_results.json
+stage9_state.md,31,3,result,P/5.throughput_own.count,results/stage9_results.json
+stage9_state.md,32,P6,name: entry,,
+stage9_state.md,32,5,constant,,"D131, D156 (the share's form and the design)"
+stage9_state.md,32,Failed,result,verdict/P6,results/stage9_scorecard.json
+stage9_state.md,32,5.62,result,m/T10R3/loaded/lo,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,33,P7,name: entry,,
+stage9_state.md,33,Held,result,verdict/P7,results/stage9_scorecard.json
+stage9_state.md,33,2.92,result,P/7.charge_after.value,results/stage9_results.json
+stage9_state.md,33,2.70,result,P/7.charges.value,results/stage9_results.json
+stage9_state.md,33,5.87,result,P/7.loaded.value,results/stage9_results.json
+stage9_state.md,33,6.39,result,P/7.repeated.value,results/stage9_results.json
+stage9_state.md,33,13.60,result,P/7.throughput_own.value,results/stage9_results.json
+stage9_state.md,34,P8,name: entry,,
+stage9_state.md,34,6,constant,,"D159, the pass rules of predictions_stage9.md"
+stage9_state.md,34,Held,result,verdict/P8,results/stage9_scorecard.json
+stage9_state.md,34,0.805,result,P/8.a.M1_NMC_Unaged_R3_T10.cycle.value,results/stage9_results.json
+stage9_state.md,34,0.795,result,P/8.a.M2_NMC_Unaged_R1_T25.cycle.value,results/stage9_results.json
+stage9_state.md,34,0.802,result,P/8.a.M2_NMC_Unaged_R1_T40.discharge.value,results/stage9_results.json
+stage9_state.md,34,0.8504,result,P/8.a.M1_NMC_Unaged_R3_T10.discharge.value,results/stage9_results.json
+stage9_state.md,34,67,result,P/8.b.N.value,results/stage9_results.json
+stage9_state.md,34,248,result,P/8.b.smallest_ratio.value,results/stage9_results.json
+stage9_state.md,35,P9,name: entry,,
+stage9_state.md,35,Held,result,verdict/P9,results/stage9_scorecard.json
+stage9_state.md,35,28.72,result,P/9.widest.value,results/stage9_results.json
+stage9_state.md,35,6.61,result,P/9.widest_unseen.value,results/stage9_results.json
+stage9_state.md,35,0.0041,result,P/9.narrowest.value,results/stage9_results.json
+stage9_state.md,37,P8,name: entry,,
+stage9_state.md,37,D159,name: entry,,
+stage9_state.md,37,P2,name: entry,,
+stage9_state.md,37,P5,name: entry,,
+stage9_state.md,37,P6,name: entry,,
+stage9_state.md,37,P7,name: entry,,
+stage9_state.md,37,P8,name: entry,,
+stage9_state.md,37,P9,name: entry,,
+stage9_state.md,37,6,constant,,"D159, the pass rules of predictions_stage9.md"
+stage9_state.md,37,0.75,constant,,"D159, the pass rules of predictions_stage9.md"
+stage9_state.md,37,0.85,constant,,"D159, the pass rules of predictions_stage9.md"
+stage9_state.md,41,25,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+stage9_state.md,41,0,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+stage9_state.md,41,5,constant,,"D131, D156 (the share's form and the design)"
+stage9_state.md,41,0.80,constant,,"D131, D156 (the share's form and the design)"
+stage9_state.md,41,0.80,result,w/charges/share_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,41,1.73,result,w/cycle/share_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,41,2.89,result,w/repeated/share_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,41,28.72,result,w/discharge/share_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,41,0,result,w/cycle/resolved_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,41,2,result,w/repeated/resolved_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,41,6,result,w/discharge/resolved_nine,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,41,0.13,result,m/T10R3/repeated/tc_lo,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,41,8.71,result,m/T10R3/repeated/tc_hi,"results/stage9_share_nine.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,41,2.89,result,w/repeated/share_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,41,5.93,result,w/repeated/lo_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,41,1.83,result,w/repeated/hi_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,41,0.54,result,w/repeated/KIT_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,41,0.40,result,w/repeated/small_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,41,23.76,result,w/repeated/large_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,41,6.39,result,w/repeated/pack_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,41,67,result,w/repeated/median_/N_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,41,"8,997",result,w/repeated/median_/N_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,41,6,result,w/discharge/median_/N_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,41,644,result,w/discharge/median_/N_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,41,"16,634",result,w/repeated/median_/pair_modules_min,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,41,"221,640,638",result,w/repeated/median_/pair_modules_max,"results/stage9_share_all.csv, stage9_windows.csv, stage9_gap_pairs.csv and stage9_design.csv"
+stage9_state.md,45,D152 (7),name: entry,,
+stage9_state.md,45,D161,name: entry,,
+stage9_state.md,45,54,constant,,"Brief 42; Stage 8's factorial: ambients, resistances, tests, modules, cells, positions"
+stage9_state.md,45,39,result,cells/cells,results/stage9_share_all.csv (the cells of results/stage8_tests.csv)
+stage9_state.md,49,`note/thermal_lever_note.md`,name: code,,
+stage9_state.md,49,`note/thermal_lever_note.pdf`,name: code,,
+stage9_state.md,49,`./render_note.sh`,name: code,,
+stage9_state.md,49,`note/`,name: code,,
+stage9_state.md,49,Stage 8's,name: stage,,
+stage9_state.md,49,Stage 9,name: stage,,
+stage9_state.md,49,Stages 1 to 8,name: stage,,
+stage9_state.md,49,Stage 9,name: stage,,
+stage9_state.md,49,5,constant,,"D131, D156 (the share's form and the design)"
